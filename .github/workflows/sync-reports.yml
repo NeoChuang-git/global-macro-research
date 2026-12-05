@@ -48,7 +48,7 @@ jobs:
           DRIVE_FOLDER_DAILY: ${{ vars.DRIVE_FOLDER_DAILY || vars.DRIVE_FOLDER_MORNING }}
           DRIVE_FOLDER_MORNING: ${{ vars.DRIVE_FOLDER_MORNING }}
           DRIVE_FOLDER_WEEKLY: ${{ vars.DRIVE_FOLDER_WEEKLY }}
-        run: python scripts/sync-drive.py
+        run: python scripts/sync-drive.py --disable-native-docs
 
       - name: Commit mirror changes when needed
         shell: bash
