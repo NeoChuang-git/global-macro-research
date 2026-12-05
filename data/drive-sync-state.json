@@ -561,11 +561,11 @@
     "reports/daily/Global_Daily_Brief_2026-12-05.md": {
       "category": "daily",
       "drive_file_id": "11OdOMcL7iOJBjJ8qelqNNulJekKik-D8",
-      "md5_checksum": "97b7b4738710bf8770128cbf2bb942bd",
-      "modified_time": "2026-12-04T23:30:08.253Z",
+      "md5_checksum": "6ec95e03a35e5172e417f27e6a50100c",
+      "modified_time": "2026-12-05T11:24:12.139Z",
       "name": "Global_Daily_Brief_2026-12-05.md",
-      "sha256": "84b30f9b099898c1bca93fc0c81f1fbf6063db1058c358c80cfadbb9ecac4ddf",
-      "size": 21744
+      "sha256": "a665ad6affcd8e0bbabcfc43ef5dcda4746b6fd80593cc17ebae6b88b5021704",
+      "size": 19559
     },
     "reports/daily/Global_Macro_Morning_2026-08-25.html": {
       "category": "daily",
@@ -2469,11 +2469,11 @@
     "reports/early-warning/Global_Macro_Early_Warning_2026-12-05_0600_tsmc-us-capex.md": {
       "category": "early-warning",
       "drive_file_id": "15EMcux6WYyUDwkctSgu44UDCrneu8E5c",
-      "md5_checksum": "50e23c30f8a66f133a7141ffdcf2d043",
-      "modified_time": "2026-12-04T22:01:57.697Z",
+      "md5_checksum": "aca281420ed024c9edb7ce26a53fcd28",
+      "modified_time": "2026-12-05T11:24:05.576Z",
       "name": "Global_Macro_Early_Warning_2026-12-05_0600_tsmc-us-capex.md",
-      "sha256": "ad8048034d83d6b5702912fa283862de157b89a6bda374856bfbd4a10303c1a2",
-      "size": 16283
+      "sha256": "57f15e022d17c39954144ffa25f7b6246ebf483f55a2d62c0200cf2e9dc7e884",
+      "size": 14372
     },
     "reports/early-warning/Global_Macro_Early_Warning_2026-12-05_0700_nvda-taiwan-controls.md": {
       "category": "early-warning",
