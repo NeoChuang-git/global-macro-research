@@ -7,21 +7,23 @@ generated_at_taipei: 2026-12-05T06:01:41+08:00
 coverage_start_taipei: 2026-12-05T05:00:00+08:00
 coverage_end_taipei: 2026-12-05T06:00:00+08:00
 report_name: Global Macro Early Warning
-title: Global Macro Early Warning｜台積電再加碼美國千億美元，先重估產能地理與成本，不把晶片急跌當砍單
+title: Global Macro Early Warning｜勘誤：撤回台積電追加投資警報，第五廠動土不等於加碼
 format_version: 2
-trigger_status: TRIGGERED
+trigger_status: WITHDRAWN
 risk_light: YELLOW
 classification: TACTICAL
 slug: tsmc-us-capex
 ---
-# Global Macro Early Warning｜台積電再加碼美國千億美元，先重估產能地理與成本，不把晶片急跌當砍單
+# Global Macro Early Warning｜勘誤：撤回台積電追加投資警報，第五廠動土不等於加碼
+
+> **勘誤（2026/12/05，台北）：** 台積電確認，美國既有投資承諾仍為 2,650 億美元，典禮提到的 1,000 億美元已包含其中。原報告把同一筆金額重複計入，現撤回新增投資警報及據此推導的新增產能和成本影響。保留本頁與原 Run ID 供查考。
 
 ## 核心警報摘要（EXECUTIVE TAKE）
 
-> 台積電再擴大美國投資承諾，值得重估晶圓產能配置與未來成本。美股收盤確認晶片弱於大盤，但跌勢早於新承諾，不是台灣遭砍單的證據。
+> 第五廠動土確認了既有計畫的進度，沒有新增資本支出承諾。晶片股弱勢仍是獨立的市場觀察，不能與動土建立因果關係。
 
-- 新增承諾把美國累計規劃由 2,650 億美元提高至 3,650 億美元，不是單一年度資本支出（CapEx）增加同額。
-- 兩家媒體獨立報導新額。這與七月的同額加碼不同；仍缺分年預算、場址與節點、補貼及客戶訂單（Order）。
+- 最新公司確認：總額與七月既有基準相同，沒有新增 1,000 億美元。
+- 台積電正式公告確認亞利桑那第五廠動土；分年資本支出、採購及台灣配置仍須用公司揭露驗證。
 - 費半收跌約 6.4%，但 S&P 500 多數成分股上漲，美債殖利率（Yield）低於前收，證據不支持廣泛資金緊縮。
 - 台股外資現貨賣超但期貨淨空縮減，台積電現貨略勝大盤。下一個交易日要看股匯與期現部位是否同步。
 
@@ -29,41 +31,17 @@ slug: tsmc-us-capex
 
 | 訊號 | 前值→目前 | 方向／Delta | 嚴重度 | 信心 | 跨資產確認 | 台灣關聯 |
 |---|---|---|---|---|---|---|
-| ai_fundamental_cycle：先進產能配置 | 美國 $265bn→約 $365bn | 原始 ↑ $100bn；對整體風險資產 → 中性 | 3/5 | 金額中高、落地中低 | 晶片收盤弱；不能歸因公告 | 海外投資與台灣產能配置 |
+| ai_fundamental_cycle：先進產能配置 | 2,650 億美元 → 2,650 億美元 | 承諾總額不變；追加投資訊號撤回 | 不適用 | 高：公司澄清 | 晶片弱勢不能歸因動土 | 未證實台灣或海外新增調整 |
 
-### Signal #1｜台積電擴大美國投資承諾，先重估成本與產能分布
+### 台積電第五廠動土｜原追加投資訊號已撤回
 
-**Severity 3/5｜Confidence 中高（金額）｜TACTICAL｜Risk Light：YELLOW → YELLOW**
+台積電在 12 月 4 日美東時間確認第五廠動土。公司之後分別向 Reuters 與中央社澄清，儀式提到的金額已列在既有承諾內。白宮說法不同，本報告以公司對自身承諾的說明為準。
 
-- **事實（FACT）：** Reuters 12/4 15:05 ET 引述魏哲家在鳳凰城第五期動土場合公布新增承諾；《華盛頓郵報》另報新累計總額。
-- **前值與變化：** 基準為七月 NIST 公布約 2,650 億美元。本次約增加 37.7%，是多年承諾變動，不是年度成長率或財報修訂。
-- **市場預期（MARKET EXPECTATION）：** 沒有可核的事前加碼金額共識；新一輪客戶長約、年度總額與補貼分攤未披露。
-- **時點：** 表態屬前一小時；本輪用後續正式收盤樣本與獨立報導完成跨市場覆核，不將表態誤作本輪才發生。
-- **持續性與廣度：** 金額夠大，值得調整個別產能規劃基線；仍只有一家公司新承諾，不能外推所有晶圓廠跟進或台灣同步減產。
-
-#### 機制
-
-**推論（INFERENCE）：** 海外擴產能貼近客戶、分散部分交付風險，但若建廠和爬坡成本上升，會壓縮早期自由現金流。效應取決於投產節奏、良率、利用率及客戶是否分攤成本，所以對美股整體風險資產不先判淨方向。
-
-#### 市場定價
-
-台積電 ADR 上午報導已跌約 3.8%，早於新承諾的報導時點；後續盤中跌幅接近 5%。缺同一分鐘的事件調整報酬，不能主張新增承諾造成跌幅。正式收盤確認科技股相對弱，未確認是長率跳升所致。
-
-#### 反向證據
-
-AP 及早版典禮稿仍引用舊額，只能證明動土，不能核實新金額。兩家獨立媒體核對新金額，但尚未證實分期資本預算、地域分配、客戶出資或台灣產能替代。
-
-#### 台灣傳導
-
-即時先反映在估值（Valuation）與股匯部位；數週至數月要拆分機台和廠務可執行採購，以及台灣投資是否同步。1–3 季再從公司毛利率（Gross Margin）與資本預算檢驗執行，不拿多年額度換算當季營收。
-
-#### 下一確認條件
-
-等正式資本配置、分年節點、台灣同步投資以及客戶長約。若公司正式文件證明這是七月同一筆重述，撤銷新增承諾判讀；若沒有時程，落地信心維持中低。
+台積電 ADR 在活動消息前已走弱，缺乏可分離的事件反應。尚未取得新增資本支出、分年採購或改動台灣供應鏈配置的證據。下一步應核對正式預算、採購和量產時程，不把既有計畫進度當作追加承諾。
 
 ## 為何重要（WHY IT MATTERS）
 
-1. **資料／政策：** 新承諾改變預計產能配置，但不等同財報已付款或政府已核新補貼。
+1. **資料／政策：** 第五廠動土是既有投資計畫的里程碑，不代表新承諾或新補貼。
 2. **利率／信用／匯率：** 若融資價格上升，長期擴產可能先壓現金流；目前公債利率日降，廣義信用資料落後。
 3. **產業／資金：** 設備、廠務與封裝看正式訂單落地，科技市場賣壓則仍受風險溢價主導。
 4. **獲利／估值：** 爬坡成本、利用率與折舊決定毛利率（Gross Margin），不按承諾總額線性推算。
@@ -109,7 +87,7 @@ JKM／TTF 同口徑短期變動、各能源 20D 區間和歷史百分位及完�
 
 | 支持證據 | 反向或缺失 | 判讀 |
 |---|---|---|
-| Reuters 引公司執行長、華郵獨立報新總額 | 公司未見分期預算，部分典禮稿仍用舊基準 | 追加承諾與實際資金投入分離 |
+| 公司向 Reuters 與中央社確認 2,650 億美元，正式公告證實動土 | 典禮說法與公司數字不一致；沒有新增預算 | 以公司確認總額為準，撤回原追加承諾判斷 |
 | 晶片弱勢、部分 AI 個券融資成本升 | 大盤多數成分股仍升、美債日降、廣義信用資料滯後 | 產業與個券壓力，不是普遍擠兌 |
 | 歐洲庫存相較季節偏低 | 油價收低但不超幅、氣價未同核、供給回補 | 續觀察庫存，非本次警報主因 |
 
@@ -131,19 +109,19 @@ JKM／TTF 同口徑短期變動、各能源 20D 區間和歷史百分位及完�
 
 ## 市場週期 vs 基本面週期
 
-**市場週期（Market Cycle）：** 晶片相對大盤弱、個券信用壓力仍在，且 ADR 於新承諾前已跌。沒有證據把全部股價變動歸為本次擴產。
+**市場週期（Market Cycle）：** 晶片相對大盤弱、個券信用壓力仍在，且 ADR 在活動消息前已跌。沒有證據把跌幅歸因於第五廠動土。
 
 **基本面週期（Fundamental Cycle）：** 台積電 Q4 營收（Revenue）指引 $52.3–54.3bn 高於 Q3 $46.72bn；韓晶片出口仍強、台新出口訂單 PMI 放慢。分年資本、獲利與進出口數據比單日股價更適合驗證。
 
 ## 分類與風險燈號變化（CLASSIFICATION & RISK LIGHT DELTA）
 
-**YELLOW → YELLOW｜TACTICAL → TACTICAL。** 新承諾足以重估一家關鍵公司的產能地理，未取得兩項獨立市場指標同步新增惡化；既有需求反證仍成立，不宣告制度轉折。
+**YELLOW → YELLOW｜TACTICAL → TACTICAL（市場背景）。** 原追加投資觸發撤回；沒有新的風險燈號升級或制度轉折。
 
 ## 情境矩陣（SCENARIO MATRIX）
 
 | 情境 | 確認 | 台灣含意 | 失效條件 |
 |---|---|---|---|
-| 基準：分期擴充 | 正式文件支持加碼、分年期間揭露 | 本地先進製造可並存，區分供應商曝險 | 公司證實為舊案重述 |
+| 基準：按既有計畫推進 | 公司原承諾不變，第五廠動工 | 不調整台灣投資基準，持續看出貨與採購 | 正式指引另行確認有增量或調整 |
 | 上行：客戶共同承擔 | 長約／預付款和本地投資均確認 | 訂單可見度提高，分攤初期成本 | 沒有可驗訂單或出資 |
 | 下行：成本壓縮 | 台灣預算下降、採購遞延、信用同步惡化 | 估值和未來獲利可能同受壓 | 本地 CapEx 穩定、信用不擴散 |
 
@@ -155,7 +133,7 @@ JKM／TTF 同口徑短期變動、各能源 20D 區間和歷史百分位及完�
 
 ## SOURCE AUDIT
 
-- **投資金額：** [Reuters 15:05 ET](https://www.investing.com/news/stock-market-news/tsmc-to-invest-additional-100-billion-in-us-5067918)、[Washington Post](https://www.washingtonpost.com/politics/2026/12/04/trump-tout-us-chipmaking-he-defends-embattled-nvidia-chief/)、[NIST 七月基準](https://www.nist.gov/news-events/news/2026/07/trump-administration-secures-additional-100-billion-us-semiconductor?_sp=6824cca1-4276-4664-8a49-fc3237c11efc.1791236321437)、[White House 典禮](https://www.youtube.com/watch?v=WMlw-5jlAt0)、[台積電 Q3](https://investor.tsmc.com/english/quarterly-results/2026/q3)。
+- **勘誤與投資金額：** [台積電動土公告](https://pr.tsmc.com/chinese/news/3358)、[台積電向 Reuters 澄清](https://www.fidelity.com/news/article/company-news/202612042046RTRSNEWSCOMBINED_KBN3XA03B-OUSBS_1)、[中央社獨立查證](https://focustaiwan.tw/business/202612050002)。
 - **收盤與資產：** [AP 收盤](https://apnews.com/article/stocks-dow-nasdaq-wall-street-3bc4ddd96bd53fd0f3b81dafae86ad06)、[WSJ 收盤](https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-openai-revenue-nvidia-controversy-weigh-b16be6b6)、[MarketWatch 費半](https://www.marketwatch.com/livecoverage/stock-market-today-nasdaq-leads-dow-sp500-lower-ai-jitters-nvidia-slide-haung-testimony-jobs-data/card/stocks-end-the-week-with-sharp-losses-as-tech-selloff-accelerates-but-nasdaq-holds-on-for-a-weekly-gain-Ts8L78EuPCtRKFDoNIt3)、[時戳 ADR](https://ca.investing.com/news/stock-market-news/why-is-taiwan-semiconductor-manufacturing-stock-sliding-today-93CH-4996292)、[WSJ 債券](https://www.wsj.com/finance/jgb-yields-rise-ahead-of-u-s-jobs-data-8ac2e1ae)、[FRED 實質利率](https://fred.stlouisfed.org/series/DFII10)。
 - **經濟與信用：** [BLS](https://www.bls.gov/news.release/empsit.nr0.htm)、[BEA GDP](https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026)、[BEA PCE](https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026)、[Fed 決議](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm)、[H.4.1](https://www.federalreserve.gov/releases/h41/Current/)、[SLOOS](https://www.federalreserve.gov/data/sloos/sloos-202610.htm)、[FRED HY](https://fred.stlouisfed.org/series/BAMLH0A0HYM2)、[IG](https://fred.stlouisfed.org/series/BAMLC0A0CM)、[Oracle](https://www.investing.com/news/stock-market-news/oracles-fiveyear-cds-widens-to-new-peak-bond-yield-hits-record-high-5067707)、[CoreWeave 交易摘要](https://irates.today/name/coreweave.html)。
 - **能源：** [WSJ 結算](https://www.wsj.com/business/energy-oil/oil-prices-extend-losses-as-global-supply-concerns-ease-0ede290f)、[獨立交叉核對](https://www.nampa.org/text/23082646)、[ICE TTF](https://www.ice.com/products/27996665/Dutch-TTF-Gas-Futures/data?marketId=5132983)、[ICE JKM](https://www.ice.com/products/6753280/JKM-LNG-PLATTS-Future/data)、[GIE](https://www.gie.eu/)、[GIE 衍生暫報](https://gasspeicher.app/en/daily-report/2026-12-03/)、[EIA](https://www.eia.gov/petroleum/supply/weekly/)、[Baker Hughes](https://rigcount.bakerhughes.com/na-rig-count)。
@@ -164,5 +142,6 @@ JKM／TTF 同口徑短期變動、各能源 20D 區間和歷史百分位及完�
 
 ## 結論（BOTTOM LINE）
 
-> 這是產能配置與成本的警訊，不是台灣晶片需求反轉的證據。維持黃燈，先驗證正式預算、客戶長約及台灣同步投資。
+> 第五廠動土屬實，追加投資不成立。撤回本輪加碼警報；台灣需求與產能配置仍以訂單和正式預算檢驗。
+
 <<<REPORT_END>>>

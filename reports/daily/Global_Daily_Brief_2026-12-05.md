@@ -15,13 +15,15 @@ slug: nvda-reporting-controls
 ---
 # Global Daily Brief｜NVIDIA 季報延期與內控缺失，AI 股分別重估合規與訂單風險
 
+> **勘誤（2026/12/05，台北）：** 台積電確認美國既有投資承諾仍為 2,650 億美元，已包含典禮所提的 1,000 億美元。撤回原第 3 名及 81 分，不再推論美國新增資本支出、產能或台灣投資遭排擠。本次只修改受影響的事件，保留原 Run ID。
+
 ## 執行摘要（EXECUTIVE SUMMARY）
 
-> AI 股票同時面對三種不同風險：NVIDIA 新揭露的治理與出貨合規、OpenAI 據報未達內部營收目標，以及台積電將更多產能投資配置至美國。只有第一項有本輪正式申報並可辨識盤後追加反應，不能用三者解釋所有跌幅。
+> NVIDIA 正式揭露治理與出貨合規風險；OpenAI 據報未達內部營收目標。前者有可辨識的盤後反應，後者尚未取得官方確認。台積電第五廠動土是已知投資計畫進度，不是增額。
 
 - NVIDIA 在正規盤已反映延期傳聞，正式披露後再弱；台灣部分受管制產品出貨正受重評，但未宣布砍單或重編。
 - OpenAI 的收入進度仍是媒體報導；Oracle 股票與自身信用利差同時承壓，值得觀察其融資及客戶付款條件。
-- 台積電美國承諾是多年資本支出（CapEx）配置訊號，不等於立即下修台灣產量。正式分年預算仍待披露。
+- 台積電第五廠動土獲公司公告確認，但承諾總額不變，不調整台灣或美國的資本支出（CapEx）假設。
 - 費半顯著跑輸，然而美債殖利率回落、S&P 多數成分上漲。這較像科技曝險重估，不像新一輪全市場緊縮。
 
 ## 今日三大市場訊號（TODAY TOP 3 MARKET SIGNALS）
@@ -38,13 +40,12 @@ VIX 前日為 18.46；12/4 供應商日結代理報 21.80，未取得同步 Cboe
 
 **區分定價（INFERENCE）：** 殖利率下跌和晶片股下跌同時出現，排除「今天只是利率升高」這種單因解釋，不能量化各事件對指數的貢獻。HY 348bp、IG 93bp 是 12/3，還不能驗證週五全市場信用反應。
 
-## 市場影響力前三大事件（TOP 3 MARKET IMPACT EVENTS）
+## 市場影響力主要事件（TOP MARKET IMPACT EVENTS）
 
 | 排名／事件 | 影響分數 | 證據等級 | 定價狀態 |
 |---|---|---|---|
 | 1｜NVIDIA 季報延期，揭露內控重大缺失 | 92／100 | A：原件＋獨立財經報導 | 日盤已有預期；盤後新增折價，實際交付待核 |
 | 2｜OpenAI 據報未達內部營收目標，AI 個券承壓 | 85／100 | B−：內部數字未獲正式確認；市場報價可核 | 股、債已反映部分風險；非訂單取消 |
-| 3｜台積電美國投資承諾再增千億美元 | 81／100 | B+：官方活動可核，金額為具名說法及獨立報導 | 產能配置重估；未見獨立盤中事件報酬 |
 
 分數衡量影響而非機率。幅度 25%、廣度 20%、基本面 20%、估值與股價 15%、延續性 10%、台灣外溢 10%；分數只用作排序，幾分差距不代表可精確估計市場反應。
 
@@ -92,34 +93,12 @@ ORCL ↓9.4%，Reuters 所引 2031 年債券殖利率達 8.47%，公司 CDS 上�
 
 看 Oracle 財報與融資文件、主要雲廠資本支出、CoreWeave 具名合約及實際付款。只有交付排程、付款與資本支出多項同向下修才確認外溢；若訂單維持、信用利差回補，單日股債跌勢不宜外推。
 
-### 3｜台積電美國投資承諾再增千億美元
-
-- **事實（FACT）／時間：** 12/4 美東亞利桑那第五廠動土，Reuters 15:05 ET 引述魏哲家再投 1,000 億美元。華郵及 CNBC 報導累計 3,650 億美元；官方活動畫面與 DVIDS 時段可核，未取得按年、按廠書面預算。
-- **原先預期（MARKET EXPECTATION）：** 7 月 NIST 已確認原承諾 2,650 億美元。這次增幅約 37.7%，不是重複加總 7 月公告；無可比市場共識。
-- **分數理由：** 直接作用於多年產能和台灣配置，影響設備與供應鏈（Supply Chain），但無法隔離宣布對股價的作用，也還沒形成可追蹤的新增機台訂單。
-
-#### 市場解讀
-
-**推論（INFERENCE）：** 美國先進製程投資可降低客戶對單一地理集中度的疑慮。交付前需設備、人員和良率爬坡，海外初期營收與毛利率（Gross Margin）不會與投資承諾同步。須用稼動率、折舊、補貼、各廠量產節點拋開名目總額看回報。
-
-#### 市場定價
-
-台股現貨收 2,260 元、↓2.38%，在美國活動前；美股 ADR 正規盤近 ↓5%，消息前已下跌。費半及亞洲晶片同時承壓，兩地收盤跨時區，沒有可信的宣布後單獨漲跌歸因。
-
-#### 反向證據
-
-台積電 Q4 營收指引仍為 523–543 億美元；未同時宣布調降台灣先進封裝（Advanced Packaging）、CoWoS 或先進製程的數量。新支出需要多年，與週一短線價格相對比並不能判斷訂單變化。
-
-#### 下一催化劑
-
-等台積電法說、重大訊息、建廠時程、補貼／融資及台灣資本配置。若書面確認增量、營運分階段，長期供應鏈訊號成立；若僅重述舊投資或未能落地，額外產能推論降級。
-
 ## 重要個股事件掃描
 
 | 個股 | 關聯事件 | 價格窗口 | 觀察 |
 |---|---|---|---|
 | NVDA | 正式文件見事件 1 | 常規收盤與盤後分開 | 要看交付與收入認列，不混入全部日跌 |
-| TSM | 美國配置見事件 3 | 台股現貨與美股異步 | 等台灣配置、量產時程和新增機台 |
+| TSM | 亞利桑那第五廠動土；確認不增額 | 台股現貨與美股異步，無可隔離的事件報酬 | 看正式採購與量產時程 |
 | MSFT | OpenAI、Azure 高相關，無新增指引 | 開盤附近 ↓1.96%；次級行情收 ↓3.66%（非官方結算） | 未核實合作條款、GPU 消耗或 Azure 指引下修 |
 | AVGO | 客製晶片與網通外溢；12/9 已排財報 | 13:01 ET 約 ↓8.65% | 用財報確認新訂單（New Orders）、集中度及網通出貨 |
 | SMCI | NVIDIA 文件提及前銷售主管相關調查背景 | 09:50 ET 約 ↓7%；正式披露後價未核 | 不構成 SMCI 違規認定；等待自身正式揭露 |
@@ -127,7 +106,7 @@ ORCL ↓9.4%，Reuters 所引 2031 年債券殖利率達 8.47%，公司 CDS 上�
 
 ## 其他重要市場事件
 
-- **Anthropic 納入 Nasdaq-100｜70／100。** Nasdaq 12/3 20:00 美東正式公布，12/21 開盤前生效；FT 獨立報導。12/3 盤中 ANT 已升約 8.3% 至 $121.04，晚於收盤發布，不能反過來歸因。權重與被動資金量尚待 12/11 揭露；屬配置需求，非新增算力營收。
+- **台積電亞利桑那第五廠動土｜不列排名。** 12/4 美東公司公告證實動土；台積電澄清承諾總額不變。台股現貨在活動前收盤，ADR 在報導前已跌，不能歸因動土。等分年採購、台灣資本配置與量產進度。
 - **台積電／Sony 日本合資獲台灣核准｜61／100。** 12/4 CNA 引述經濟部投審司確認；原合資協議已於 8 月由 Sony、台積電公告。約 2,820 億日圓出資案推進影像感測器生產，與 Arizona 的美國先進製程是兩個事件。對單日股價未能隔離；時點與客戶量仍待確認。
 
 ## 美國科技股策略（US TECH STRATEGY）
@@ -144,7 +123,7 @@ ORCL ↓9.4%，Reuters 所引 2031 年債券殖利率達 8.47%，公司 CDS 上�
 
 | 供應環節 | 可能機制 | 時間 | 證據／反證 |
 |---|---|---|---|
-| 晶圓代工／先進製程 | 美國新承諾影響地理、良率與折舊；台灣審查可能延後部分交付 | 數週到 1–3 季，建廠更長 | 動土與具名承諾；無台灣減產承諾 |
+| 晶圓代工／先進製程 | 既有美國建廠逐步影響地理、良率與折舊；台灣審查可能延後部分交付 | 數週到 1–3 季，建廠更長 | 確認動土；未證實新增支出或台灣減產 |
 | CoWoS／先進封裝、HBM／DRAM／NAND | 許可或雲廠投資持續改變才影響封裝排程、記憶體組合與庫存（Inventory） | 數週至 1–3 季 | DRAM 季度估值偏緊、個別 TLC NAND 現貨跌；不可泛化 |
 | 伺服器 ODM／PCB／CCL | 雲租戶付款和 GPU 到貨推遲，可延後出貨與入帳 | 數週至數月 | ORCL 個券承壓；仍無 ODM 訂單取消交叉證據 |
 | 散熱／電源、網通／光通訊 | 集群通電及上架節奏決定需求認列 | 數月 | 雲廠合作存續；機房工程合約與上架未逐案核實 |
@@ -152,7 +131,7 @@ ORCL ↓9.4%，Reuters 所引 2031 年債券殖利率達 8.47%，公司 CDS 上�
 
 - **事件 1：** 先看受審查品項的交付文件與排程，再看 ODM 和封裝公司是否確認營收跨季。未揭露出貨額，不量化台灣受影響訂單。
 - **事件 2：** 先看雲端客戶是否改付款與上架，再查伺服器、PCB／CCL 和光通訊出貨。Oracle 個券的壓力不是台灣訂單已下滑。
-- **事件 3：** 先看美國產能和設備拉貨時程，再核對台灣先進製程、CoWoS 安排。分年資本支出未定，不將新增美國支出當成台灣少投。
+- **台積電既有計畫：** 觀察美國設備拉貨與台灣先進製程和 CoWoS 排程，但不因動土上修美國支出或下修台灣投資。
 
 台股 40,963.46、↓2.57%，不完全反映稍後美國披露；台灣週六休市。[Bloomberg 經《海峽時報》](https://www.straitstimes.com/business/nvidia-fallout-hastens-global-investor-exodus-from-tsmc-shares)另報台積電外資持股約 68%，屬較長期部位背景，不是盤後披露的結果。
 
@@ -173,7 +152,7 @@ ORCL ↓9.4%，Reuters 所引 2031 年債券殖利率達 8.47%，公司 CDS 上�
 
 - **NVIDIA origin and confirmation:** [Form 12b-25, accession 0001045810-26-000095](https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/d6bec06a-7276-4e4e-bd57-e81cd41ea637.pdf#page=2), [11/17 Form 8-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm), [Axios](https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q), [WSJ after-hours](https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026/card/nvidia-stock-falls-afterhours-following-delay-in-quarterly-filing-rVyM5SE7zuXowXeBqiap), [Barron’s](https://www.barrons.com/articles/nvidia-stock-price-jensen-huang-10q-8c94c0fb). Exact EDGAR acceptance timestamp not independently retrieved; no later information used.
 - **OpenAI and AI credit:** [WSJ original reporting](https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56), [Reuters relay](https://www.investing.com/news/stock-market-news/openai-trails-internal-fourthquarter-revenue-targets-wsj-reports-5066184), [Oracle CDS Reuters](https://www.investing.com/news/stock-market-news/oracles-fiveyear-cds-widens-to-new-peak-bond-yield-hits-record-high-5067707), [OpenAI–AWS](https://openai.com/index/openai-aws-reinvent-2026/), [OpenAI–Oracle](https://openai.com/index/oracle-apps-in-chatgpt/), [OpenAI–Microsoft](https://openai.com/index/next-phase-of-microsoft-partnership/), [CoreWeave baseline SEC](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/coreweave3q26earningspress.htm). Reported private internal number remains unconfirmed.
-- **TSMC:** [DVIDS ceremony timing](https://www.dvidshub.net/webcast/38769), [White House video](https://www.youtube.com/watch?v=WMlw-5jlAt0), [Reuters](https://www.investing.com/news/stock-market-news/tsmc-to-invest-additional-100-billion-in-us-5067918), [Washington Post](https://www.washingtonpost.com/politics/2026/12/04/trump-tout-us-chipmaking-he-defends-embattled-nvidia-chief/), [CNBC 報導摘要](https://www.tradeprepared.com/news/rss/Imh0dHBzOi8vd3d3LmNuYmMuY29tLzIwMjYvMTIvMDQvdHNtYy1hcml6b25hLWdyb3VuZGJyZWFraW5nLXRydW1wLXN1Lmh0bWwi%3A1xZZD3%3AC0yc6-WlXWH0PvT35GZU7opMH2b977E1xh0saDvz6Lg/), [NIST July baseline](https://www.nist.gov/news-events/news/2026/07/trump-administration-secures-additional-100-billion-us-semiconductor), [TSMC IR](https://investor.tsmc.com/english/quarterly-results/2026/q3), [Sony original agreement](https://www.sony.com/en/SonyInfo/IR/news/20260811_E.pdf#page=2), [CNA regulatory milestone](https://focustaiwan.tw/business/202612040021)。
+- **TSMC 勘誤：** [台積電動土公告](https://pr.tsmc.com/chinese/news/3358)、[台積電向 Reuters 澄清](https://www.fidelity.com/news/article/company-news/202612042046RTRSNEWSCOMBINED_KBN3XA03B-OUSBS_1)、[中央社獨立查證](https://focustaiwan.tw/business/202612050002)。另見 [TSMC IR](https://investor.tsmc.com/english/quarterly-results/2026/q3)、[Sony 合資協議](https://www.sony.com/en/SonyInfo/IR/news/20260811_E.pdf#page=2)與[中央社監管里程碑](https://focustaiwan.tw/business/202612040021)。
 - **Market cross-checks:** [AP close](https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06), [WSJ close](https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-openai-revenue-nvidia-controversy-weigh-b16be6b6), [MarketWatch SOX](https://www.marketwatch.com/livecoverage/stock-market-today-nasdaq-leads-dow-sp500-lower-ai-jitters-nvidia-slide-haung-testimony-jobs-data/card/stocks-end-the-week-with-sharp-losses-as-tech-selloff-accelerates-but-nasdaq-holds-on-for-a-weekly-gain-Ts8L78EuPCtRKFDoNIt3), [WSJ rates](https://www.wsj.com/finance/jgb-yields-rise-ahead-of-u-s-jobs-data-8ac2e1ae), [Market close vendor / VIX proxy](https://portfolio-terminal.com/markets/stock-market-close/december-4-2026), [BLS](https://www.bls.gov/news.release/empsit.nr0.htm), [FRED real yield](https://fred.stlouisfed.org/series/DFII10), [FRED HY](https://fred.stlouisfed.org/series/BAMLH0A0HYM2), [FRED IG](https://fred.stlouisfed.org/series/BAMLC0A0CM), [Reuters FX](https://www.kitco.com/news/off-the-wire/2026-12-04/dollar-drops-after-jobs-report-still-week), [Fed calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm).
 - **Taiwan, industry and selected stocks:** [TWSE](https://www.twse.com.tw/en/exchangeReport/MI_INDEX?response=html), [TWSE foreign](https://www.twse.com.tw/en/trading/foreign/bfi82u.html?report1=month), [TAIFEX](https://www.taifex.com.tw/enl/eng3/futContractsDate), [Taiwan FX and chip session comparison](https://taipeiticker.com/zh-tw/2026-12-04-pm.html), [TrendForce DRAM](https://www.trendforce.com/presscenter/news/20261201-13333.html), [TrendForce NAND](https://www.trendforce.com/news/2026/12/02/insights-memory-spot-price-update-512gb-tlc-wafer-spot-prices-fall-8-18-on-weak-nand-demand-outlook-for-the-coming-quarter/), [個股行情代理](https://www.marketalleys.com/post/marketalleys-closing-tape-2026-12-04)、[盤中行情](https://www.stocktitan.net/articles/stock-market-today-live-december-4-2026)、[Broadcom 12/9 IR](https://investors.broadcom.com/), [Nasdaq ANT notice](https://ir.nasdaq.com/node/111401/pdf#page=1), [FT ANT](https://www.ft.com/content/70191d93-55a9-415c-98a0-b0791749739d)。
 - **Universe scan and exclusions:** [AWS re:Invent](https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates), [Google Cloud technical updates](https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud), [Gemini](https://blog.google/products/gemini/), [Copilot](https://www.microsoft.com/en-us/copilot/blog/), [Azure](https://azure.microsoft.com/en-us/blog/), [Anthropic](https://www.anthropic.com/news), [OpenAI newsroom](https://openai.com/news/), [OpenAI limited service incident](https://status.openai.com/incidents/01M917EE0Y1DMFPWYC5PNV4KP1), [DoorDash materiality screen](https://www.washingtonpost.com/business/2026/12/04/doordash-says-hackers-deployed-automated-ai-tools-breach-user-data/). Cognition raise and CoreWeave reported syndication were already covered before this window ([Reuters Cognition](https://www.investing.com/news/stock-market-news/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round-5065329), [CoreWeave Dec 3 coverage](https://new.streetinsider.com/dr/news.php?id=27433843)); no new signed terms verified inside it. No new sector-altering M&A, procurement or independent export-control rule verified. Regional/platform incidents not ranked without evidence of broad equity impact. Several issuer landing pages returned read errors; market/IR/SEC evidence used where available without treating missing data as no event.
