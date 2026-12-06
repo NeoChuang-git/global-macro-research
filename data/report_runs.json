@@ -960,6 +960,22 @@
       "title": "Global Daily Brief｜NVIDIA 季報延期與內控缺失，AI 股分別重估合規與訂單風險",
       "topic": null
     },
+    "GDB-20261206-0730": {
+      "coverage_end_taipei": "2026-12-06T07:30:00+08:00",
+      "coverage_start_taipei": "2026-12-05T07:30:00+08:00",
+      "generated_at_taipei": "2026-12-06T07:37:27+08:00",
+      "html_path": "reports/daily/Global_Daily_Brief_2026-12-06.html",
+      "html_sha256": "cb07f90ca2df8255c89187e2cc635a383d6035b200c3115c3357a53ac27e6c7c",
+      "markdown_path": "reports/daily/Global_Daily_Brief_2026-12-06.md",
+      "markdown_sha256": "5c92f8b67f6eb2382c584daef9dd41ba73708715e175e0807dcee23dd65df745",
+      "report_type": "GLOBAL_DAILY_BRIEF",
+      "risk_light": "YELLOW",
+      "run_id": "GDB-20261206-0730",
+      "slug": "nvidia-export-controls",
+      "source_document_id": null,
+      "title": "Global Daily Brief｜輝達國會證詞公開，台灣 AI 出貨先看合規與交付",
+      "topic": null
+    },
     "MEW-20260903-0003-LRD": {
       "coverage_end_taipei": "2026-09-03 00:03:00+08:00",
       "coverage_start_taipei": "2026-09-02 00:00:00+08:00",
