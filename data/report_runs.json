@@ -3855,6 +3855,22 @@
       "source_document_id": null,
       "title": "Weekly Global Macro & Investment Strategy｜利率回落未救科技股，通膨擴散下等待獲利與資金流雙重確認",
       "topic": null
+    },
+    "WKS-20261206-2000": {
+      "coverage_end_taipei": "2026-12-06T20:00:00+08:00",
+      "coverage_start_taipei": "2026-11-29T20:00:00+08:00",
+      "generated_at_taipei": "2026-12-06T20:04:32+08:00",
+      "html_path": "reports/weekly/Weekly_Strategy_2026-12-06.html",
+      "html_sha256": "056a9d3a9099c256975368bc2dc596c0864181eca2e7c6ec2df38b7969d56067",
+      "markdown_path": "reports/weekly/Weekly_Strategy_2026-12-06.md",
+      "markdown_sha256": "d35edebe40017e47aa992e2024a80aedb655180cc96e0fe39c0f0eabead5bebb",
+      "report_type": "WEEKLY_STRATEGY",
+      "risk_light": "YELLOW",
+      "run_id": "WKS-20261206-2000",
+      "slug": "weekly_strategy",
+      "source_document_id": null,
+      "title": "Weekly Global Macro & Investment Strategy｜AI 出貨未轉弱，先防折現率與合規雙重重定價",
+      "topic": null
     }
   },
   "schema_version": 1
