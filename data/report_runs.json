@@ -3808,6 +3808,22 @@
       "title": "Global Macro Early Warning｜台股早盤重挫5%，AI供應鏈估值風險擴散",
       "topic": null
     },
+    "MTW-20261207-2000-us-chip-followthrough": {
+      "coverage_end_taipei": "2026-12-07T20:00:00+08:00",
+      "coverage_start_taipei": "2026-12-07T19:00:00+08:00",
+      "generated_at_taipei": "2026-12-07T20:04:09+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-07_2000_us-chip-followthrough.html",
+      "html_sha256": "148c20f3b900c0383f915598208e43b427575692f8a4b49e9ec5302b703af832",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-07_2000_us-chip-followthrough.md",
+      "markdown_sha256": "21a1a5ba45ab0210236aa8ad837c0fe30f4efa7b2634c1ca65f29fa66d9b9d57",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261207-2000-us-chip-followthrough",
+      "slug": "us-chip-followthrough",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜美國晶片股盤前續跌，台股估值壓力獲跨市場確認",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
