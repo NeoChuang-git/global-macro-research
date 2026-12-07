@@ -1,0 +1,1088 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Global Macro Early Warning｜美國消費信用低於預期，循環貸款轉縮 · 2026-12-08 05:00:00</title>
+<style>
+:root {
+  color-scheme: light;
+  --bg-primary: #f8fafc;
+  --bg-surface: #ffffff;
+  --bg-surface-raised: #f1f5f9;
+  --bg-surface-hover: #e2e8f0;
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #64748b;
+  --border: #e2e8f0;
+  --border-subtle: #cbd5e1;
+  --accent: #0284c7;
+  --accent-light: #e0f2fe;
+  --accent-glow: rgba(2, 132, 199, 0.08);
+
+  /* Callout Colors */
+  --callout-bg: #f8fafc;
+  --callout-thesis-border: #0284c7;
+  --callout-thesis-bg: #f0f9ff;
+  --callout-risk-border: #f97316;
+  --callout-risk-bg: #fff7ed;
+  --callout-strategy-border: #8b5cf6;
+  --callout-strategy-bg: #f5f3ff;
+  --callout-catalyst-border: #10b981;
+  --callout-catalyst-bg: #ecfdf5;
+
+  /* Card & Chips */
+  --card-bg: #ffffff;
+  --card-border: #e2e8f0;
+  --chip-bg: #f1f5f9;
+  --chip-text: #334155;
+  --chip-border: #cbd5e1;
+
+  /* Risk Lights */
+  --risk-green-bg: #ecfdf5; --risk-green-text: #059669; --risk-green-border: #a7f3d0;
+  --risk-yellow-bg: #fefce8; --risk-yellow-text: #d97706; --risk-yellow-border: #fef08a;
+  --risk-orange-bg: #fff7ed; --risk-orange-text: #ea580c; --risk-orange-border: #fed7aa;
+  --risk-red-bg: #fef2f2; --risk-red-text: #dc2626; --risk-red-border: #fecaca;
+
+  /* Table */
+  --table-zebra: #f8fafc;
+  --table-hover: #f1f5f9;
+  --table-header-bg: #f1f5f9;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg-primary: #0f172a;
+    --bg-surface: #1e293b;
+    --bg-surface-raised: #334155;
+    --bg-surface-hover: #475569;
+    --text-primary: #f8fafc;
+    --text-secondary: #94a3b8;
+    --text-muted: #64748b;
+    --border: #334155;
+    --border-subtle: #475569;
+    --accent: #38bdf8;
+    --accent-light: rgba(56, 189, 248, 0.15);
+    --accent-glow: rgba(56, 189, 248, 0.12);
+
+    --callout-bg: #1e293b;
+    --callout-thesis-border: #38bdf8;
+    --callout-thesis-bg: rgba(56, 189, 248, 0.08);
+    --callout-risk-border: #fb923c;
+    --callout-risk-bg: rgba(249, 115, 22, 0.08);
+    --callout-strategy-border: #a78bfa;
+    --callout-strategy-bg: rgba(167, 139, 250, 0.08);
+    --callout-catalyst-border: #34d399;
+    --callout-catalyst-bg: rgba(52, 211, 153, 0.08);
+
+    --card-bg: #1e293b;
+    --card-border: #334155;
+    --chip-bg: #334155;
+    --chip-text: #cbd5e1;
+    --chip-border: #475569;
+
+    --risk-green-bg: rgba(16, 185, 129, 0.15); --risk-green-text: #34d399; --risk-green-border: rgba(16, 185, 129, 0.3);
+    --risk-yellow-bg: rgba(245, 158, 11, 0.15); --risk-yellow-text: #fbbf24; --risk-yellow-border: rgba(245, 158, 11, 0.3);
+    --risk-orange-bg: rgba(249, 115, 22, 0.15); --risk-orange-text: #fb923c; --risk-orange-border: rgba(249, 115, 22, 0.3);
+    --risk-red-bg: rgba(239, 68, 68, 0.15); --risk-red-text: #f87171; --risk-red-border: rgba(239, 68, 68, 0.3);
+
+    --table-zebra: rgba(255, 255, 255, 0.02);
+    --table-hover: rgba(56, 189, 248, 0.06);
+    --table-header-bg: #334155;
+  }
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.8;
+  font-size: 17px;
+  font-feature-settings: "tnum" 1, "cv02" 1, "cv03" 1, "cv04" 1;
+  -webkit-font-smoothing: antialiased;
+  padding: 24px 16px;
+  overflow-x: hidden;
+}
+
+/* Layout Containers: Narrative & Content Presentation */
+.report-container {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 24px 20px 48px;
+  position: relative;
+}
+
+.report-narrative {
+  width: 100%;
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Wide Content Presentation */
+.wide-content {
+  width: 100%;
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Hero Header */
+.hero-header {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 24px 28px;
+  margin-bottom: 32px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.hero-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.hero-type-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.hero-run-id {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.hero-run-id code {
+  background: var(--bg-surface-raised);
+  padding: 2px 6px;
+  border-radius: 4px;
+  color: var(--accent);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+.hero-title {
+  font-size: 1.75rem;
+  font-weight: 750;
+  letter-spacing: -0.025em;
+  color: var(--text-primary);
+  line-height: 1.32;
+  margin-bottom: 12px;
+}
+
+.hero-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.hero-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 8px;
+  background: var(--bg-surface-raised);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+/* Typography & Headings */
+.report-narrative p {
+  margin: 0 0 1.25rem;
+  line-height: 1.8;
+  color: var(--text-primary);
+}
+
+strong {
+  font-weight: 650;
+  color: var(--text-primary);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-primary);
+  line-height: 1.35;
+  letter-spacing: -0.015em;
+}
+
+h2 {
+  font-size: 1.45rem;
+  font-weight: 700;
+  margin: 3.5rem 0 1.2rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 2px solid var(--accent);
+}
+
+h3 {
+  font-size: 1.22rem;
+  font-weight: 700;
+  margin: 2.5rem 0 1rem;
+}
+
+h4 {
+  font-size: 1.05rem;
+  font-weight: 650;
+  margin: 1.8rem 0 0.6rem;
+  color: var(--accent);
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--border);
+  margin: 3rem auto;
+  width: 100%;
+}
+
+ul, ol {
+  margin: 1rem 0 1.5rem 1.5rem;
+  padding: 0;
+}
+
+li {
+  margin-bottom: 0.65rem;
+  line-height: 1.7;
+}
+
+/* Callouts */
+.callout {
+  margin: 1.8rem 0;
+  padding: 1.1rem 1.35rem;
+  border-left: 4px solid var(--accent);
+  border-radius: 0 10px 10px 0;
+  background: var(--callout-bg);
+  border-top: 1px solid var(--border);
+  border-right: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.callout p {
+  margin: 0;
+  line-height: 1.75;
+}
+
+.callout-thesis {
+  border-left-color: var(--callout-thesis-border);
+  background: var(--callout-thesis-bg);
+}
+
+.callout-risk {
+  border-left-color: var(--callout-risk-border);
+  background: var(--callout-risk-bg);
+}
+
+.callout-strategy {
+  border-left-color: var(--callout-strategy-border);
+  background: var(--callout-strategy-bg);
+}
+
+.callout-catalyst {
+  border-left-color: var(--callout-catalyst-border);
+  background: var(--callout-catalyst-bg);
+}
+
+/* Analysis Cards */
+.analysis-card {
+  margin: 2.4rem 0;
+  padding: 1.8rem 2rem;
+  border: 1px solid var(--card-border);
+  border-radius: 14px;
+  background: var(--card-bg);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.analysis-card:hover {
+  border-color: var(--border-subtle);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.07);
+}
+
+.analysis-card > h3:first-child {
+  margin-top: 0;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid var(--border);
+  font-size: 1.25rem;
+  font-weight: 750;
+  line-height: 1.4;
+  color: var(--text-primary);
+}
+
+/* Analysis Card Subsections */
+.analysis-card h4.subheading-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 6px;
+  background: var(--bg-surface-raised);
+  border: 1px solid var(--border);
+  margin: 1.6rem 0 0.65rem;
+  color: var(--text-primary);
+  letter-spacing: 0.02em;
+}
+
+.analysis-card h4.sub-market {
+  color: var(--callout-thesis-border);
+  border-left: 3px solid var(--callout-thesis-border);
+  background: var(--callout-thesis-bg);
+}
+
+.analysis-card h4.sub-pricing {
+  color: var(--callout-strategy-border);
+  border-left: 3px solid var(--callout-strategy-border);
+  background: var(--callout-strategy-bg);
+}
+
+.analysis-card h4.sub-counter {
+  color: var(--callout-risk-border);
+  border-left: 3px solid var(--callout-risk-border);
+  background: var(--callout-risk-bg);
+}
+
+.analysis-card h4.sub-catalyst {
+  color: var(--callout-catalyst-border);
+  border-left: 3px solid var(--callout-catalyst-border);
+  background: var(--callout-catalyst-bg);
+}
+
+/* Meta Chips */
+.meta-chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 1rem 0 1.25rem;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 10px;
+  border-radius: 6px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  background: var(--chip-bg);
+  color: var(--chip-text);
+  border: 1px solid var(--chip-border);
+  line-height: 1.35;
+}
+
+.chip-score {
+  font-weight: 700;
+  color: var(--accent);
+  background: var(--accent-light);
+  border-color: var(--accent);
+}
+
+.chip-evidence, .chip-confidence, .chip-severity, .chip-persistence {
+  color: var(--text-secondary);
+}
+
+/* Direction Indicators */
+.direction {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.direction-up { color: #0284c7; }
+.direction-down { color: #7c3aed; }
+.direction-improving { color: #059669; }
+.direction-worsening { color: #dc2626; }
+.direction-flat { color: var(--text-secondary); }
+
+/* Risk Lights */
+.risk-chip, .risk {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-size: 0.82rem;
+  line-height: 1.3;
+}
+
+.risk-green { background: var(--risk-green-bg); color: var(--risk-green-text); border: 1px solid var(--risk-green-border); }
+.risk-yellow { background: var(--risk-yellow-bg); color: var(--risk-yellow-text); border: 1px solid var(--risk-yellow-border); }
+.risk-orange { background: var(--risk-orange-bg); color: var(--risk-orange-text); border: 1px solid var(--risk-orange-border); }
+.risk-red { background: var(--risk-red-bg); color: var(--risk-red-text); border: 1px solid var(--risk-red-border); }
+
+/* State Transitions */
+.state-transition {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: var(--bg-surface-raised);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  border: 1px solid var(--border);
+}
+
+.state-prior { color: var(--text-secondary); }
+.transition-arrow { color: var(--accent); font-weight: bold; }
+.state-current { color: var(--text-primary); font-weight: 600; }
+
+/* Tables */
+.table-scroll {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin-top: 1.5rem;
+  margin-bottom: 2rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg-surface);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.02);
+}
+
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.92rem;
+  text-align: left;
+  min-width: 680px;
+}
+
+th {
+  background: var(--table-header-bg);
+  color: var(--text-primary);
+  font-weight: 650;
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  padding: 11px 15px;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+  letter-spacing: 0.01em;
+}
+
+td {
+  padding: 11px 15px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+  line-height: 1.55;
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
+tr:nth-child(even) td {
+  background: var(--table-zebra);
+}
+
+tr:hover td {
+  background: var(--table-hover);
+}
+
+.numeric {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* Only the three approved two-column Weekly tables fit the narrow viewport. */
+.weekly-local-table {
+  min-width: 0;
+}
+
+.weekly-local-table th,
+.weekly-local-table td {
+  overflow-wrap: anywhere;
+}
+
+.weekly-local-table th {
+  white-space: normal;
+}
+
+.weekly-local-table th:first-child {
+  width: 40%;
+}
+
+/* Executive Summary Grid */
+.executive-points {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  list-style: none;
+  margin: 1.25rem 0 1.75rem 0;
+  padding: 0;
+}
+
+.executive-points > li {
+  margin: 0;
+  padding: 12px 14px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  line-height: 1.6;
+  font-size: 0.92rem;
+}
+
+@media (max-width: 768px) {
+  .executive-points {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Badges */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1;
+}
+
+.badge-type {
+  background: var(--accent-light);
+  color: var(--accent);
+  border: 1px solid var(--accent);
+}
+
+.badge-topic {
+  background: var(--bg-surface-raised);
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
+}
+
+.badge-grade-A { background: var(--risk-green-bg); color: var(--risk-green-text); border: 1px solid var(--risk-green-border); }
+.badge-grade-B { background: var(--accent-light); color: var(--accent); border: 1px solid var(--accent); }
+.badge-grade-C { background: var(--risk-yellow-bg); color: var(--risk-yellow-text); border: 1px solid var(--risk-yellow-border); }
+.badge-grade-D { background: var(--risk-red-bg); color: var(--risk-red-text); border: 1px solid var(--risk-red-border); }
+
+/* Links */
+a {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px dotted rgba(2, 132, 199, 0.4);
+}
+
+a:hover {
+  border-bottom-style: solid;
+}
+
+/* Code */
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  background: var(--bg-surface-raised);
+  padding: 2px 5px;
+  border-radius: 4px;
+  font-size: 0.88em;
+}
+
+pre {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 14px;
+  overflow-x: auto;
+  margin: 16px 0;
+}
+
+pre code {
+  background: transparent;
+  padding: 0;
+}
+
+/* Footer */
+footer {
+  margin-top: 48px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+/* Responsive Overrides */
+@media (max-width: 768px) {
+  body {
+    padding: 16px 12px;
+    font-size: 16px;
+  }
+  .report-narrative p {
+    font-size: 16px;
+  }
+  h1.hero-title { font-size: 1.45rem; }
+  h2 { font-size: 1.25rem; margin-top: 2.2rem; }
+  h3 { font-size: 1.1rem; margin-top: 1.8rem; }
+  h4 { font-size: 1rem; }
+  .analysis-card {
+    padding: 1.1rem 1rem;
+    border-radius: 10px;
+  }
+}
+
+</style>
+</head>
+<body>
+<div class="report-container">
+  <div class="report-narrative">
+    
+<header class="hero-header">
+  <div class="hero-top">
+    <div class="hero-type-row">
+      <span class="badge badge-type">MACRO_TAIWAN_EARLY_WARNING</span>
+      <span class="risk-chip risk-yellow">🟡 Risk: YELLOW</span>
+      
+    </div>
+    <div class="hero-run-id">RUN_ID: <code>MTW-20261208-0500-us-consumer-credit</code></div>
+  </div>
+  <h1 class="hero-title">Global Macro Early Warning｜美國消費信用低於預期，循環貸款轉縮</h1>
+  <div class="hero-meta-row">
+    <span class="hero-chip">發布時間：2026-12-08 05:00:00</span>
+    <span class="hero-chip hero-chip-cov">涵蓋：2026-12-08 04:00:00 ~ 2026-12-08 05:00:00</span>
+  </div>
+</header>
+
+    <main class="report-content">
+      
+<h2 id="section-核心警報摘要-executive-take">核心警報摘要（EXECUTIVE TAKE）</h2>
+<blockquote class="callout">
+<p>美國 10 月消費信用增量不及市場預估的一半，循環貸款從前月增加轉為減少。這是可選消費的預警，不是銀行同步抽貸或 AI 訂單轉弱的證據。</p>
+</blockquote>
+<ul>
+<li><strong>新訊號</strong>：循環貸款拖累總增量，非循環貸款仍增加。前期同步下修，信用增長並非只是從一個未修訂的高點回落。</li>
+<li><strong>傳導有反證</strong>：紐約聯準銀行調查顯示家庭認為借款更難，但自評未來逾期機率下滑。貸款餘額下降也可能是主動還款。</li>
+<li><strong>市場未加碼定價</strong>：資料公布前美股已走弱。公布後科技仍落後，但無可靠證據把跌幅歸因給消費信貸，更未見同窗美元融資壓力。</li>
+<li><strong>台灣先看終端</strong>：美國消費型 PC、手機與一般電子通路比資料中心曝險更直接。AI 資本支出與台灣出貨仍需各自驗證。</li>
+</ul>
+<h2 id="section-訊號變化總覽-signal-delta">訊號變化總覽（SIGNAL DELTA）</h2>
+<div class="table-scroll wide-content"><table>
+<thead>
+<tr>
+<th>訊號</th>
+<th>前值→目前</th>
+<th>方向／Delta</th>
+<th class="numeric">嚴重度</th>
+<th>信心</th>
+<th>跨資產確認</th>
+<th>台灣關聯</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>美國成長動能（us_growth_momentum）</td>
+<td>消費信用月增260.9億→61.5億美元；循環由增轉減</td>
+<td><span class="direction direction-worsening">↘ 惡化</span>：可選消費少一項信用支撐；未證已減支</td>
+<td class="numeric">3/5</td>
+<td>數據高、傳導中</td>
+<td>家庭調查與就業局部呼應；市場未確認金融收緊</td>
+<td>PC、手機、消費性電子通路</td>
+</tr>
+</tbody>
+</table></div>
+<section class="analysis-card"><h3 id="section-signal-1-循環信貸轉縮-總增量明顯低於預估">Signal #1｜循環信貸轉縮，總增量明顯低於預估</h3>
+<div class="meta-chips"><span class="chip chip-score">Severity 3/5</span><span class="chip chip-confidence">Confidence 中高</span><span class="chip">TACTICAL</span><span class="chip direction direction-flat">Risk Light：<span class="state-transition"><span class="risk risk-yellow"><span class="risk risk-yellow">🟡 Yellow</span> YELLOW</span> <span class="transition-arrow"><span class="direction direction-flat">→ 持平</span></span> <span class="risk risk-yellow"><span class="risk risk-yellow">🟡 Yellow</span> YELLOW</span></span></span></div>
+<ul>
+<li><strong>事實</strong>：Fed G.19 的 10 月季調後月增量為 61.5 億美元，市場預估約 140–142 億，低約 56%；9 月由 278.4 億下修至約 260.9 億。</li>
+<li><strong>廣度</strong>：循環貸款月變動約 −29.3 億美元，非循環約 +90.9 億。取自官方年化流量除以 12，分項四捨五入不必精確相加。</li>
+<li><strong>持續性</strong>：總額仍增，8 月循環亦為負、9 月正；三個月總信用月均約 +132 億美元。不構成連續數月全面信用收縮。</li>
+<li><strong>市場反應</strong>：公布後標普、Nasdaq 與費半仍下跌；盤前與早市已承壓，未辨識出信用發布造成的新價格斷點。</li>
+<li><strong>預估與修訂</strong>：共識與原值分開。Fed 列總信用季調年化增速 1.4%，9 月現為 6.0%（初 6.4%）；不是年增率。</li>
+</ul>
+<h4 class="subheading-pill">機制</h4>
+<p>循環貸款包括信用卡。餘額減少可來自新增借款轉慢、還款增加或核貸收緊；總量不能辨別。與供給型衝擊相比，目前更直接的風險是部分邊際家庭的非必需品支出放慢。</p>
+<h4 class="subheading-pill sub-pricing">市場定價</h4>
+<p>弱信用量若由實質需求下降主導，預期盈餘（EPS）可能承壓；利率下行可部分緩衝估值（Valuation）。本輪 2 年和 10 年殖利率（Yield）尾段小幅下降，未核實資料發布點的跳動，市場仍以 Fed 升息作主情境。</p>
+<h4 class="subheading-pill sub-counter">反向證據</h4>
+<p>非循環貸款保持增加。NY Fed 調查的未來三個月自評逾期機率由 13.8% 降至 12.4%，不支持直接推論違約惡化。此調查是預期，不等同實際逾期或發卡行的核貸資料。</p>
+<h4 class="subheading-pill">台灣傳導</h4>
+<p>數週至數月內，若美國零售商下修銷售、縮短庫存（Inventory）週期，PC、手機和消費電子零組件的訂單（Order）可能先受影響。對 AI 伺服器或先進封裝不能直接套用相同彈性。</p>
+<h4 class="subheading-pill">下一確認條件</h4>
+<p>以實質消費、零售銷售、信用卡逾期及台灣消費電子外銷訂單（Export Orders）互證。若循環貸款次月反彈、實質消費持穩、台灣通路採購未轉弱，撤回本輪信用拖累加深的判斷。</p>
+</section><h2 id="section-為何重要-why-it-matters">為何重要（WHY IT MATTERS）</h2>
+<ol>
+<li><strong>數據</strong>：低於預估的總量主要由循環分項轉負驅動，不是各種消費貸款同時轉差。</li>
+<li><strong>利率／信用／流動性（Liquidity）</strong>：短債沒有因資料改變主要政策定價，企業信用利差（Credit Spread）也缺同窗新增確認。</li>
+<li><strong>產業／資金流（Flow）</strong>：終端零售與一般電子受信用較直接，AI 股價仍受各別發行人、風險部位及合規事件影響。</li>
+<li><strong>獲利／估值</strong>：若信貸下行傳至銷量及折扣，即使利率不升，企業營收（Revenue）與毛利率（Gross Margin）也可能受壓。</li>
+<li><strong>台灣</strong>：先由外銷訂單和庫存週轉確認，不能拿美國貸款餘額替代台灣實際出貨。</li>
+</ol>
+<h2 id="section-總經與政策細節-macro-policy-detail">總經與政策細節（MACRO / POLICY DETAIL）</h2>
+<div class="table-scroll wide-content"><table>
+<thead>
+<tr>
+<th>分項</th>
+<th>事實</th>
+<th>市場預期／限制</th>
+<th>判讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>美國成長與勞動</td>
+<td>Q3實質 GDP 年化增4.3%；11月非農減6千人；失業4.1→4.0%</td>
+<td>GDP 落後；非農低於預期，ETI卻由修訂108.10升至109.12</td>
+<td>弱勢有支撐，尚非全面衰退</td>
+</tr>
+<tr>
+<td>核心通膨</td>
+<td>10月核心PCE月增0.3%；家庭一年期預期3.9→3.5%</td>
+<td>三年3.3→3.2%、五年持平；調查不是實際通膨</td>
+<td>消費量弱與預期緩和方向相容，未核持續性</td>
+</tr>
+<tr>
+<td>Fed</td>
+<td>目標3.75–4.00%；無新決議</td>
+<td>本週升息25bp為主情境，不等於已宣布</td>
+<td>信貸單日不改政策路徑</td>
+</tr>
+<tr>
+<td>銀行與市場信用</td>
+<td>HY 355bp／IG94bp，前348／93bp；10月SLOOS大中企大致不變、小企較緊</td>
+<td>信用利差為12/4收盤，不能拿來解釋12/7資料發布後反應</td>
+<td>家庭信用需求與銀行授信標準分開</td>
+</tr>
+<tr>
+<td>美債供給</td>
+<td>3年得標4.819%，投標倍數2.74，較WI低0.8bp</td>
+<td>單次承接改善是已公布的反證；10年、30年待標</td>
+<td>沒有全期限融資收緊</td>
+</tr>
+<tr>
+<td>流動性</td>
+<td>SOFR 3.91%、EFFR3.89%，兩者差2bp，前4bp</td>
+<td>為最近完整營業日；MOVE／跨幣基差無本輪同步值</td>
+<td>股票波動不能替代美元融資證據</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-跨資產確認-cross-asset-confirmation">跨資產確認（CROSS-ASSET CONFIRMATION）</h2>
+<div class="table-scroll wide-content"><table>
+<thead>
+<tr>
+<th>資產</th>
+<th>觀察</th>
+<th>時窗或基準</th>
+<th>判斷</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>美國股市</td>
+<td>標普 −1.20%、Nasdaq −1.63%、SOX −4.12%、Russell 2000 −1.74%</td>
+<td>15:34–15:45 ET 附近不同時間，取截止前可重現報價，不稱收盤</td>
+<td>沿續既有賣壓，缺發布事件辨識</td>
+</tr>
+<tr>
+<td>波動及金</td>
+<td>VIX 23.68，前收21.67；現貨金3,761.49美元、跌0.8%</td>
+<td>15:08 ET VIX；金14:03 ET；MOVE較早約90.77不充當今天實值</td>
+<td>VIX 是股市風險；金債未見可靠同窗背離</td>
+</tr>
+<tr>
+<td>公債與曲線</td>
+<td>2Y 4.794%、10Y 5.003%，30Y曾報5.380%；官方前收2Y／10Y／30Y為4.79／5.01／5.37%</td>
+<td>2/10 WSJ 15:41 ET 報價，日變動 −1.0／−1.8bp；30Y不同時間；實質10/30前收2.90/2.95%</td>
+<td>2s10s約21bp；不拿曲線直接推期限溢酬</td>
+</tr>
+<tr>
+<td>匯率</td>
+<td>DXY 約104.6、當日偏弱；BOJ日盤 USD/JPY 160.77、EUR/USD 1.083；USD/TWD 32.955（前32.981）</td>
+<td>非同步；台幣為收盤，DXY為美股日內</td>
+<td>不支持美元同步緊張</td>
+</tr>
+<tr>
+<td>亞洲／台灣</td>
+<td>加權 −5.07%；韓股 −0.34%、日經約 −0.54%、滬指約 −0.50%、港股約 +0.3%</td>
+<td>各地現貨收盤；與美股盤中分列</td>
+<td>台灣弱於亞洲多數同業，不能視為亞洲同幅下跌</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="section-能源五項固定核對">能源五項固定核對</h3>
+<div class="table-scroll wide-content"><table>
+<thead>
+<tr>
+<th>指標／單位</th>
+<th>最新合格觀察及時間</th>
+<th>前值與變化</th>
+<th>歷史與品質</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>JKM 一月，美元／MMBtu</td>
+<td>UNAVAILABLE；12/7 未核同口徑評估或近月報價</td>
+<td>12/4 日本 JOGMEC 轉述一月交付現貨低 24 美元區間；非同一可比序列</td>
+<td>1D／5D／7D／20D、區間、百分位不可核</td>
+</tr>
+<tr>
+<td>TTF 一月，EUR／MWh</td>
+<td>75.675，12/7 15:22:23 ET，延遲盤中值非結算</td>
+<td>週五80.203；1D −5.65%、5D／7日約−11.83%、20D約−8.27%</td>
+<td>此前20工作日約76.55–97.74；本輪仍在此前低點下方；百分位未核</td>
+</tr>
+<tr>
+<td>Brent 二月，美元／桶</td>
+<td>89.89，12/7 結算；Reuters</td>
+<td>前91.63；1D −1.90%、5D／7日−0.61%、20D約−2.90%</td>
+<td>此前近月20日約85.63–98.43；在區間內，回溯可能含換月</td>
+</tr>
+<tr>
+<td>WTI 一月，美元／桶</td>
+<td>81.59，12/7 結算；Reuters，另一報價表同值</td>
+<td>前83.15；1D −1.88%、5D／7日−0.98%、20D約−4.78%</td>
+<td>此前近月20日約79.07–90.12；在區間內；百分位未核</td>
+</tr>
+<tr>
+<td>EU 儲氣，% full</td>
+<td>60.79%，12/6 氣日；兩個取自 AGSI+ 的公開代理，暫定</td>
+<td>前一氣日 GIE 61.33%；估計1D −0.54pp、7D −4.27pp；5D約−3.3pp，20D不報</td>
+<td>同日五年代理基準80.4%，低19.6pp；GIE首頁日期與數值未同步，未當官方新讀值</td>
+</tr>
+</tbody>
+</table></div>
+<p>TTF 跌破區間為已知訊號，且達中度幅度，未達 1D／5D 材料門檻。原油也同向下降，配合供給證據，符合價格廣度的觀察條件；歐洲有美國 LNG 到貨與挪威流量恢復的供給證據，油市有 EIA 庫存上升及 IEA 第四季盈餘預期作支持。</p>
+<p>但已知歐洲儲氣遠低於同季常態，7 日去庫仍快；亞洲基準、航運成本及近端曲線未完整同步，沒有可驗的本輪新增受影響流量占比。全球能源風險不因油氣報價同跌而判定全面改善，亦不升燈。</p>
+<h2 id="section-證據與反向證據-evidence-vs-counter-evidence">證據與反向證據（EVIDENCE VS COUNTER-EVIDENCE）</h2>
+<div class="table-scroll wide-content"><table>
+<thead>
+<tr>
+<th>命題</th>
+<th>支持</th>
+<th>反向證據／缺口</th>
+<th>判定</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>可選消費信用動能轉弱</td>
+<td>Fed數據及兩家日曆的市場共識，NY Fed家庭信用觀感亦弱</td>
+<td>餘額是淨值，不能辨別拒貸、還款與消費；三月平均仍正</td>
+<td>成長訊號邊際惡化</td>
+</tr>
+<tr>
+<td>信用市場已回應新資料</td>
+<td>事後仍見股票下跌</td>
+<td>下跌早於發布，沒有同窗 CDX、美元跳升或2Y急變</td>
+<td>不能做事件歸因</td>
+</tr>
+<tr>
+<td>美國實體風險傳至台灣半導體</td>
+<td>台幣以外的全球風險資產偏弱，台股日盤電子弱</td>
+<td>企業前瞻指引（Guidance）、實質出貨及不同終端用途尚未互證</td>
+<td>先檢查消費型零組件，不能泛化 AI</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-台灣傳導-taiwan-transmission">台灣傳導（TAIWAN TRANSMISSION）</h2>
+<div class="table-scroll wide-content"><table>
+<thead>
+<tr>
+<th>通道</th>
+<th>時間</th>
+<th>觀察及反證</th>
+<th>後續</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>估值</td>
+<td>即時</td>
+<td>台積電現貨 2,140 元、−5.31%；ADR下午可驗 340.90 美元、−4.89%（15:56 ET），非同步</td>
+<td>對照台指夜盤、新一日現貨與 SOX 收盤</td>
+</tr>
+<tr>
+<td>消費外需</td>
+<td>數週至數月</td>
+<td>台灣10月外銷單仍高增；新消費信用讀值只提高美國非AI終端的關注度</td>
+<td>11月出口，產品拆分、渠道去化與公司新訂單</td>
+</tr>
+<tr>
+<td>金融條件</td>
+<td>即時／數週</td>
+<td>外資現貨淨賣107.07億（前412.18億），期貨淨空96,978口（前103,586口）</td>
+<td>查量與同向匯率，不從淨賣推定資金出境</td>
+</tr>
+<tr>
+<td>匯率及能源</td>
+<td>即時／數週至數月</td>
+<td>台幣日盤收強，LNG採購與電費取決於到岸長約與政策，不能直接套 TTF</td>
+<td>驗證台幣與日本／亞洲 LNG 新評估、實際輸入物價</td>
+</tr>
+<tr>
+<td>日本／中國放大器</td>
+<td>數週至數月／1–3季</td>
+<td>日圓與套息結構、日本設備成本和中國終端外需可放大；現無同窗證明</td>
+<td>日本GDP、中國貿易資料及產業訂單</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-產業-股票敏感度-industry-equity-sensitivity">產業／股票敏感度（INDUSTRY / EQUITY SENSITIVITY）</h2>
+<ul>
+<li><strong>PC、手機、消費性零組件</strong>：零售信用敏感度較高。應追通路庫存、促銷折扣和下一季訂單；還不能據美國餘額變化判定台灣單一公司盈餘下降。</li>
+<li><strong>AI 伺服器、先進封裝（Advanced Packaging）與記憶體</strong>：看大型客戶資本支出（CapEx）、先進製程供應、交貨及合約價。股價相對走弱與企業支出取消是兩個命題。</li>
+<li><strong>石化、航運與電力密集製造</strong>：若油氣低價延續且台幣穩定，部分輸入成本可降低；低氣庫、航路成本、電價與油輪運價仍可能抵銷。缺公司對沖或政策證據不做個股受益判斷。</li>
+</ul>
+<h2 id="section-市場週期-vs-基本面週期">市場週期 vs 基本面週期</h2>
+<p><strong>市場週期（Market Cycle）</strong>：費半弱勢已擴及小型股，並在本輪前出現。<strong>基本面週期（Fundamental Cycle）</strong>：新信貸資料支持可選消費風險，但未證實出貨或企業信用品質下滑。</p>
+<p>台灣 PMI 仍在擴張區、但新訂單（New Orders）比前月放慢。台積電既有第四季營收指引與鴻海 11 月營收仍是反證；WSTS 第三季晶片銷售與 SEMI 設備出貨均為較慢的背景證據。</p>
+<h2 id="section-分類與風險燈號變化-classification-risk-light-delta">分類與風險燈號變化（CLASSIFICATION &amp; RISK LIGHT DELTA）</h2>
+<p><strong>TACTICAL <span class="direction direction-flat">→ 持平</span> TACTICAL｜<span class="state-transition"><span class="risk risk-yellow">🟡 YELLOW</span> <span class="transition-arrow">→</span> <span class="risk risk-yellow">🟡 YELLOW</span></span>。</strong> 消費信用意外幅度具辨識性，有家庭調查與前期非農支持監測，但各指標不是同一時間與口徑。尚未見股票以外市場同步惡化，持續性與原基本面叉驗也不足，不判為趨勢形成或體制轉換。</p>
+<h2 id="section-情境矩陣-scenario-matrix">情境矩陣（SCENARIO MATRIX）</h2>
+<div class="table-scroll wide-content"><table>
+<thead>
+<tr>
+<th>情境</th>
+<th>驗證組合</th>
+<th>台灣含意</th>
+<th>何時撤回</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>基準：可選品需求放緩</td>
+<td>信用低於前期但企業利差未擴，零售小幅降速</td>
+<td>入門消費電子先觀察，AI需獨立判斷</td>
+<td>循環貸款、零售及訂單回升</td>
+</tr>
+<tr>
+<td>風險擴大：實質需求與授信俱弱</td>
+<td>循環連縮、實質消費與就業轉差，信用及波動共振</td>
+<td>庫存週期拉長，外需及毛利率承壓</td>
+<td>貸款與消費反彈、信用利差收斂</td>
+</tr>
+<tr>
+<td>反證：家庭去槓桿而非需求轉弱</td>
+<td>還款增加、逾期未升、實質消費保持韌性</td>
+<td>通路壓力有限，回到估值及供應鏈評估</td>
+<td>零售銷量和獨立實體數據共同下修</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-下一確認條件-next-confirmation">下一確認條件（NEXT CONFIRMATION）</h2>
+<blockquote class="callout">
+<p>先核查美國實質支出和逾期，再把信用訊號外推到台灣訂單。若信貸弱勢沒有離開家庭循環貸款這個分項，保留戰術判斷，不升燈。</p>
+</blockquote>
+<ul>
+<li><strong>即時</strong>：美股正式收盤、台指期夜盤、企業信用定價。觀察是否和美元、利率及外資同步，不能從 VIX 單點升級。</li>
+<li><strong>台北時間</strong>：12/08 21:30 美國生產率及單位勞動成本修訂；12/09 16:00 台灣出口；12/10 03:00 Fed，12/10 21:30 美國 CPI。</li>
+<li><strong>基本面</strong>：跟進台積電月度營收、Broadcom 財報、零售銷售及下一期實質 PCE、G.19 與銀行逾期。非循環分項若也持續轉負，再判廣度升高。</li>
+</ul>
+<h2 id="section-source-audit">SOURCE AUDIT</h2>
+<ul>
+<li><strong>家庭信用和實體</strong>
+<ul>
+<li><a href="https://www.federalreserve.gov/releases/g19/current/" rel="noopener noreferrer" target="_blank">Fed G.19</a>；</li>
+<li><a href="https://www.investing.com/economic-calendar/united-states-consumer-credit-52" rel="noopener noreferrer" target="_blank">Investing 實值／共識</a>；</li>
+<li><a href="https://tradingeconomics.com/united-states/consumer-credit-change" rel="noopener noreferrer" target="_blank">Trading Economics 實值／共識</a>；</li>
+<li><a href="https://www.newyorkfed.org/newsevents/news/research/2026/20261207" rel="noopener noreferrer" target="_blank">NY Fed 11月家庭調查</a>；</li>
+<li><a href="https://www.bls.gov/news.release/empsit.nr0.htm" rel="noopener noreferrer" target="_blank">BLS</a>；</li>
+<li><a href="https://www.bea.gov/data/gdp/gross-domestic-product" rel="noopener noreferrer" target="_blank">BEA GDP</a>；</li>
+<li><a href="https://www.bea.gov/data/personal-consumption-expenditures-price-index" rel="noopener noreferrer" target="_blank">BEA PCE</a>；</li>
+<li><a href="https://www.sca.isr.umich.edu/" rel="noopener noreferrer" target="_blank">密大調查</a></li>
+<li>調查、GDP、信用按本身統計期；年化流量除以12取得月流量。</li>
+</ul>
+</li>
+<li><strong>盤中市場</strong>
+<ul>
+<li><a href="https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/" rel="noopener noreferrer" target="_blank">Reuters 盤中</a>；</li>
+<li><a href="https://www.investing.com/indices/us-spx-500-historical-data" rel="noopener noreferrer" target="_blank">標普時間戳</a>；</li>
+<li><a href="https://www.investing.com/indices/nasdaq-composite-historical-data" rel="noopener noreferrer" target="_blank">Nasdaq</a>；</li>
+<li><a href="https://www.investing.com/indices/phlx-semiconductor-historical-data" rel="noopener noreferrer" target="_blank">SOX</a>；</li>
+<li><a href="https://www.investing.com/indices/volatility-s-p-500-historical-data" rel="noopener noreferrer" target="_blank">VIX</a>；</li>
+<li><a href="https://www.investing.com/indices/smallcap-2000-historical-data" rel="noopener noreferrer" target="_blank">Russell</a></li>
+<li>不將截點後的正式收盤稿回填。</li>
+</ul>
+</li>
+<li><strong>Fed、利率與融資</strong>
+<ul>
+<li><a href="https://www.federalreserve.gov/newsevents/2026-December.htm" rel="noopener noreferrer" target="_blank">Fed 日曆</a>；</li>
+<li><a href="https://www.treas.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve" rel="noopener noreferrer" target="_blank">Treasury 名目</a>；</li>
+<li><a href="https://www.treas.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve" rel="noopener noreferrer" target="_blank">Treasury 實質</a>；</li>
+<li><a href="https://www.wsj.com/economy/trade/u-s-treasury-yields-edge-up-feds-wednesday-policy-decision-awaited-13fb2e21" rel="noopener noreferrer" target="_blank">WSJ／Tradeweb</a>；</li>
+<li><a href="https://www.newyorkfed.org/markets/reference-rates/sofr" rel="noopener noreferrer" target="_blank">NY Fed SOFR</a>；</li>
+<li><a href="https://www.federalreserve.gov/releases/h41/20261203/h41.pdf" rel="noopener noreferrer" target="_blank">Fed H.4.1</a>；</li>
+<li><a href="https://www.federalreserve.gov/data/sloos/sloos-202610.htm" rel="noopener noreferrer" target="_blank">SLOOS</a>；</li>
+<li><a href="https://fred.stlouisfed.org/series/BAMLH0A0HYM2" rel="noopener noreferrer" target="_blank">HY OAS</a>；</li>
+<li><a href="https://fred.stlouisfed.org/series/BAMLC0A0CM" rel="noopener noreferrer" target="_blank">IG OAS</a>；</li>
+<li><a href="https://helious.io/news/auc-91282CSB8-2026-12-07/3-year-note-auction-strong" rel="noopener noreferrer" target="_blank">3年標售</a>；</li>
+<li><a href="https://www.reuters.com/world/india/gold-retreats-over-two-week-high-fed-decision-focus-2026-12-07/" rel="noopener noreferrer" target="_blank">Reuters 金價</a></li>
+<li>OAS 與隔夜融資為上一個營業日；MOVE、實質殖利率及期限溢酬沒有同窗可比資料。</li>
+</ul>
+</li>
+<li><strong>能源</strong>
+<ul>
+<li><a href="https://www.reuters.com/business/energy/oil-slips-third-session-concerns-about-rising-supplies-us-economy-2026-12-07/" rel="noopener noreferrer" target="_blank">Reuters 原油結算</a>；</li>
+<li><a href="https://www.ice.com/products/27996665/Dutch-TTF-Natural-Gas-Futures/expiry" rel="noopener noreferrer" target="_blank">ICE TTF</a>；</li>
+<li><a href="https://www.investing.com/commodities/ice-dutch-ttf-gas-c1-futures-historical-data" rel="noopener noreferrer" target="_blank">TTF 報價</a>；</li>
+<li><a href="https://www.ice.com/products/6753280/JKM-LNG-PLATTS-Future/expiry" rel="noopener noreferrer" target="_blank">ICE JKM</a>；</li>
+<li><a href="https://globallnghub.com/natural-gas-prices-weekly-update-jkm-ttf-and-henry-hub-7-december-2026/" rel="noopener noreferrer" target="_blank">JOGMEC 市場週覽</a>；</li>
+<li><a href="https://www.gie.eu/" rel="noopener noreferrer" target="_blank">GIE</a>；</li>
+<li><a href="https://gasspeicher.app/en/daily-report/2026-12-06/" rel="noopener noreferrer" target="_blank">AGSI+氣日代理</a>；</li>
+<li><a href="https://gasalpha.com/eu-storage" rel="noopener noreferrer" target="_blank">GasAlpha</a>；</li>
+<li><a href="https://www.iea.org/reports/oil-market-report-november-2026" rel="noopener noreferrer" target="_blank">IEA</a>；</li>
+<li><a href="https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=W&amp;n=PET&amp;s=WCESTUS1" rel="noopener noreferrer" target="_blank">EIA油庫</a></li>
+<li>兩個氣日代理共用 AGSI+，不是兩套獨立原始數據；價格換月、盤別和時間分開。</li>
+</ul>
+</li>
+<li><strong>台灣與亞洲</strong>
+<ul>
+<li><a href="https://www.twse.com.tw/rwd/zh/fund/BFI82U?response=html" rel="noopener noreferrer" target="_blank">TWSE 外資</a>；</li>
+<li><a href="https://www.taifex.com.tw/cht/3/futContractsDate" rel="noopener noreferrer" target="_blank">TAIFEX</a>；</li>
+<li><a href="https://www.cna.com.tw/news/afe/202612070113.aspx" rel="noopener noreferrer" target="_blank">台股收盤</a>；</li>
+<li><a href="https://www.cbc.gov.tw/tw/lp-645-1-1-60.html" rel="noopener noreferrer" target="_blank">CBC</a>；</li>
+<li><a href="https://www.investing.com/equities/taiwan-semicond.manufacturing-co-historical-data" rel="noopener noreferrer" target="_blank">台積ADR</a>；</li>
+<li><a href="https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=f9fc5a222a1148e6b642c711a7b507fb" rel="noopener noreferrer" target="_blank">台灣出口發布</a>；</li>
+<li><a href="https://www.yna.co.kr/view/AKR20261207119351008" rel="noopener noreferrer" target="_blank">韓股</a>；</li>
+<li><a href="https://www.safe.gov.cn/safe/2026/1207/28214.html" rel="noopener noreferrer" target="_blank">中國 SAFE</a>；</li>
+<li><a href="https://www.mof.go.jp/english/policy/international_policy/reference/official_reserve_assets/e0811.html" rel="noopener noreferrer" target="_blank">日本 MOF</a></li>
+<li>台股現貨與美股ADR非同窗；數據不推定匯出。</li>
+</ul>
+</li>
+<li><strong>公司與供應鏈</strong>
+<ul>
+<li><a href="https://investor.tsmc.com/english/quarterly-results/2026/q3" rel="noopener noreferrer" target="_blank">TSMC</a>；</li>
+<li><a href="https://www.honhai.com/en-us/press-center/press-releases/latest-news/2169" rel="noopener noreferrer" target="_blank">鴻海</a>；</li>
+<li><a href="https://investors.coreweave.com/news/news-details/2026/CoreWeave-Advances-Financing-Strategy-to-Fund-Existing-Backlog-Through-2027/default.aspx" rel="noopener noreferrer" target="_blank">CoreWeave</a>；</li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm" rel="noopener noreferrer" target="_blank">NVDA SEC</a>；</li>
+<li><a href="https://www.cna.com.tw/news/afe/202612060063.aspx" rel="noopener noreferrer" target="_blank">供應商聲明</a>；</li>
+<li><a href="https://www.bis.gov/media/documents/faq-12.1.2026.pdf" rel="noopener noreferrer" target="_blank">BIS</a>；</li>
+<li><a href="https://www.trendforce.com/presscenter/news/20261204-13338.html" rel="noopener noreferrer" target="_blank">TrendForce</a>；</li>
+<li><a href="https://www.semi.org/en/news-media-press-releases" rel="noopener noreferrer" target="_blank">SEMI</a>；</li>
+<li><a href="https://www.wsts.org/" rel="noopener noreferrer" target="_blank">WSTS</a></li>
+<li>股價不是訂單或庫存；未核個別公司即時客戶與毛利變動。</li>
+</ul>
+</li>
+</ul>
+<h2 id="section-結論-bottom-line">結論（BOTTOM LINE）</h2>
+<p>美國家庭循環貸款轉縮是本輪新警訊，最直接影響可選消費，不足證明全市場融資變緊。維持黃燈；用零售、實質消費及台灣終端訂單確認是否傳至營收。</p>
+
+    </main>
+    <footer>
+      Global Macro Signal Report · 2026-12-08 05:00:00 · Generated Deterministically
+    </footer>
+  </div>
+</div>
+</body>
+</html>

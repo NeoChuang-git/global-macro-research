@@ -3872,6 +3872,22 @@
       "title": "Global Macro Early Warning｜美股賣壓從晶片擴至小型股，美元融資未見同步收緊",
       "topic": null
     },
+    "MTW-20261208-0500-us-consumer-credit": {
+      "coverage_end_taipei": "2026-12-08T05:00:00+08:00",
+      "coverage_start_taipei": "2026-12-08T04:00:00+08:00",
+      "generated_at_taipei": "2026-12-08T05:00:00+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-08_0500_us-consumer-credit.html",
+      "html_sha256": "8923f0a1586c1a644c9568273f29fca396664f8c92c13ea63694a6e2c8e983f1",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-08_0500_us-consumer-credit.md",
+      "markdown_sha256": "7c35c1d660d146cb85ec580606e2dc8a060b2b8f3ed3dcc3ba8347d2a44ef837",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261208-0500-us-consumer-credit",
+      "slug": "us-consumer-credit",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜美國消費信用低於預期，循環貸款轉縮",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
