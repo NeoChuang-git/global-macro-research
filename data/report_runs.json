@@ -3840,6 +3840,22 @@
       "title": "Global Macro Early Warning｜美股開盤晶片股全面走弱，記憶體跌幅超越輝達",
       "topic": null
     },
+    "MTW-20261208-0100-inflation-expectations": {
+      "coverage_end_taipei": "2026-12-08T01:00:00+08:00",
+      "coverage_start_taipei": "2026-12-08T00:00:00+08:00",
+      "generated_at_taipei": "2026-12-08T00:58:42+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-08_0100_inflation-expectations.html",
+      "html_sha256": "0aaeae2bc0f66fe737b39c6f07a5fca0fb5152be5ab16953916890c67dbcfca6",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-08_0100_inflation-expectations.md",
+      "markdown_sha256": "6965007827325aa7d620464d2f6309bb8a827a2225e6580bbebdf5e5eee9b392",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261208-0100-inflation-expectations",
+      "slug": "inflation-expectations",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜美國短中期通膨預期同步降溫，家庭信用疑慮未退",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
