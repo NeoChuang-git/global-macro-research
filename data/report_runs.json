@@ -3824,6 +3824,22 @@
       "title": "Global Macro Early Warning｜美國晶片股盤前續跌，台股估值壓力獲跨市場確認",
       "topic": null
     },
+    "MTW-20261207-2300-chip-breadth": {
+      "coverage_end_taipei": "2026-12-07T23:00:00+08:00",
+      "coverage_start_taipei": "2026-12-07T22:00:00+08:00",
+      "generated_at_taipei": "2026-12-07T23:05:01+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-07_2300_chip-breadth.html",
+      "html_sha256": "22be8a25e35fae4d53baa7cb3abb827a62b4182d1f5be997ecf5607f0a2c56f2",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-07_2300_chip-breadth.md",
+      "markdown_sha256": "35cf01ea55b2d104dc3f44ca45bb809ec495ae1ccb08a82e1efb9124683944f4",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261207-2300-chip-breadth",
+      "slug": "chip-breadth",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜美股開盤晶片股全面走弱，記憶體跌幅超越輝達",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
