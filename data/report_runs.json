@@ -3792,6 +3792,22 @@
       "title": "Global Macro Early Warning｜NVIDIA 揭露內控重大缺失，台灣部分受管制產品出貨待釐清",
       "topic": null
     },
+    "MTW-20261207-1000-taiwan-ai-repricing": {
+      "coverage_end_taipei": "2026-12-07T10:00:00+08:00",
+      "coverage_start_taipei": "2026-12-07T09:00:00+08:00",
+      "generated_at_taipei": "2026-12-07T10:00:05+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-07_1000_taiwan-ai-repricing.html",
+      "html_sha256": "c434ad2862229ab1dcab091fb644b45dcb25d4057226db19896ec1d5377bcc86",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-07_1000_taiwan-ai-repricing.md",
+      "markdown_sha256": "76005eacfc5e1e0330a9d13cf2a72d5f0b4803b83600313b0e9ff56bc968d23b",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261207-1000-taiwan-ai-repricing",
+      "slug": "taiwan-ai-repricing",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜台股早盤重挫5%，AI供應鏈估值風險擴散",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
