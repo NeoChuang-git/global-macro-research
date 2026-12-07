@@ -3856,6 +3856,22 @@
       "title": "Global Macro Early Warning｜美國短中期通膨預期同步降溫，家庭信用疑慮未退",
       "topic": null
     },
+    "MTW-20261208-0200-equity-risk-breadth": {
+      "coverage_end_taipei": "2026-12-08T02:00:00+08:00",
+      "coverage_start_taipei": "2026-12-08T01:00:00+08:00",
+      "generated_at_taipei": "2026-12-08T02:02:36+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-08_0200_equity-risk-breadth.html",
+      "html_sha256": "9736d983dafe4edd28fd2930cfcd28e7f0e66ed026452b3de24f0b9318f7e1d2",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-08_0200_equity-risk-breadth.md",
+      "markdown_sha256": "1f3df35c3c7e0f8967cd365633518bb237d4cf21b24e27261c77ce9b32ef74af",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261208-0200-equity-risk-breadth",
+      "slug": "equity-risk-breadth",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜美股賣壓從晶片擴至小型股，美元融資未見同步收緊",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
