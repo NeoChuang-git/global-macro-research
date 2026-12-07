@@ -976,6 +976,22 @@
       "title": "Global Daily Brief｜輝達國會證詞公開，台灣 AI 出貨先看合規與交付",
       "topic": null
     },
+    "GDB-20261207-0730": {
+      "coverage_end_taipei": "2026-12-07T07:30:00+08:00",
+      "coverage_start_taipei": "2026-12-06T07:30:00+08:00",
+      "generated_at_taipei": "2026-12-07T07:32:00+08:00",
+      "html_path": "reports/daily/Global_Daily_Brief_2026-12-07.html",
+      "html_sha256": "9afbff48354143aa65bfcf5f4e8006203f4f07a7da5426871fda54cce073a112",
+      "markdown_path": "reports/daily/Global_Daily_Brief_2026-12-07.md",
+      "markdown_sha256": "dcb19eafb797d9a1e1fd6327233986cdb216842478fcc2fbdb6354909b9408b8",
+      "report_type": "GLOBAL_DAILY_BRIEF",
+      "risk_light": "YELLOW",
+      "run_id": "GDB-20261207-0730",
+      "slug": "taiwan-chip-controls",
+      "source_document_id": null,
+      "title": "Global Daily Brief｜台灣研議擴大晶片管制，輝達出貨風險仍待量化",
+      "topic": null
+    },
     "MEW-20260903-0003-LRD": {
       "coverage_end_taipei": "2026-09-03 00:03:00+08:00",
       "coverage_start_taipei": "2026-09-02 00:00:00+08:00",
