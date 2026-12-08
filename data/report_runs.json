@@ -3936,6 +3936,22 @@
       "title": "Global Macro Early Warning｜澳洲企業景況急跌，成本黏性令降息時點仍不明朗",
       "topic": null
     },
+    "MTW-20261208-1300-rba-easing-repricing": {
+      "coverage_end_taipei": "2026-12-08T13:00:00+08:00",
+      "coverage_start_taipei": "2026-12-08T12:00:00+08:00",
+      "generated_at_taipei": "2026-12-08T13:02:13+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-08_1300_rba-easing-repricing.html",
+      "html_sha256": "28a57e7924b75dc7e5a3c92e77a52a57c097d7230f0120136051044b0191de45",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-08_1300_rba-easing-repricing.md",
+      "markdown_sha256": "f9974d9a0f6f980bc2448d14212e307b4f84ca6bc83964f5105fc422d213118a",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261208-1300-rba-easing-repricing",
+      "slug": "rba-easing-repricing",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜澳洲按兵不動，市場提前押降息、澳幣觸一年低點",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
