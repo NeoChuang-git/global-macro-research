@@ -4016,6 +4016,22 @@
       "title": "Global Macro Early Warning｜美國成長即時估計下修，消費與投資同步降溫",
       "topic": null
     },
+    "MTW-20261209-0600-ai-project-funding": {
+      "coverage_end_taipei": "2026-12-09T06:00:00+08:00",
+      "coverage_start_taipei": "2026-12-09T05:00:00+08:00",
+      "generated_at_taipei": "2026-12-09T06:01:03+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-09_0600_ai-project-funding.html",
+      "html_sha256": "d4252ffa33e8429e528a4b84f0c51e042f9ecabda097cb278f46de8b5aa401c9",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-09_0600_ai-project-funding.md",
+      "markdown_sha256": "7a471bae30ff275ef94493f8d5f962f12b5fdc8a1352e519e6d1d3b6443fac58",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261209-0600-ai-project-funding",
+      "slug": "ai-project-funding",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜Meta 承租資料中心以折價發債，供電與完工風險推高融資門檻",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
