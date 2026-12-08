@@ -3952,6 +3952,22 @@
       "title": "Global Macro Early Warning｜澳洲按兵不動，市場提前押降息、澳幣觸一年低點",
       "topic": null
     },
+    "MTW-20261208-1600-german-industrial-demand": {
+      "coverage_end_taipei": "2026-12-08T16:00:00+08:00",
+      "coverage_start_taipei": "2026-12-08T15:00:00+08:00",
+      "generated_at_taipei": "2026-12-08T16:04:47+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-08_1600_german-industrial-demand.html",
+      "html_sha256": "147bc3b23afed50c2447eb6f7b6110e4727916ed9e15d0c1c5ee0f45e4e1d575",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-08_1600_german-industrial-demand.md",
+      "markdown_sha256": "050680273502304c1bfed13588eefb1baf2d489ad6ed2351726500ab2a2ecf73",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261208-1600-german-industrial-demand",
+      "slug": "german-industrial-demand",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜德國工業產出與訂單雙降，車用供應鏈先承壓",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
