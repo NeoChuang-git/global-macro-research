@@ -992,6 +992,22 @@
       "title": "Global Daily Brief｜台灣研議擴大晶片管制，輝達出貨風險仍待量化",
       "topic": null
     },
+    "GDB-20261208-0730": {
+      "coverage_end_taipei": "2026-12-08T07:30:00+08:00",
+      "coverage_start_taipei": "2026-12-07T07:30:00+08:00",
+      "generated_at_taipei": "2026-12-08T07:32:13+08:00",
+      "html_path": "reports/daily/Global_Daily_Brief_2026-12-08.html",
+      "html_sha256": "721bd01caa5542baaefdc58f4427ef1aae59d44dec2ce6ef6c0797c896c84145",
+      "markdown_path": "reports/daily/Global_Daily_Brief_2026-12-08.md",
+      "markdown_sha256": "144736724b56fe097b0978c9000bac50b119728d0ca4f51bef8dd68775cc12be",
+      "report_type": "GLOBAL_DAILY_BRIEF",
+      "risk_light": "YELLOW",
+      "run_id": "GDB-20261208-0730",
+      "slug": "nvidia-transcript-taiwan-shipments",
+      "source_document_id": null,
+      "title": "Global Daily Brief｜美國眾院公開輝達法務證詞，台灣出貨風險仍待量化",
+      "topic": null
+    },
     "MEW-20260903-0003-LRD": {
       "coverage_end_taipei": "2026-09-03 00:03:00+08:00",
       "coverage_start_taipei": "2026-09-02 00:00:00+08:00",
@@ -3886,6 +3902,22 @@
       "slug": "us-consumer-credit",
       "source_document_id": null,
       "title": "Global Macro Early Warning｜美國消費信用低於預期，循環貸款轉縮",
+      "topic": null
+    },
+    "MTW-20261208-0800-japan-gdp-revision": {
+      "coverage_end_taipei": "2026-12-08T08:00:00+08:00",
+      "coverage_start_taipei": "2026-12-08T07:00:00+08:00",
+      "generated_at_taipei": "2026-12-08T08:03:34+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-08_0800_japan-gdp-revision.html",
+      "html_sha256": "d464b45de09535ec9163f15ab3446558a98d190a9abb96a7ecf61786302fc918",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-08_0800_japan-gdp-revision.md",
+      "markdown_sha256": "f35d847816ac2ded2b81868414093ea4055d2c10b381ea2ff0543e0ebf37c634",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261208-0800-japan-gdp-revision",
+      "slug": "japan-gdp-revision",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜日本第三季經濟下修，出口與庫存拖累重於內需",
       "topic": null
     },
     "WEEKLY-Weekly_Strategy_2026-10-25": {

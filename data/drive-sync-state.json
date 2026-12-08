@@ -585,6 +585,15 @@
       "sha256": "3902227515be2e322f56a3e2aaa21248250d90b9bc0fc57e39cdfdd5a2d08131",
       "size": 20312
     },
+    "reports/daily/Global_Daily_Brief_2026-12-08.md": {
+      "category": "daily",
+      "drive_file_id": "1_dewlwTcml-fegRDzThb9KI6zEOOHudW",
+      "md5_checksum": "c0b1763ac250c43bed9ef75e1c6c6c13",
+      "modified_time": "2026-12-07T23:32:33.527Z",
+      "name": "Global_Daily_Brief_2026-12-08.md",
+      "sha256": "8c835a482bbcc47a04034f6427f82b5331bb0567d9f0907ffec4c38a3ba1188f",
+      "size": 18511
+    },
     "reports/daily/Global_Macro_Morning_2026-08-25.html": {
       "category": "daily",
       "drive_file_id": "10dgWjdJhW-HwSZRp8tFbQ_wSDiQLIiWu",
@@ -2555,6 +2564,15 @@
       "name": "Global_Macro_Early_Warning_2026-12-08_0500_us-consumer-credit.md",
       "sha256": "eb3e0fc2ad8ecbf1b66bf3512b46a3921aedee68ef669c50e4ceeccd43ddceab",
       "size": 19691
+    },
+    "reports/early-warning/Global_Macro_Early_Warning_2026-12-08_0800_japan-gdp-revision.md": {
+      "category": "early-warning",
+      "drive_file_id": "1ktLBcemn7KdI89rZeSkQpyF4emcTeEvX",
+      "md5_checksum": "b8471a015fdcf67b4cd96c62d8144433",
+      "modified_time": "2026-12-08T00:03:44.093Z",
+      "name": "Global_Macro_Early_Warning_2026-12-08_0800_japan-gdp-revision.md",
+      "sha256": "56c2de781eedcd63698ef4e283d7a7196390d45acf1f42633dab9c555b4b467c",
+      "size": 17606
     },
     "reports/early-warning/Global_Macro_Taiwan_Early_Warning_2026-08-27_NVIDIA_Post_Earnings.html": {
       "category": "early-warning",
