@@ -3984,6 +3984,22 @@
       "title": "Global Macro Early Warning｜美國小企業信心跌至兩年低點，擴張與聘僱意願同步轉弱",
       "topic": null
     },
+    "MTW-20261208-2200-us-capital-goods-imports": {
+      "coverage_end_taipei": "2026-12-08T22:00:00+08:00",
+      "coverage_start_taipei": "2026-12-08T21:00:00+08:00",
+      "generated_at_taipei": "2026-12-08T22:04:46+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-08_2200_us-capital-goods-imports.html",
+      "html_sha256": "adf1d56389756343bac9a95ba33c55b719f2e372a40a5f1b9d4eb83e8a78b987",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-08_2200_us-capital-goods-imports.md",
+      "markdown_sha256": "ee0158f5e7a429e6ef1194cc085bc565f0c3648048547b60682d41651f3c1534",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261208-2200-us-capital-goods-imports",
+      "slug": "us-capital-goods-imports",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜美國資本財進口跳升，台灣科技外需獲確認",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
