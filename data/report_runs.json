@@ -3968,6 +3968,22 @@
       "title": "Global Macro Early Warning｜德國工業產出與訂單雙降，車用供應鏈先承壓",
       "topic": null
     },
+    "MTW-20261208-1900-nfib-small-business-demand": {
+      "coverage_end_taipei": "2026-12-08T19:00:00+08:00",
+      "coverage_start_taipei": "2026-12-08T18:00:00+08:00",
+      "generated_at_taipei": "2026-12-08T19:08:56+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-08_1900_nfib-small-business-demand.html",
+      "html_sha256": "7156b1a76c1beefafecef3a294450b33ac4767faf8678f391b144f953c5fb5ef",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-08_1900_nfib-small-business-demand.md",
+      "markdown_sha256": "e481e4534f1f9cbac7fc996c5b4e13d2383eccc99978ce1faefa6d521c269d96",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261208-1900-nfib-small-business-demand",
+      "slug": "nfib-small-business-demand",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜美國小企業信心跌至兩年低點，擴張與聘僱意願同步轉弱",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
