@@ -4096,6 +4096,22 @@
       "title": "Global Macro Early Warning｜台灣出口低於財政部預估，進口創高使出超縮逾四成",
       "topic": null
     },
+    "MTW-20261210-0000-us-housing-demand": {
+      "coverage_end_taipei": "2026-12-10T00:00:00+08:00",
+      "coverage_start_taipei": "2026-12-09T23:00:00+08:00",
+      "generated_at_taipei": "2026-12-10T00:04:43+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-10_0000_us-housing-demand.html",
+      "html_sha256": "9d7d4974fd96b7069b3956480117f429d69398677e89554238898d3f095e180e",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-10_0000_us-housing-demand.md",
+      "markdown_sha256": "b586db7d1e286677c72a966b9d66c0bb0e01abfce6618dec671a41e1c1bde66f",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261210-0000-us-housing-demand",
+      "slug": "us-housing-demand",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜美國成屋成交跌至逾16年低點，高房貸利率壓抑家居需求",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
