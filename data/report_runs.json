@@ -4080,6 +4080,22 @@
       "title": "Global Macro Early Warning｜紐西蘭升息如預期，後續利率路徑上修",
       "topic": null
     },
+    "MTW-20261209-1700-taiwan-export-miss": {
+      "coverage_end_taipei": "2026-12-09T17:00:00+08:00",
+      "coverage_start_taipei": "2026-12-09T16:00:00+08:00",
+      "generated_at_taipei": "2026-12-09T17:00:50+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-09_1700_taiwan-export-miss.html",
+      "html_sha256": "9d54a15ae4044b9f629ea09b52b6c90f07dca9707c1b888fc5afe5bb0ad8eb65",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-09_1700_taiwan-export-miss.md",
+      "markdown_sha256": "66e62e47a2d334e36e37db1f5d5a42864cb8e2975af36f0758a0df1d6ffded9a",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261209-1700-taiwan-export-miss",
+      "slug": "taiwan-export-miss",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜台灣出口低於財政部預估，進口創高使出超縮逾四成",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
