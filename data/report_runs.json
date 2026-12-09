@@ -4064,6 +4064,22 @@
       "title": "Global Macro Early Warning｜費半逆勢下跌後，日韓開盤同步轉弱",
       "topic": null
     },
+    "MTW-20261209-1000-rbnz-rate-path": {
+      "coverage_end_taipei": "2026-12-09T10:00:00+08:00",
+      "coverage_start_taipei": "2026-12-09T09:00:00+08:00",
+      "generated_at_taipei": "2026-12-09T10:04:19+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-09_1000_rbnz-rate-path.html",
+      "html_sha256": "cb67c37d1bd13e7538c09412f06db9f01cdc9785725c8ddb7f388cf57c9a5c29",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-09_1000_rbnz-rate-path.md",
+      "markdown_sha256": "8d11d298e48b3c61c8af486ee615cb6a790bbbe0be2d2dc0fecedb15c9dbdeea",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261209-1000-rbnz-rate-path",
+      "slug": "rbnz-rate-path",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜紐西蘭升息如預期，後續利率路徑上修",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
