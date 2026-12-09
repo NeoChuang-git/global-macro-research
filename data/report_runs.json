@@ -4048,6 +4048,22 @@
       "title": "Global Macro Early Warning｜Meta 承租資料中心以折價發債，供電與完工風險推高融資門檻",
       "topic": null
     },
+    "MTW-20261209-0900-asia-chip-spillover": {
+      "coverage_end_taipei": "2026-12-09T09:00:00+08:00",
+      "coverage_start_taipei": "2026-12-09T08:00:00+08:00",
+      "generated_at_taipei": "2026-12-09T09:06:35+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-09_0900_asia-chip-spillover.html",
+      "html_sha256": "d8abca226a9b3fc3e7848c4ed535f7ef81c143d141e2a6ad0bdf78a52375229f",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-09_0900_asia-chip-spillover.md",
+      "markdown_sha256": "56442c11d692c1fe15db000e9c58c7e205d45f99ff8eb773440591f03df8c960",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261209-0900-asia-chip-spillover",
+      "slug": "asia-chip-spillover",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜費半逆勢下跌後，日韓開盤同步轉弱",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
