@@ -4144,6 +4144,22 @@
       "title": "Global Macro Early Warning｜博通 AI 晶片營收超出指引，台灣 ASIC 需求獲實績支撐",
       "topic": null
     },
+    "MTW-20261210-0700-taiwan-export-control": {
+      "coverage_end_taipei": "2026-12-10T07:00:00+08:00",
+      "coverage_start_taipei": "2026-12-10T06:00:00+08:00",
+      "generated_at_taipei": "2026-12-10T06:58:01+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-10_0700_taiwan-export-control.html",
+      "html_sha256": "3dd3abc59c94334cd4afdb8c5990e944ee600839be97f1d3fda66f97ffd681e4",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-10_0700_taiwan-export-control.md",
+      "markdown_sha256": "7009d99ac8fa4efce3ebf80223866b2bc7cef5862007b4e63a6c6523036caab0",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261210-0700-taiwan-export-control",
+      "slug": "taiwan-export-control",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜輝達點名一名客戶的台灣交付，潛在出口合規罰款可能重大",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
