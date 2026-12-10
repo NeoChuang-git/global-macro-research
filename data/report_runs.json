@@ -4224,6 +4224,22 @@
       "title": "Global Macro Early Warning｜AI 雲端專案融資受阻，盤前跌勢延續",
       "topic": null
     },
+    "MTW-20261210-2300-optical-demand": {
+      "coverage_end_taipei": "2026-12-10T23:00:00+08:00",
+      "coverage_start_taipei": "2026-12-10T22:00:00+08:00",
+      "generated_at_taipei": "2026-12-10T23:09:31+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-10_2300_optical-demand.html",
+      "html_sha256": "756f0c946e20caab2cdd57060ced7cf1e84909df4e5886e1aa791ccd5a8d5c29",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-10_2300_optical-demand.md",
+      "markdown_sha256": "a73c30c6e20ee45befb75462a2da52257af9a45bc281cb514b4e363f5c4e3b4b",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261210-2300-optical-demand",
+      "slug": "optical-demand",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜光通訊需求獲新證據，Ciena 上修營收但獲利低於預期",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
