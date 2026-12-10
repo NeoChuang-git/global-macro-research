@@ -603,6 +603,15 @@
       "sha256": "3402e0a9816f86e16d79ba9cd82b1b8eef002d523b973dfaaf38f600cd2195db",
       "size": 22361
     },
+    "reports/daily/Global_Daily_Brief_2026-12-10.md": {
+      "category": "daily",
+      "drive_file_id": "1rpqd2z-hY-9_9hSYebRR9TUr7AUjGPuV",
+      "md5_checksum": "c6b2e4f57a22032ac2c2a15933545704",
+      "modified_time": "2026-12-09T23:36:22.037Z",
+      "name": "Global_Daily_Brief_2026-12-10.md",
+      "sha256": "3da081c113357d8d0ba990a1caf269badd036f91ecd352b51219d8fa7e8f36ff",
+      "size": 20307
+    },
     "reports/daily/Global_Macro_Morning_2026-08-25.html": {
       "category": "daily",
       "drive_file_id": "10dgWjdJhW-HwSZRp8tFbQ_wSDiQLIiWu",
@@ -2708,6 +2717,15 @@
       "name": "Global_Macro_Early_Warning_2026-12-10_0700_taiwan-export-control.md",
       "sha256": "6e50c24c38207acb7a63054760a8d0a69cb7b06d44bb563b92c6b5a60a1064bb",
       "size": 20281
+    },
+    "reports/early-warning/Global_Macro_Early_Warning_2026-12-10_0800_japan-input-prices.md": {
+      "category": "early-warning",
+      "drive_file_id": "166-0Fk81OXS2RWoNzzKRA-jYCDtgVFcz",
+      "md5_checksum": "3aa365d67ca1cff60bb6e99ad2113485",
+      "modified_time": "2026-12-10T00:01:42.248Z",
+      "name": "Global_Macro_Early_Warning_2026-12-10_0800_japan-input-prices.md",
+      "sha256": "3ae015cbe1af016611619f0b7c777e3ca06040e41c0811c14d19014686472a45",
+      "size": 18330
     },
     "reports/early-warning/Global_Macro_Taiwan_Early_Warning_2026-08-27_NVIDIA_Post_Earnings.html": {
       "category": "early-warning",

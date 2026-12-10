@@ -1024,6 +1024,22 @@
       "title": "Global Daily Brief｜歐盟正式指定 AWS 與 Azure 為雲端守門人",
       "topic": null
     },
+    "GDB-20261210-0730": {
+      "coverage_end_taipei": "2026-12-10T07:30:00+08:00",
+      "coverage_start_taipei": "2026-12-09T07:30:00+08:00",
+      "generated_at_taipei": "2026-12-10T07:36:17+08:00",
+      "html_path": "reports/daily/Global_Daily_Brief_2026-12-10.html",
+      "html_sha256": "c89b2186fa98a66d35df5c78232dcd4c264807f751adce46cbf98d79651bdf16",
+      "markdown_path": "reports/daily/Global_Daily_Brief_2026-12-10.md",
+      "markdown_sha256": "e5740400493ad99b7ff39f89d3f3c88c05d83680f44491334e21b32165a54f73",
+      "report_type": "GLOBAL_DAILY_BRIEF",
+      "risk_light": "YELLOW",
+      "run_id": "GDB-20261210-0730",
+      "slug": "broadcom-asic-demand",
+      "source_document_id": null,
+      "title": "Global Daily Brief｜博通 AI 晶片營收超出指引，客製加速器需求延續",
+      "topic": null
+    },
     "MEW-20260903-0003-LRD": {
       "coverage_end_taipei": "2026-09-03 00:03:00+08:00",
       "coverage_start_taipei": "2026-09-02 00:00:00+08:00",
@@ -4158,6 +4174,22 @@
       "slug": "taiwan-export-control",
       "source_document_id": null,
       "title": "Global Macro Early Warning｜輝達點名一名客戶的台灣交付，潛在出口合規罰款可能重大",
+      "topic": null
+    },
+    "MTW-20261210-0800-japan-input-prices": {
+      "coverage_end_taipei": "2026-12-10T08:00:00+08:00",
+      "coverage_start_taipei": "2026-12-10T07:00:00+08:00",
+      "generated_at_taipei": "2026-12-10T08:01:37+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-10_0800_japan-input-prices.html",
+      "html_sha256": "129aa4a78328f3c14fc6d1dd093ef7ba17083338a40ae0bcc0749db17a0ce499",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-10_0800_japan-input-prices.md",
+      "markdown_sha256": "cfbb75f98cda341d44aee6aedbbade72c53f46e9fce2f54493f1a805d6148533",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261210-0800-japan-input-prices",
+      "slug": "japan-input-prices",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜日本企業物價超預期，能源進口成本推高上游通膨",
       "topic": null
     },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
