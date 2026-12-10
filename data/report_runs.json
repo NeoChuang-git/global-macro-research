@@ -4240,6 +4240,22 @@
       "title": "Global Macro Early Warning｜光通訊需求獲新證據，Ciena 上修營收但獲利低於預期",
       "topic": null
     },
+    "MTW-20261211-0000-equity-repricing": {
+      "coverage_end_taipei": "2026-12-11T00:00:00+08:00",
+      "coverage_start_taipei": "2026-12-10T23:00:00+08:00",
+      "generated_at_taipei": "2026-12-11T00:07:45+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-11_0000_equity-repricing.html",
+      "html_sha256": "743736a48ccaf6e781257c16b250a129da92f37ecb65db3e2aa87bf266c8a41c",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-11_0000_equity-repricing.md",
+      "markdown_sha256": "f3d0613bcbd2d5b12f222f281f19e84fc6d04259eed238b8014bda5a4a868149",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261211-0000-equity-repricing",
+      "slug": "equity-repricing",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜美股早盤跌勢擴至全板塊，升息押注升溫但長端未突破",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
