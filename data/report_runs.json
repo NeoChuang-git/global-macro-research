@@ -4192,6 +4192,22 @@
       "title": "Global Macro Early Warning｜日本企業物價超預期，能源進口成本推高上游通膨",
       "topic": null
     },
+    "MTW-20261210-1700-asic-delivery-hurdle": {
+      "coverage_end_taipei": "2026-12-10T17:00:00+08:00",
+      "coverage_start_taipei": "2026-12-10T16:00:00+08:00",
+      "generated_at_taipei": "2026-12-10T17:05:50+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-10_1700_asic-delivery-hurdle.html",
+      "html_sha256": "b9f2eaba330102546f63c06a457df8086662efe9f206b3743921b30fa9ecb4d4",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-10_1700_asic-delivery-hurdle.md",
+      "markdown_sha256": "21374587cdbbf1bdd63907409caa3424b9238949bf6ef8c704968ab91754b456",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261210-1700-asic-delivery-hurdle",
+      "slug": "asic-delivery-hurdle",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜聯發科營收跳升，第四季達標仍仰賴十二月再加速",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
