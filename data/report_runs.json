@@ -4256,6 +4256,22 @@
       "title": "Global Macro Early Warning｜美股早盤跌勢擴至全板塊，升息押注升溫但長端未突破",
       "topic": null
     },
+    "MTW-20261211-0300-volatility-divergence": {
+      "coverage_end_taipei": "2026-12-11T03:00:00+08:00",
+      "coverage_start_taipei": "2026-12-11T02:00:00+08:00",
+      "generated_at_taipei": "2026-12-11T03:03:57+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-11_0300_volatility-divergence.html",
+      "html_sha256": "ef3eb62771f2679a323ad0b23b7321a64943a933e417e1e419e164b720e7f432",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-11_0300_volatility-divergence.md",
+      "markdown_sha256": "5dfd468e1257641bb437fe2a64ece649e0209df0fb84a6744d4d146159219def",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261211-0300-volatility-divergence",
+      "slug": "volatility-divergence",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜美股午後跌勢加深、VIX 大升，長債標售未見同向壓力",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
