@@ -4528,6 +4528,22 @@
       "title": "Global Macro Early Warning｜紐約聯準銀行重啟100億美元準備金買券，年末融資獲緩衝但非降息",
       "topic": null
     },
+    "MTW-20261212-0600-close-breadth-divergence": {
+      "coverage_end_taipei": "2026-12-12T06:00:00+08:00",
+      "coverage_start_taipei": "2026-12-12T05:00:00+08:00",
+      "generated_at_taipei": "2026-12-12T06:03:19+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-12_0600_close-breadth-divergence.html",
+      "html_sha256": "8f6f7a651d52d663018c72dd6fb4ffa50b2e99cea9f5b6dc5c5950a0196c8dec",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-12_0600_close-breadth-divergence.md",
+      "markdown_sha256": "221750fb49729a2e453b67e2c8070c4077cf44dccbae6c12a215fa2d03714b9c",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261212-0600-close-breadth-divergence",
+      "slug": "close-breadth-divergence",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜美股收盤廣度轉弱，費半反彈未擴至銀行與小型股",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
