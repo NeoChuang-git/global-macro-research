@@ -4432,6 +4432,22 @@
       "title": "Global Macro Early Warning｜IEA 下修 2027 年原油過剩，油跌不等於供給復原",
       "topic": null
     },
+    "MTW-20261211-1900-taiwan-cash-flow-confirmed": {
+      "coverage_end_taipei": "2026-12-11T19:00:00+08:00",
+      "coverage_start_taipei": "2026-12-11T18:00:00+08:00",
+      "generated_at_taipei": "2026-12-11T19:01:50+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-11_1900_taiwan-cash-flow-confirmed.html",
+      "html_sha256": "91e7d0bce1651d1e899424926746c4dc0a0030cc50433452cbe7a14aad9836ef",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-11_1900_taiwan-cash-flow-confirmed.md",
+      "markdown_sha256": "262f497edf0e1fe06d308cc0602750419b07b3716e6c7c0e52e2c74e6416f4c4",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261211-1900-taiwan-cash-flow-confirmed",
+      "slug": "taiwan-cash-flow-confirmed",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜外資現貨賣超擴至 502 億，期貨淨空反減",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
