@@ -4512,6 +4512,22 @@
       "title": "Global Macro Early Warning｜美股午盤反彈擴至多數個股，費半領漲但信用未確認",
       "topic": null
     },
+    "MTW-20261212-0500-reserve-management": {
+      "coverage_end_taipei": "2026-12-12T05:00:00+08:00",
+      "coverage_start_taipei": "2026-12-12T04:00:00+08:00",
+      "generated_at_taipei": "2026-12-12T05:00:21+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-12_0500_reserve-management.html",
+      "html_sha256": "9caf165738f3e9c0d05a00f3544251850d3d482872a1dc7fffc096cdd9928521",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-12_0500_reserve-management.md",
+      "markdown_sha256": "77ef9bf9216671f550b51e5d0d5a33f363df394ad8965be8d898be854f5f5a48",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261212-0500-reserve-management",
+      "slug": "reserve-management",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜紐約聯準銀行重啟100億美元準備金買券，年末融資獲緩衝但非降息",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
