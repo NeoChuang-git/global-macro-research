@@ -4480,6 +4480,22 @@
       "title": "Global Macro Early Warning｜美國高收益債利差兩日擴大16基點，隔夜融資仍有序",
       "topic": null
     },
+    "MTW-20261212-0000-energy-breadth": {
+      "coverage_end_taipei": "2026-12-12T00:00:00+08:00",
+      "coverage_start_taipei": "2026-12-11T23:00:00+08:00",
+      "generated_at_taipei": "2026-12-12T00:04:46+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-12_0000_energy-breadth.html",
+      "html_sha256": "b51529762b46a8fa334356c4aee880691d6a779e6bda9ce459935007873701ce",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-12_0000_energy-breadth.md",
+      "markdown_sha256": "90889f3af084ced2441f24f949fc0b3c7bfd9850f018df253253ce316d494945",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261212-0000-energy-breadth",
+      "slug": "energy-breadth",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜歐洲天然氣跌破20日低點，油氣同跌但亞洲LNG未確認",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
