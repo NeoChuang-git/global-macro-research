@@ -4416,6 +4416,22 @@
       "title": "Global Macro Early Warning｜雙油跌逾5%，歐洲低庫存仍限制能源降溫",
       "topic": null
     },
+    "MTW-20261211-1800-iea-surplus-revision": {
+      "coverage_end_taipei": "2026-12-11T18:00:00+08:00",
+      "coverage_start_taipei": "2026-12-11T17:00:00+08:00",
+      "generated_at_taipei": "2026-12-11T18:01:47+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-11_1800_iea-surplus-revision.html",
+      "html_sha256": "0afc44cd931043cceeaa74ed32df2c10170a7aaedd93b67cfa6423288c162f06",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-11_1800_iea-surplus-revision.md",
+      "markdown_sha256": "e82bc24a2d192f91cb52ca6de62a778447859ad93470e5ff257921c2490473f9",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261211-1800-iea-surplus-revision",
+      "slug": "iea-surplus-revision",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜IEA 下修 2027 年原油過剩，油跌不等於供給復原",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
