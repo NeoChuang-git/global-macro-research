@@ -4368,6 +4368,22 @@
       "title": "Global Macro Early Warning｜台股盤中跌逾5%，櫃買與台幣同向走弱",
       "topic": null
     },
+    "MTW-20261211-1400-ai-power-queue": {
+      "coverage_end_taipei": "2026-12-11T14:00:00+08:00",
+      "coverage_start_taipei": "2026-12-11T13:00:00+08:00",
+      "generated_at_taipei": "2026-12-11T14:05:23+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-11_1400_ai-power-queue.html",
+      "html_sha256": "ec1a6b5d6219006553cee286286e7fa05e9551f3731b48ea6e00dcea724ca07f",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-11_1400_ai-power-queue.md",
+      "markdown_sha256": "aab427f96b049362f60559d935f9424d5548332bf416b9ae5f88aac69f4b0faa",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261211-1400-ai-power-queue",
+      "slug": "ai-power-queue",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜德州電網審查揭露 AI 專案落差，台股收盤確認賣壓",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
