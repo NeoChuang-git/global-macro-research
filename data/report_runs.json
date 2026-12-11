@@ -4304,6 +4304,22 @@
       "title": "Global Macro Early Warning｜費半收盤落後擴大，台股海外代理確認壓力",
       "topic": null
     },
+    "MTW-20261211-0800-taiwan-futures-spillover": {
+      "coverage_end_taipei": "2026-12-11T08:00:00+08:00",
+      "coverage_start_taipei": "2026-12-11T07:00:00+08:00",
+      "generated_at_taipei": "2026-12-11T08:01:00+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-11_0800_taiwan-futures-spillover.html",
+      "html_sha256": "de034257282d02ca6fbd406a2532a55d011c3d004c449bb67bf11c7dea126342",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-11_0800_taiwan-futures-spillover.md",
+      "markdown_sha256": "dafa1864c8de2aa6919b02c35d5363eb023507e1bab2fef177829a6512858e5c",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261211-0800-taiwan-futures-spillover",
+      "slug": "taiwan-futures-spillover",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜台指夜盤跌 1,273 點，美股賣壓傳至台灣",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
