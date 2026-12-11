@@ -4464,6 +4464,22 @@
       "title": "Global Macro Early Warning｜升息後首筆美元回購貼近政策利率，股市賣壓未擴散至隔夜融資",
       "topic": null
     },
+    "MTW-20261211-2300-credit-selloff-confirmation": {
+      "coverage_end_taipei": "2026-12-11T23:00:00+08:00",
+      "coverage_start_taipei": "2026-12-11T22:00:00+08:00",
+      "generated_at_taipei": "2026-12-11T23:08:32+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-11_2300_credit-selloff-confirmation.html",
+      "html_sha256": "8b7499ea10deaaf19712e29f15153d4003dfa8c3abed8394abaa3b61cedb8419",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-11_2300_credit-selloff-confirmation.md",
+      "markdown_sha256": "63c69b31efc8d25a932f6fc68257684fe28205fc3d3abf8ca07f9317b212f746",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261211-2300-credit-selloff-confirmation",
+      "slug": "credit-selloff-confirmation",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜美國高收益債利差兩日擴大16基點，隔夜融資仍有序",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
