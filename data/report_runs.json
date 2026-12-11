@@ -4496,6 +4496,22 @@
       "title": "Global Macro Early Warning｜歐洲天然氣跌破20日低點，油氣同跌但亞洲LNG未確認",
       "topic": null
     },
+    "MTW-20261212-0200-chip-breadth-rebound": {
+      "coverage_end_taipei": "2026-12-12T02:00:00+08:00",
+      "coverage_start_taipei": "2026-12-12T01:00:00+08:00",
+      "generated_at_taipei": "2026-12-12T02:01:31+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-12_0200_chip-breadth-rebound.html",
+      "html_sha256": "a5794e8835a43aabdb1fede62d1798c167cee7449d93b26ec5a7bffd6c0af331",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-12_0200_chip-breadth-rebound.md",
+      "markdown_sha256": "c986b1f4ed8234dd2af7abf9cf433df2365cc4365299c4bb0d938b1312b8683c",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261212-0200-chip-breadth-rebound",
+      "slug": "chip-breadth-rebound",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜美股午盤反彈擴至多數個股，費半領漲但信用未確認",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
