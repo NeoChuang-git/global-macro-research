@@ -4560,6 +4560,22 @@
       "title": "Global Macro Early Warning｜美股收盤廣度轉弱，費半反彈未擴至銀行與小型股",
       "topic": null
     },
+    "MTW-20261212-1100-us-stopgap-passage": {
+      "coverage_end_taipei": "2026-12-12T11:00:00+08:00",
+      "coverage_start_taipei": "2026-12-12T10:00:00+08:00",
+      "generated_at_taipei": "2026-12-12T11:00:49+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-12_1100_us-stopgap-passage.html",
+      "html_sha256": "2e678274c1d0cee857c251b170a510f9678a504e3387b9b20de4b69244fd32f4",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-12_1100_us-stopgap-passage.md",
+      "markdown_sha256": "e93d900ed5a7ffd72eb81799a7c7dbdbbddda14d29e63c3b0dce454e3c2d208c",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261212-1100-us-stopgap-passage",
+      "slug": "us-stopgap-passage",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜美國參院通過短期撥款案，停擺風險下降但仍待簽署",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
