@@ -4576,6 +4576,22 @@
       "title": "Global Macro Early Warning｜美國參院通過短期撥款案，停擺風險下降但仍待簽署",
       "topic": null
     },
+    "MTW-20261212-1600-taiwan-night-rebound": {
+      "coverage_end_taipei": "2026-12-12T16:00:00+08:00",
+      "coverage_start_taipei": "2026-12-12T15:00:00+08:00",
+      "generated_at_taipei": "2026-12-12T16:10:08+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-12_1600_taiwan-night-rebound.html",
+      "html_sha256": "8216fcdbf081e7efc98edc67215a914a838981b2674257e37d4c8441423f1055",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-12_1600_taiwan-night-rebound.md",
+      "markdown_sha256": "4a579e2c6eadff00449de3ec1d57954263b81821f6b2cfb3fd91c5b5ae05a872",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261212-1600-taiwan-night-rebound",
+      "slug": "taiwan-night-rebound",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜台指夜盤反彈779點，美股晶片反彈傳至台灣期貨",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
