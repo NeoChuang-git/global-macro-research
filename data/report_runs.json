@@ -4719,6 +4719,22 @@
       "source_document_id": null,
       "title": "Weekly Global Macro & Investment Strategy｜AI 出貨未轉弱，先防折現率與合規雙重重定價",
       "topic": null
+    },
+    "WKS-20261213-2000": {
+      "coverage_end_taipei": "2026-12-13T20:00:00+08:00",
+      "coverage_start_taipei": "2026-12-06T20:00:00+08:00",
+      "generated_at_taipei": "2026-12-13T20:02:11+08:00",
+      "html_path": "reports/weekly/Weekly_Strategy_2026-12-13.html",
+      "html_sha256": "6671b575e05332af880955c8ac1c8349f1e742e449a402a9c1bed7078ea29a1b",
+      "markdown_path": "reports/weekly/Weekly_Strategy_2026-12-13.md",
+      "markdown_sha256": "5a80abafae807486e0248ed246e64b92a4c45a01b4d1698a80890f413623d239",
+      "report_type": "WEEKLY_STRATEGY",
+      "risk_light": "YELLOW",
+      "run_id": "WKS-20261213-2000",
+      "slug": "weekly_strategy",
+      "source_document_id": null,
+      "title": "Weekly Global Macro & Investment Strategy｜台股週跌一成，AI 出貨未轉弱，先等信用與廣度確認",
+      "topic": null
     }
   },
   "schema_version": 1
