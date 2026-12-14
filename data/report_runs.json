@@ -4736,6 +4736,22 @@
       "title": "Global Macro Early Warning｜Oracle 雲端超預期、自由現金流仍深負，台指夜盤跌破 37,000",
       "topic": null
     },
+    "MTW-20261215-0700-us-india-deal": {
+      "coverage_end_taipei": "2026-12-15T07:00:00+08:00",
+      "coverage_start_taipei": "2026-12-15T06:00:00+08:00",
+      "generated_at_taipei": "2026-12-15T07:00:00+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-15_0700_us-india-deal.html",
+      "html_sha256": "871abbc04bd297c7078bfcf97fc52781b16d5a571c9af58bfd8646893a092fbb",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-15_0700_us-india-deal.md",
+      "markdown_sha256": "fbdc03aee40fcc288407c0cf2a0dcef4bf86c55f0c4bd279984be9ba0c037560",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261215-0700-us-india-deal",
+      "slug": "us-india-deal",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜美印簽約獲交叉確認，關稅仍待實施文件",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
