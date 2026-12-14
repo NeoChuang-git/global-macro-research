@@ -1,0 +1,1041 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Global Macro Early Warning｜台股回吐七成早盤漲幅，櫃買翻黑 · 2026-12-14 11:00:13</title>
+<style>
+:root {
+  color-scheme: light;
+  --bg-primary: #f8fafc;
+  --bg-surface: #ffffff;
+  --bg-surface-raised: #f1f5f9;
+  --bg-surface-hover: #e2e8f0;
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #64748b;
+  --border: #e2e8f0;
+  --border-subtle: #cbd5e1;
+  --accent: #0284c7;
+  --accent-light: #e0f2fe;
+  --accent-glow: rgba(2, 132, 199, 0.08);
+
+  /* Callout Colors */
+  --callout-bg: #f8fafc;
+  --callout-thesis-border: #0284c7;
+  --callout-thesis-bg: #f0f9ff;
+  --callout-risk-border: #f97316;
+  --callout-risk-bg: #fff7ed;
+  --callout-strategy-border: #8b5cf6;
+  --callout-strategy-bg: #f5f3ff;
+  --callout-catalyst-border: #10b981;
+  --callout-catalyst-bg: #ecfdf5;
+
+  /* Card & Chips */
+  --card-bg: #ffffff;
+  --card-border: #e2e8f0;
+  --chip-bg: #f1f5f9;
+  --chip-text: #334155;
+  --chip-border: #cbd5e1;
+
+  /* Risk Lights */
+  --risk-green-bg: #ecfdf5; --risk-green-text: #059669; --risk-green-border: #a7f3d0;
+  --risk-yellow-bg: #fefce8; --risk-yellow-text: #d97706; --risk-yellow-border: #fef08a;
+  --risk-orange-bg: #fff7ed; --risk-orange-text: #ea580c; --risk-orange-border: #fed7aa;
+  --risk-red-bg: #fef2f2; --risk-red-text: #dc2626; --risk-red-border: #fecaca;
+
+  /* Table */
+  --table-zebra: #f8fafc;
+  --table-hover: #f1f5f9;
+  --table-header-bg: #f1f5f9;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg-primary: #0f172a;
+    --bg-surface: #1e293b;
+    --bg-surface-raised: #334155;
+    --bg-surface-hover: #475569;
+    --text-primary: #f8fafc;
+    --text-secondary: #94a3b8;
+    --text-muted: #64748b;
+    --border: #334155;
+    --border-subtle: #475569;
+    --accent: #38bdf8;
+    --accent-light: rgba(56, 189, 248, 0.15);
+    --accent-glow: rgba(56, 189, 248, 0.12);
+
+    --callout-bg: #1e293b;
+    --callout-thesis-border: #38bdf8;
+    --callout-thesis-bg: rgba(56, 189, 248, 0.08);
+    --callout-risk-border: #fb923c;
+    --callout-risk-bg: rgba(249, 115, 22, 0.08);
+    --callout-strategy-border: #a78bfa;
+    --callout-strategy-bg: rgba(167, 139, 250, 0.08);
+    --callout-catalyst-border: #34d399;
+    --callout-catalyst-bg: rgba(52, 211, 153, 0.08);
+
+    --card-bg: #1e293b;
+    --card-border: #334155;
+    --chip-bg: #334155;
+    --chip-text: #cbd5e1;
+    --chip-border: #475569;
+
+    --risk-green-bg: rgba(16, 185, 129, 0.15); --risk-green-text: #34d399; --risk-green-border: rgba(16, 185, 129, 0.3);
+    --risk-yellow-bg: rgba(245, 158, 11, 0.15); --risk-yellow-text: #fbbf24; --risk-yellow-border: rgba(245, 158, 11, 0.3);
+    --risk-orange-bg: rgba(249, 115, 22, 0.15); --risk-orange-text: #fb923c; --risk-orange-border: rgba(249, 115, 22, 0.3);
+    --risk-red-bg: rgba(239, 68, 68, 0.15); --risk-red-text: #f87171; --risk-red-border: rgba(239, 68, 68, 0.3);
+
+    --table-zebra: rgba(255, 255, 255, 0.02);
+    --table-hover: rgba(56, 189, 248, 0.06);
+    --table-header-bg: #334155;
+  }
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.8;
+  font-size: 17px;
+  font-feature-settings: "tnum" 1, "cv02" 1, "cv03" 1, "cv04" 1;
+  -webkit-font-smoothing: antialiased;
+  padding: 24px 16px;
+  overflow-x: hidden;
+}
+
+/* Layout Containers: Narrative & Content Presentation */
+.report-container {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 24px 20px 48px;
+  position: relative;
+}
+
+.report-narrative {
+  width: 100%;
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Wide Content Presentation */
+.wide-content {
+  width: 100%;
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Hero Header */
+.hero-header {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 24px 28px;
+  margin-bottom: 32px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.hero-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.hero-type-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.hero-run-id {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.hero-run-id code {
+  background: var(--bg-surface-raised);
+  padding: 2px 6px;
+  border-radius: 4px;
+  color: var(--accent);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+.hero-title {
+  font-size: 1.75rem;
+  font-weight: 750;
+  letter-spacing: -0.025em;
+  color: var(--text-primary);
+  line-height: 1.32;
+  margin-bottom: 12px;
+}
+
+.hero-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.hero-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 8px;
+  background: var(--bg-surface-raised);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+/* Typography & Headings */
+.report-narrative p {
+  margin: 0 0 1.25rem;
+  line-height: 1.8;
+  color: var(--text-primary);
+}
+
+strong {
+  font-weight: 650;
+  color: var(--text-primary);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-primary);
+  line-height: 1.35;
+  letter-spacing: -0.015em;
+}
+
+h2 {
+  font-size: 1.45rem;
+  font-weight: 700;
+  margin: 3.5rem 0 1.2rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 2px solid var(--accent);
+}
+
+h3 {
+  font-size: 1.22rem;
+  font-weight: 700;
+  margin: 2.5rem 0 1rem;
+}
+
+h4 {
+  font-size: 1.05rem;
+  font-weight: 650;
+  margin: 1.8rem 0 0.6rem;
+  color: var(--accent);
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--border);
+  margin: 3rem auto;
+  width: 100%;
+}
+
+ul, ol {
+  margin: 1rem 0 1.5rem 1.5rem;
+  padding: 0;
+}
+
+li {
+  margin-bottom: 0.65rem;
+  line-height: 1.7;
+}
+
+/* Callouts */
+.callout {
+  margin: 1.8rem 0;
+  padding: 1.1rem 1.35rem;
+  border-left: 4px solid var(--accent);
+  border-radius: 0 10px 10px 0;
+  background: var(--callout-bg);
+  border-top: 1px solid var(--border);
+  border-right: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.callout p {
+  margin: 0;
+  line-height: 1.75;
+}
+
+.callout-thesis {
+  border-left-color: var(--callout-thesis-border);
+  background: var(--callout-thesis-bg);
+}
+
+.callout-risk {
+  border-left-color: var(--callout-risk-border);
+  background: var(--callout-risk-bg);
+}
+
+.callout-strategy {
+  border-left-color: var(--callout-strategy-border);
+  background: var(--callout-strategy-bg);
+}
+
+.callout-catalyst {
+  border-left-color: var(--callout-catalyst-border);
+  background: var(--callout-catalyst-bg);
+}
+
+/* Analysis Cards */
+.analysis-card {
+  margin: 2.4rem 0;
+  padding: 1.8rem 2rem;
+  border: 1px solid var(--card-border);
+  border-radius: 14px;
+  background: var(--card-bg);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.analysis-card:hover {
+  border-color: var(--border-subtle);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.07);
+}
+
+.analysis-card > h3:first-child {
+  margin-top: 0;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid var(--border);
+  font-size: 1.25rem;
+  font-weight: 750;
+  line-height: 1.4;
+  color: var(--text-primary);
+}
+
+/* Analysis Card Subsections */
+.analysis-card h4.subheading-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 6px;
+  background: var(--bg-surface-raised);
+  border: 1px solid var(--border);
+  margin: 1.6rem 0 0.65rem;
+  color: var(--text-primary);
+  letter-spacing: 0.02em;
+}
+
+.analysis-card h4.sub-market {
+  color: var(--callout-thesis-border);
+  border-left: 3px solid var(--callout-thesis-border);
+  background: var(--callout-thesis-bg);
+}
+
+.analysis-card h4.sub-pricing {
+  color: var(--callout-strategy-border);
+  border-left: 3px solid var(--callout-strategy-border);
+  background: var(--callout-strategy-bg);
+}
+
+.analysis-card h4.sub-counter {
+  color: var(--callout-risk-border);
+  border-left: 3px solid var(--callout-risk-border);
+  background: var(--callout-risk-bg);
+}
+
+.analysis-card h4.sub-catalyst {
+  color: var(--callout-catalyst-border);
+  border-left: 3px solid var(--callout-catalyst-border);
+  background: var(--callout-catalyst-bg);
+}
+
+/* Meta Chips */
+.meta-chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 1rem 0 1.25rem;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 10px;
+  border-radius: 6px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  background: var(--chip-bg);
+  color: var(--chip-text);
+  border: 1px solid var(--chip-border);
+  line-height: 1.35;
+}
+
+.chip-score {
+  font-weight: 700;
+  color: var(--accent);
+  background: var(--accent-light);
+  border-color: var(--accent);
+}
+
+.chip-evidence, .chip-confidence, .chip-severity, .chip-persistence {
+  color: var(--text-secondary);
+}
+
+/* Direction Indicators */
+.direction {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.direction-up { color: #0284c7; }
+.direction-down { color: #7c3aed; }
+.direction-improving { color: #059669; }
+.direction-worsening { color: #dc2626; }
+.direction-flat { color: var(--text-secondary); }
+
+/* Risk Lights */
+.risk-chip, .risk {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-size: 0.82rem;
+  line-height: 1.3;
+}
+
+.risk-green { background: var(--risk-green-bg); color: var(--risk-green-text); border: 1px solid var(--risk-green-border); }
+.risk-yellow { background: var(--risk-yellow-bg); color: var(--risk-yellow-text); border: 1px solid var(--risk-yellow-border); }
+.risk-orange { background: var(--risk-orange-bg); color: var(--risk-orange-text); border: 1px solid var(--risk-orange-border); }
+.risk-red { background: var(--risk-red-bg); color: var(--risk-red-text); border: 1px solid var(--risk-red-border); }
+
+/* State Transitions */
+.state-transition {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: var(--bg-surface-raised);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  border: 1px solid var(--border);
+}
+
+.state-prior { color: var(--text-secondary); }
+.transition-arrow { color: var(--accent); font-weight: bold; }
+.state-current { color: var(--text-primary); font-weight: 600; }
+
+/* Tables */
+.table-scroll {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin-top: 1.5rem;
+  margin-bottom: 2rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg-surface);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.02);
+}
+
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.92rem;
+  text-align: left;
+  min-width: 680px;
+}
+
+th {
+  background: var(--table-header-bg);
+  color: var(--text-primary);
+  font-weight: 650;
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  padding: 11px 15px;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+  letter-spacing: 0.01em;
+}
+
+td {
+  padding: 11px 15px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+  line-height: 1.55;
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
+tr:nth-child(even) td {
+  background: var(--table-zebra);
+}
+
+tr:hover td {
+  background: var(--table-hover);
+}
+
+.numeric {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* Only the three approved two-column Weekly tables fit the narrow viewport. */
+.weekly-local-table {
+  min-width: 0;
+}
+
+.weekly-local-table th,
+.weekly-local-table td {
+  overflow-wrap: anywhere;
+}
+
+.weekly-local-table th {
+  white-space: normal;
+}
+
+.weekly-local-table th:first-child {
+  width: 40%;
+}
+
+/* Executive Summary Grid */
+.executive-points {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  list-style: none;
+  margin: 1.25rem 0 1.75rem 0;
+  padding: 0;
+}
+
+.executive-points > li {
+  margin: 0;
+  padding: 12px 14px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  line-height: 1.6;
+  font-size: 0.92rem;
+}
+
+@media (max-width: 768px) {
+  .executive-points {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Badges */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1;
+}
+
+.badge-type {
+  background: var(--accent-light);
+  color: var(--accent);
+  border: 1px solid var(--accent);
+}
+
+.badge-topic {
+  background: var(--bg-surface-raised);
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
+}
+
+.badge-grade-A { background: var(--risk-green-bg); color: var(--risk-green-text); border: 1px solid var(--risk-green-border); }
+.badge-grade-B { background: var(--accent-light); color: var(--accent); border: 1px solid var(--accent); }
+.badge-grade-C { background: var(--risk-yellow-bg); color: var(--risk-yellow-text); border: 1px solid var(--risk-yellow-border); }
+.badge-grade-D { background: var(--risk-red-bg); color: var(--risk-red-text); border: 1px solid var(--risk-red-border); }
+
+/* Links */
+a {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px dotted rgba(2, 132, 199, 0.4);
+}
+
+a:hover {
+  border-bottom-style: solid;
+}
+
+/* Code */
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  background: var(--bg-surface-raised);
+  padding: 2px 5px;
+  border-radius: 4px;
+  font-size: 0.88em;
+}
+
+pre {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 14px;
+  overflow-x: auto;
+  margin: 16px 0;
+}
+
+pre code {
+  background: transparent;
+  padding: 0;
+}
+
+/* Footer */
+footer {
+  margin-top: 48px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+/* Responsive Overrides */
+@media (max-width: 768px) {
+  body {
+    padding: 16px 12px;
+    font-size: 16px;
+  }
+  .report-narrative p {
+    font-size: 16px;
+  }
+  h1.hero-title { font-size: 1.45rem; }
+  h2 { font-size: 1.25rem; margin-top: 2.2rem; }
+  h3 { font-size: 1.1rem; margin-top: 1.8rem; }
+  h4 { font-size: 1rem; }
+  .analysis-card {
+    padding: 1.1rem 1rem;
+    border-radius: 10px;
+  }
+}
+
+</style>
+</head>
+<body>
+<div class="report-container">
+  <div class="report-narrative">
+    
+<header class="hero-header">
+  <div class="hero-top">
+    <div class="hero-type-row">
+      <span class="badge badge-type">MACRO_TAIWAN_EARLY_WARNING</span>
+      <span class="risk-chip risk-yellow">🟡 Risk: YELLOW</span>
+      
+    </div>
+    <div class="hero-run-id">RUN_ID: <code>MTW-20261214-1100-taiwan-breadth-fades</code></div>
+  </div>
+  <h1 class="hero-title">Global Macro Early Warning｜台股回吐七成早盤漲幅，櫃買翻黑</h1>
+  <div class="hero-meta-row">
+    <span class="hero-chip">發布時間：2026-12-14 11:00:13</span>
+    <span class="hero-chip hero-chip-cov">涵蓋：2026-12-14 10:00:00 ~ 2026-12-14 11:00:00</span>
+  </div>
+</header>
+
+    <main class="report-content">
+      
+<h2 id="section-核心警報摘要-executive-take">核心警報摘要（EXECUTIVE TAKE）</h2>
+<blockquote class="callout">
+<p>台股反彈沒有消失，但已從權值股帶頭上攻，變成指數仍紅、多數個股下跌。這是台灣市場廣度的戰術性惡化，不足以判定全球風險升級。</p>
+</blockquote>
+<ul>
+<li>加權指數從早盤高點回吐約七成漲幅；10:17 至 10:49 的不同報價來源均顯示漲幅已不足 1%。</li>
+<li>櫃買由早盤上漲轉為下跌，上市、上櫃下跌家數均多於上漲。電子相對抗跌，並未帶動金融同步走強。</li>
+<li>週五費半上漲但銀行股下跌，美國信用利差尚無同時段新讀值。不能把台股回吐說成美元融資緊縮。</li>
+<li>歐洲庫存仍明顯低於季節均值，但缺口沒有擴大；油價僅小幅反彈，天然氣沒有可比的同步上漲證據。</li>
+</ul>
+<h2 id="section-訊號變化總覽-signal-delta">訊號變化總覽（SIGNAL DELTA）</h2>
+<div class="table-scroll wide-content"><table>
+<thead>
+<tr>
+<th>訊號</th>
+<th>前值→目前</th>
+<th>方向／Delta</th>
+<th class="numeric">嚴重度</th>
+<th>信心</th>
+<th>跨資產確認</th>
+<th>台灣關聯</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>台股反彈廣度（taiwan_leading_cycle）</td>
+<td>早盤高點 +2.71% <span class="direction direction-flat">→ 持平</span> 10:29 約 +0.8%</td>
+<td><span class="direction direction-worsening">↘ 惡化</span>：反彈集中，整體風險偏好未修復</td>
+<td class="numeric">3/5</td>
+<td>中高</td>
+<td>櫃買翻黑、金融落後；美元融資未確認</td>
+<td>中小型、資本密集科技股相對敏感</td>
+</tr>
+</tbody>
+</table></div>
+<section class="analysis-card"><h3 id="section-signal-1-台股反彈集中-櫃買與個股廣度轉弱">Signal #1｜台股反彈集中，櫃買與個股廣度轉弱</h3>
+<div class="meta-chips"><span class="chip chip-score">Severity 3/5</span><span class="chip chip-confidence">Confidence 中高</span><span class="chip">TACTICAL</span><span class="chip direction direction-flat">Risk Light：<span class="state-transition"><span class="risk risk-yellow"><span class="risk risk-yellow">🟡 Yellow</span> YELLOW</span> <span class="transition-arrow"><span class="direction direction-flat">→ 持平</span></span> <span class="risk risk-yellow"><span class="risk risk-yellow">🟡 Yellow</span> YELLOW</span></span></span></div>
+<ul>
+<li>**事實：**加權前收 36,814.39，早盤高 37,811.58；10:29 兩次快照 37,117–37,132，較早盤高點少約 680–695 點；10:49 仍僅 +0.77%，較高位少 712 點。</li>
+<li>**廣度：**10:29 資料商列上市上漲約 38%、下跌約 54%；上櫃上漲約 37%、下跌約 48%。櫃買早盤約 +1.4%，後轉負。</li>
+<li>**參照：**未有適用的盤中市場共識，revision 不適用；不同截圖秒數有差異，以區間呈現，不當作官方收盤。</li>
+<li>**持續性：**弱廣度至少在 10:17–10:49 的觀察重現；未跨收盤或跨交易日，不能定義基本面週期反轉。</li>
+<li>**反證：**加權仍高於週五收盤，台積電維持上漲；日韓與中港現有可驗早盤報價未同步翻黑。</li>
+</ul>
+<h4 class="subheading-pill">機制</h4>
+<p>權值股支撐加權指數，但等權參與不足，顯示買盤沒有普遍承接。這會削弱同一輪估值（Valuation）修復對中小型硬體股的解釋力；盤中供需並不能證明外資正在撤出。</p>
+<h4 class="subheading-pill sub-pricing">市場定價</h4>
+<p>美股最近一場現貨交易仍是週五。相對於費半反彈，台灣半導體同方向，但台灣金融、上櫃沒有跟上。不同交易時段只比較方向，不將差值視為同時段超額報酬；用官方盤後資料確認台指期現貨基差和外資部位。</p>
+<h4 class="subheading-pill sub-counter">反向證據</h4>
+<p>台積電 10:17 報 2,040 元，仍高於上週五 2,010 元。亞洲早盤日韓仍升，香港與上海漲幅較小；新台幣開盤小貶，但缺乏同時段可核驗銀行間成交與外資淨額。不能證實全球避險或跨境流出。</p>
+<h4 class="subheading-pill">台灣傳導</h4>
+<p>即時看中小型股與金融能否接棒；數週至數月看外資資金流（Flow）與融資定價是否延續；1–3 季以營收（Revenue）、訂單（Order）和毛利率（Gross Margin）檢驗需求，而不是外推盤中走勢。</p>
+<h4 class="subheading-pill">下一確認條件</h4>
+<p>若櫃買翻正、上市漲家多於跌家且加權收復早盤漲幅的半數，撤回「廣度失敗」判斷。若現貨失守前收，再有官方淨賣超、匯率或信用利差獨立確認，才考慮升級。</p>
+</section><h2 id="section-為何重要-why-it-matters">為何重要（WHY IT MATTERS）</h2>
+<ol>
+<li>**數據：**早盤反彈在本輪瓦解大半，櫃買翻黑而非僅權值股回落。</li>
+<li>**定價：**較高實質殖利率（Real Yield）仍限制估值修復，信用與美元流動性沒有同時段新讀值。</li>
+<li>**產業與資金流：**權值半導體仍能撐盤，但金融與中小型股沒有形成廣泛買盤；外資移轉不能由股價推定。</li>
+<li>**獲利與估值：**價格反映承接能力較弱，不表示訂單下修；回款和利潤仍須由公告確認。</li>
+<li>**台灣：**若收盤廣度與台幣同步走弱，風險才可能由個股擴散到整體金融條件。</li>
+</ol>
+<h2 id="section-總經與政策細節-macro-policy-detail">總經與政策細節（MACRO / POLICY DETAIL）</h2>
+<div class="table-scroll wide-content"><table>
+<thead>
+<tr>
+<th>訊號家族</th>
+<th>官方事實／最新可用</th>
+<th>預期與反證</th>
+<th>本輪判斷</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Growth</td>
+<td>美國 Q3 GDP 年化 4.3%，初值 3.4%，Q2 2.2%</td>
+<td>GDPNow 約 1.5% 為模型、非實際 GDP</td>
+<td>後視數據強，未證實再加速</td>
+</tr>
+<tr>
+<td>Inflation</td>
+<td>美國 11 月 CPI −0.1% 月增、+3.7% 年增；核心 +0.2% 月增，前期 +0.3%</td>
+<td>住房 +0.4% 月增；低油價不等於核心已回目標</td>
+<td>核心 <span class="direction direction-improving">↗ 改善</span> 邊際改善；維持觀察</td>
+</tr>
+<tr>
+<td>Labor</td>
+<td>非農 −6 千，兩月合計下修 7.8 萬；失業率 4.0%</td>
+<td>非農共識約 +9 萬；初領 19.3 萬、前期 18.1 萬，四週均值小降</td>
+<td>就業降溫，非全面裁員</td>
+</tr>
+<tr>
+<td>Fed／Monetary Policy</td>
+<td>12/9 升息至 4–4.25%；2027 年底中位預測約 4.6% vs 4.1%</td>
+<td>市場傾向 1 月再升息，非承諾；核心物價月增放緩</td>
+<td>限制估值修復，無新增決策</td>
+</tr>
+<tr>
+<td>Rates／Term Premium</td>
+<td>週五 2Y/10Y/30Y 4.74/4.88/5.26%；2s10s +14bp，前 +15bp</td>
+<td>10Y 實質 2.79% vs 2.80%，十年期盈虧平衡通膨 2.09% vs 2.13%</td>
+<td>早盤名目 10Y 約 4.90%，不足以定性新利率衝擊</td>
+</tr>
+<tr>
+<td>Liquidity／Market Plumbing</td>
+<td>NY Fed 最新可驗 SOFR 4.15%、IORB 4.15%；前 3.91%／3.90%</td>
+<td>準備金約 2.99 兆美元；短券儲備管理買入不是量化寬鬆</td>
+<td>未見隔夜融資溢價抬升</td>
+</tr>
+<tr>
+<td>Credit／Bank Credit</td>
+<td>HY 376 vs 365bp，IG 約 97 vs 95bp；10 月 SLOOS 小企業、商用地產、非銀標準偏緊</td>
+<td>大中型商業貸款標準大致不變，盤中無獨立新信用讀值</td>
+<td>信用既有壓力未清，非本輪新惡化</td>
+</tr>
+<tr>
+<td>Fiscal／Treasury Supply</td>
+<td>美債 30Y 標售 220 億美元、得標 5.300%、投標倍數 2.57 vs 2.36</td>
+<td>H.R.1520 已簽署，多數聯邦機構資金延至 2027/3/19；供給風險仍在</td>
+<td>沒有新增標售失序或停擺</td>
+</tr>
+<tr>
+<td>FX／Global Dollar</td>
+<td>早盤 DXY 約 105.5；歐元約 1.078；美元兌日圓約 161.45</td>
+<td>新台幣 33.110 開盤 vs 33.096 前收；未見日圓急升</td>
+<td>匯率未確認廣泛避險；不把牌告價當成交</td>
+</tr>
+<tr>
+<td>Commodities／Inflation Chain</td>
+<td>原油小幅反彈；歐洲儲氣偏低；JKM 無可驗新評估</td>
+<td>季節性淨提取、LNG 送出較去年高、遠近月口徑差異</td>
+<td>庫存為既有候選，不是新一輪能源共振</td>
+</tr>
+<tr>
+<td>Global Trade／Supply Chain</td>
+<td>WTO 商品貿易指標近期約 103.2、新訂單約 103.1；貨櫃運價約 4,358 美元/FEU、週升 1%</td>
+<td>航運代理不能當 LNG 船租；越南關稅說法未等於已執行政策</td>
+<td>無新、可核驗的廣泛貿易收縮</td>
+</tr>
+<tr>
+<td>China／Asia／Taiwan</td>
+<td>日銀大型製造 27 vs 24／共識 26，非製造 36 vs 35；台灣出口與韓晶片出口仍年增</td>
+<td>日銀前景低於現況；中國 11 月新增貸款共識約 2,200 億人民幣，實績未驗</td>
+<td>日本實體景氣與估值分開；不以共識當公布</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-跨資產確認-cross-asset-confirmation">跨資產確認（CROSS-ASSET CONFIRMATION）</h2>
+<div class="table-scroll wide-content"><table>
+<thead>
+<tr>
+<th>市場與時間</th>
+<th>觀察值</th>
+<th>解讀／限制</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>美國現貨 12/11</td>
+<td>S&amp;P 500 +0.28%；Nasdaq +1.09%；SOX +4.24%，前日 −4.69%</td>
+<td>半導體兩日仍約 −0.65%；銀行約 −0.8%，小型股 −0.26%</td>
+</tr>
+<tr>
+<td>波動／信用</td>
+<td>VIX 23.25 ← 26.23；MOVE 約 87.59，日增約 1.75%；HY 最新較前值寬</td>
+<td>股波動回落、利率波動偏高；信用未重估到台灣盤中</td>
+</tr>
+<tr>
+<td>美債、美元、黃金</td>
+<td>早盤 2Y/10Y/30Y 約 4.768/4.903/5.286%；金約 3,744 美元 +0.4%；DXY 約 105.5</td>
+<td>非同秒資料，不以金價單獨推斷公債避險失靈</td>
+</tr>
+<tr>
+<td>亞股 12/14</td>
+<td>日經約 +1.8–2.0%；韓股較開盤 +1.95% 收斂、仍漲；滬指與恆指早盤小漲</td>
+<td>未確認區域全面同步轉負；中國 11 月實體數據等正式發布</td>
+</tr>
+<tr>
+<td>台灣 12/14 盤中</td>
+<td>電子約 +1.1%；金融約 −0.2%；櫃買約 −0.6% 至 −0.9%；半導體約 +1.5%</td>
+<td>10:17–10:49，資料商延遲；不使用儀表板混列的舊台指期值</td>
+</tr>
+<tr>
+<td>台灣部位／ADR</td>
+<td>12/11 外資現貨淨賣 501.88 億元、TX 淨空 96,653 口，較前日減 3,348；TSM ADR +2.07%</td>
+<td>與 12/14 現股盤中不能同步比較；台幣成交與當日外資待核</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-證據與反向證據-evidence-vs-counter-evidence">證據與反向證據（EVIDENCE VS COUNTER-EVIDENCE）</h2>
+<p>**支持：**HiStock 與獨立行情板確認指數由高點後退，後者確認櫃買翻黑。經濟日報、中央社及鉅亨記錄早盤高點和權值反彈，為比較基準。大盤與櫃買共同支持戰術預警，但都屬股票，不算兩項獨立跨市場壓力。</p>
+<p>**反證：**台灣股指未跌破前收，日韓仍偏強，金價、美元、美債與美國期指尚未呈現一致去風險。沒有 12/14 盤後外資資料，也沒有證據把反彈失速歸因於企業下修前瞻指引（Guidance）。</p>
+<div class="table-scroll wide-content"><table>
+<thead>
+<tr>
+<th>ENERGY5</th>
+<th>現值／前值、時間</th>
+<th>1D／5D／7D／20D</th>
+<th>前 20 日高低／季節</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>lng_jkm</td>
+<td>26.465／26.620 美元/MMBtu；12/11 延遲 Jan27，今日實體評估 UNAVAILABLE</td>
+<td>−0.58%／−1.29%／−1.29%／約 −15.6%（連續序列）</td>
+<td>31.365／26.495；近期換月，季節百分位 UNAVAILABLE</td>
+</tr>
+<tr>
+<td>gas_ttf</td>
+<td>ICE Jan27 延遲 71.350 歐元/MWh，頁標 12/14 08:59 台北；商業盤中百分比隱含約 71.64 基準，與其歷史列 74.666 不一致</td>
+<td>1D UNAVAILABLE（口徑衝突）；同口徑 5D／7D／20D UNAVAILABLE；另一序列 12/11 74.666、−4.45%，不拼接</td>
+<td>同月 20 日範圍與季節分位 UNAVAILABLE；舊序列低 74.12 不拿來判突破</td>
+</tr>
+<tr>
+<td>oil_brent</td>
+<td>85.42／84.77 美元/桶，12/14 09:10 台北，Reuters 近月可比報價</td>
+<td>+0.77%；前結算 5D／7D −7.49%、20D −11.55%；盤中長窗未另算</td>
+<td>前一結算校驗窗高低 97.13／85.63；季節分位 UNAVAILABLE</td>
+</tr>
+<tr>
+<td>oil_wti</td>
+<td>77.71／77.20 美元/桶，12/14 09:10 台北，Reuters 近月可比報價</td>
+<td>+0.66%；前結算 5D／7D −7.16%、20D −11.56%；不接次月商業報價</td>
+<td>前一結算校驗窗高低 88.49／79.07；季節分位 UNAVAILABLE</td>
+</tr>
+<tr>
+<td>eu_gas_storage</td>
+<td>57.42%／57.69%；12/13 gas day 初值，GIE 鏡像</td>
+<td>−0.27pp／約 −2.0pp／約 −3.3pp／UNAVAILABLE</td>
+<td>同日五年平均約 77.1%、差 −19.7pp；前差約 −20pp，20 日範圍未驗</td>
+</tr>
+</tbody>
+</table></div>
+<p>**能源判讀：**庫存缺口超過候選線，但沒有擴大。油價同向小彈卻未達中度門檻，天然氣新舊合約不能直接比較。IEA 下修 2027 過剩幅度，但也觀察到較弱的季度需求與逆價差收窄；美國商業原油增加、歐洲 LNG 送出量高於去年，均為反證。</p>
+<p>**供給與運價：**航運追蹤樣本不是受影響的實際流量占比，不能外推有效運能；目前未取得新的可核驗運能分母、LNG 船租或全面供給恢復證據。油氣市場不是本輪第二項同步惡化指標。</p>
+<h2 id="section-台灣傳導-taiwan-transmission">台灣傳導（TAIWAN TRANSMISSION）</h2>
+<div class="table-scroll wide-content"><table>
+<thead>
+<tr>
+<th>路徑</th>
+<th>時間</th>
+<th>如何確認</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>估值（Valuation）</td>
+<td>即時</td>
+<td>實質利率與櫃買廣度同時改善，才支持高估值族群普遍修復</td>
+</tr>
+<tr>
+<td>外需</td>
+<td>數週至數月</td>
+<td>台灣外銷訂單（Export Orders）、韓國晶片出口、WSTS 成長能否接續</td>
+</tr>
+<tr>
+<td>金融條件</td>
+<td>即時至數週</td>
+<td>台指期基差、外資現貨流與淨空、美元信用利差分別驗證</td>
+</tr>
+<tr>
+<td>匯率（FX）</td>
+<td>即時至數月</td>
+<td>台幣連續偏弱才放大美元能源成本；本次只確認開盤小貶</td>
+</tr>
+<tr>
+<td>日本／中國放大器</td>
+<td>數週至 1–3 季</td>
+<td>日銀實際決策後看日圓與融資；中國看已公布信貸、工業及進口</td>
+</tr>
+<tr>
+<td>LNG／電力與成本</td>
+<td>數週至 1–3 季</td>
+<td>長約／現貨、交付節奏、電價機制和避險決定傳導，非油價等比變動</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-產業-股票敏感度-industry-equity-sensitivity">產業／股票敏感度（INDUSTRY / EQUITY SENSITIVITY）</h2>
+<div class="table-scroll wide-content"><table>
+<thead>
+<tr>
+<th>產業</th>
+<th>敏感度</th>
+<th>反證／界線</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>晶圓代工及先進封裝</td>
+<td>台積電撐盤；實質殖利率、交付與資本支出（CapEx）主導區間</td>
+<td>11 月公司營收仍高增，未見本輪新增砍單公告</td>
+</tr>
+<tr>
+<td>AI 伺服器／電源／散熱</td>
+<td>專案融資、交貨節奏、回款和客戶集中較敏感</td>
+<td>公告抵押融資規模不等於訂單，也不等於已放款</td>
+</tr>
+<tr>
+<td>記憶體與設備</td>
+<td>DRAM／NAND 營收上行、設備支出仍強</td>
+<td>營收受產品組合影響，非同規格合約價；庫存（Inventory）待財報</td>
+</tr>
+<tr>
+<td>石化／航運／電力密集與科技製造</td>
+<td>油、LNG、燃料運費與 TWD 影響營運成本、營收折算與毛利</td>
+<td>成本能否轉嫁及電價、長約、各公司避險不同，不指認個股贏家</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-市場週期-vs-基本面週期">市場週期 vs 基本面週期</h2>
+<p>**市場週期（Market Cycle）：**美股跌深反彈傳到台灣早盤，但台股上攻幅度隨後回落，且非權值股參與偏弱。這是本輪可重現的變化。</p>
+<p>**基本面週期（Fundamental Cycle）：**台積電 11 月營收約 5,619 億元，年增 63.5%、月減 4.3%；台灣出口年增 44.8% 低於前月和市場預期，10 月外銷訂單仍年增 78.3%。韓國短窗晶片出口、WSTS 全球銷售與 SEMI 設備支出支持出貨仍強，但不排除高基期與回款風險。單靠盤中股價不足以推翻需求證據。</p>
+<h2 id="section-分類與風險燈號變化-classification-risk-light-delta">分類與風險燈號變化（CLASSIFICATION &amp; RISK LIGHT DELTA）</h2>
+<p><strong>TACTICAL｜<span class="state-transition"><span class="risk risk-yellow">🟡 YELLOW</span> <span class="transition-arrow">→</span> <span class="risk risk-yellow">🟡 YELLOW</span></span>。</strong> 台灣價格與廣度轉弱達戰術提醒門檻，但未見信用、匯率或融資與股票共同確認。未滿足兩個訊號家族、持續性及原有反證失效的體制轉折條件。</p>
+<h2 id="section-情境矩陣-scenario-matrix">情境矩陣（SCENARIO MATRIX）</h2>
+<div class="table-scroll wide-content"><table>
+<thead>
+<tr>
+<th>情境</th>
+<th>支持跡象</th>
+<th>失效條件</th>
+<th>含意</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>反彈窄、未失守</td>
+<td>台積電續紅，櫃買與漲跌家數未修復</td>
+<td>非權值接棒或加權跌破前收</td>
+<td>不把指數上漲等同全面風險改善</td>
+</tr>
+<tr>
+<td>廣度修復</td>
+<td>櫃買翻正、漲家過半、金融接棒</td>
+<td>量價跟進消失、信用利差再擴</td>
+<td>撤回戰術性廣度警報</td>
+</tr>
+<tr>
+<td>壓力外溢</td>
+<td>現貨跌破前收，且台幣、信用或美元融資獨立惡化</td>
+<td>僅單一盤中股指下跌或收盤收復</td>
+<td>重新評估燈號及金融條件</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-下一確認條件-next-confirmation">下一確認條件（NEXT CONFIRMATION）</h2>
+<ul>
+<li>12/14 收盤後以 TWSE／TPEx 漲跌家數、外資淨額、TAIFEX 正規時段與外資未平倉量確認；台幣盤後看實際銀行間資料。</li>
+<li>今晚美國信用與 SOFR 新資料：檢查 HY 是否延續擴大，以及 SOFR 相對 IORB 是否擴張；資料發布前不補值。</li>
+<li>12/15 台北 06:00 甲骨文財報看回款、資本支出及訂單；中國 NBS 09:30 房價、10:00 工業／零售／投資。12/18 台北 05:30 美光財報看記憶體價格、供需與庫存。</li>
+<li>歐洲天然氣取同月收盤與 AGSI+ 正式 gas-day 更新；JKM 等物理評估或可驗同一合約，再判能源廣度。</li>
+</ul>
+<h2 id="section-source-audit">SOURCE AUDIT</h2>
+<ul>
+<li>台灣盤中：<a href="https://histock.tw/tw" rel="noopener noreferrer" target="_blank">HiStock</a>（10:29 集中、廣度、半導體），<a href="https://www.equitynewsdesk.com/" rel="noopener noreferrer" target="_blank">Equity News Desk</a>（10:17 起盤中，排除混列的期貨與未定時 FX），<a href="https://udn.com/news/story/7251/9938308" rel="noopener noreferrer" target="_blank">經濟日報</a>／<a href="https://m.cnyes.com/news/id/6692436" rel="noopener noreferrer" target="_blank">鉅亨</a>／<a href="https://www.cna.com.tw/news/afe/202612140020.aspx" rel="noopener noreferrer" target="_blank">中央社</a>（盤初），<a href="https://money.udn.com/money/story/5616/9938313" rel="noopener noreferrer" target="_blank">中央社外匯</a>（開盤）。</li>
+<li>台灣官方：<a href="https://www.twse.com.tw/exchangeReport/MI_INDEX?response=html&amp;type=ALLBUT0999" rel="noopener noreferrer" target="_blank">TWSE 市場</a>、<a href="https://www.twse.com.tw/en/fund/BFI82U?response=html&amp;type=day" rel="noopener noreferrer" target="_blank">TWSE 法人</a>、<a href="https://www.taifex.com.tw/enl/eng3/futDailyMarketReport" rel="noopener noreferrer" target="_blank">TAIFEX 期貨行情</a>、<a href="https://www.taifex.com.tw/enl/eng3/futContractsDate" rel="noopener noreferrer" target="_blank">TAIFEX 法人</a>，最新正式可比為 12/11。</li>
+<li>全球市場：<a href="https://www.reuters.com/world/china/global-markets-global-markets-2026-12-14/" rel="noopener noreferrer" target="_blank">Reuters 亞股</a>、<a href="https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/" rel="noopener noreferrer" target="_blank">Reuters FX</a>、<a href="https://www.chiefgroup.com.hk/en/financial/indices?rl=Menu_Info" rel="noopener noreferrer" target="_blank">香港行情／Chief</a>、<a href="https://en.yna.co.kr/view/AEN20261214001500320" rel="noopener noreferrer" target="_blank">Yonhap 韓股</a>、<a href="https://www.cboe.com/tradable_products/vix/" rel="noopener noreferrer" target="_blank">Cboe VIX</a>、<a href="https://indexes.nasdaqomx.com/Index/Overview/SOX" rel="noopener noreferrer" target="_blank">Nasdaq SOX</a>。</li>
+<li>宏觀：<a href="https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026/" rel="noopener noreferrer" target="_blank">BEA GDP</a>、<a href="https://www.bls.gov/news.release/pdf/cpi.pdf" rel="noopener noreferrer" target="_blank">BLS CPI</a>、<a href="https://www.bls.gov/news.release/empsit.htm" rel="noopener noreferrer" target="_blank">BLS 就業</a>、<a href="https://www.federalreserve.gov/monetarypolicy/fomcpresconf20261209.htm" rel="noopener noreferrer" target="_blank">Fed</a>、<a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve" rel="noopener noreferrer" target="_blank">Treasury</a>、<a href="https://www.newyorkfed.org/markets/reference-rates/sofr" rel="noopener noreferrer" target="_blank">SOFR</a>、<a href="https://fred.stlouisfed.org/series/BAMLH0A0HYM2" rel="noopener noreferrer" target="_blank">ICE/FRED 信用</a>、<a href="https://www.federalreserve.gov/data/sloos/sloos-202610.htm" rel="noopener noreferrer" target="_blank">Fed 放款</a>、<a href="https://www.congress.gov/bill/119th-congress/house-bill/1520" rel="noopener noreferrer" target="_blank">Congress</a>。</li>
+<li>能源：<a href="https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/" rel="noopener noreferrer" target="_blank">Reuters 原油</a>、<a href="https://www.ice.com/products/27996665/Dutch-TTF-Natural-Gas-Futures/data?marketId=6117262&amp;span=1" rel="noopener noreferrer" target="_blank">ICE TTF</a>、<a href="https://www.investing.com/commodities/ice-dutch-ttf-gas-c1-futures-historical-data" rel="noopener noreferrer" target="_blank">TTF 歷史</a>、<a href="https://beyondex.asia/price/jkm-lng-platts" rel="noopener noreferrer" target="_blank">JKM NYMEX 延遲</a>、<a href="https://www.gie.eu/" rel="noopener noreferrer" target="_blank">GIE</a> 與其資料<a href="https://gasalpha.com/eu-storage" rel="noopener noreferrer" target="_blank">鏡像</a>及<a href="https://gasspeicher.app/en/?land=EU" rel="noopener noreferrer" target="_blank">交叉核對</a>、<a href="https://www.iea.org/reports/oil-market-report-december-2026" rel="noopener noreferrer" target="_blank">IEA</a>、<a href="https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm" rel="noopener noreferrer" target="_blank">EIA</a>。</li>
+<li>產業與亞洲：<a href="https://www.boj.or.jp/en/statistics/tk/yoshi/tk2612.htm" rel="noopener noreferrer" target="_blank">日銀 Tankan</a>、<a href="https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html" rel="noopener noreferrer" target="_blank">中國 NBS 日曆</a>、<a href="https://www.reuters.com/markets/asia/chinas-new-bank-lending-likely-returned-growth-november-demands-remain-weak-2026-12-09/" rel="noopener noreferrer" target="_blank">Reuters 中國信貸共識</a>、<a href="https://www.mof.gov.tw/Eng/singlehtml/f48d641f159a4866b1d31c0916fbcc71?cntId=a7708930eed94c7780180bc7d1a7ad46" rel="noopener noreferrer" target="_blank">台財政部</a>、<a href="https://www.moea.gov.tw/mns/english/news/News.aspx?kind=6&amp;menu_id=176&amp;news_id=124635" rel="noopener noreferrer" target="_blank">經濟部</a>、<a href="https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm" rel="noopener noreferrer" target="_blank">TSMC SEC 營收</a>、<a href="https://www.semiconductors.org/global-semiconductor-sales-increase-5-9-month-to-month-in-october/" rel="noopener noreferrer" target="_blank">SIA/WSTS</a>、<a href="https://www.trendforce.com/presscenter/news/Semiconductors?page=2" rel="noopener noreferrer" target="_blank">TrendForce</a>、<a href="https://en.yna.co.kr/view/AEN20261211002251320" rel="noopener noreferrer" target="_blank">韓國海關資料經 Yonhap</a>、<a href="https://www.sec.gov/Archives/edgar/data/2130357/000162828026073040/anthropicpbc-fwpxeeaprospea.htm" rel="noopener noreferrer" target="_blank">Anthropic SEC</a>。</li>
+<li>讀值限制：當日官方完整現貨廣度與外資尚未結算；盤中實質殖利率、美元基差、同時點美國信用及可核驗實體 JKM 不可得，未以舊值填作即時。來源展示時間與觀察時間不同；採 cutoff 前可驗報價。</li>
+</ul>
+<h2 id="section-結論-bottom-line">結論（BOTTOM LINE）</h2>
+<p>台股早盤走強是真，但沒有持續擴散到上櫃與多數個股。維持黃燈，等台股官方收盤廣度、外資和獨立信用或匯率證據；不以一個盤中回吐判定基本面反轉。</p>
+
+    </main>
+    <footer>
+      Global Macro Signal Report · 2026-12-14 11:00:13 · Generated Deterministically
+    </footer>
+  </div>
+</div>
+</body>
+</html>

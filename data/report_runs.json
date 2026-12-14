@@ -4656,6 +4656,22 @@
       "title": "Global Macro Early Warning｜台股現貨接棒反彈，台幣與信用尚未確認",
       "topic": null
     },
+    "MTW-20261214-1100-taiwan-breadth-fades": {
+      "coverage_end_taipei": "2026-12-14T11:00:00+08:00",
+      "coverage_start_taipei": "2026-12-14T10:00:00+08:00",
+      "generated_at_taipei": "2026-12-14T11:00:13+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-14_1100_taiwan-breadth-fades.html",
+      "html_sha256": "f6ffa785b70ad4d99eb75d9e0226bd0a0635f8aedcb134322d734537bd57d737",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-14_1100_taiwan-breadth-fades.md",
+      "markdown_sha256": "5d0bb7d65ad5421a4f0a4d111044eaebeeb84bfbf16fc12cd798bdc756fe5e1e",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261214-1100-taiwan-breadth-fades",
+      "slug": "taiwan-breadth-fades",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜台股回吐七成早盤漲幅，櫃買翻黑",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
