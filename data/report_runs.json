@@ -4704,6 +4704,22 @@
       "title": "Global Macro Early Warning｜美股反彈翻黑，晶片與銀行同步轉弱",
       "topic": null
     },
+    "MTW-20261215-0500-us-vietnam-deal": {
+      "coverage_end_taipei": "2026-12-15T05:00:00+08:00",
+      "coverage_start_taipei": "2026-12-15T04:00:00+08:00",
+      "generated_at_taipei": "2026-12-15T05:00:00+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-15_0500_us-vietnam-deal.html",
+      "html_sha256": "402116555766046ada571c7e4f1bcad3826aec350ace70e7c6683c9d324b3041",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-15_0500_us-vietnam-deal.md",
+      "markdown_sha256": "3b37ca09dcb12f456a87f2c26f60584f9d7426295ebe136665d4db21e5edf8ca",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261215-0500-us-vietnam-deal",
+      "slug": "us-vietnam-deal",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜美越簽署貿易協議，越南輸美關稅上限仍待定案",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
