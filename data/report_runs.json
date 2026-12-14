@@ -4672,6 +4672,22 @@
       "title": "Global Macro Early Warning｜台股回吐七成早盤漲幅，櫃買翻黑",
       "topic": null
     },
+    "MTW-20261214-1600-taiwan-foreign-flow-turn": {
+      "coverage_end_taipei": "2026-12-14T16:00:00+08:00",
+      "coverage_start_taipei": "2026-12-14T15:00:00+08:00",
+      "generated_at_taipei": "2026-12-14T16:00:04+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-14_1600_taiwan-foreign-flow-turn.html",
+      "html_sha256": "4c130ad4aa92e501b197ad75526060f69f711738ea3e0d13f02e04d864583fae",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-14_1600_taiwan-foreign-flow-turn.md",
+      "markdown_sha256": "f301623899d9f85998c1e3f2b88e4d7f40f03bfbd83a281f1a5416ccbfecbc02",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261214-1600-taiwan-foreign-flow-turn",
+      "slug": "taiwan-foreign-flow-turn",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜外資終結連六賣、台指期同步減空，廣度尚未跟上",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
