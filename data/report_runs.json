@@ -4688,6 +4688,22 @@
       "title": "Global Macro Early Warning｜外資終結連六賣、台指期同步減空，廣度尚未跟上",
       "topic": null
     },
+    "MTW-20261215-0200-us-rebound-reversal": {
+      "coverage_end_taipei": "2026-12-15T02:00:00+08:00",
+      "coverage_start_taipei": "2026-12-15T01:00:00+08:00",
+      "generated_at_taipei": "2026-12-15T02:00:31+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-15_0200_us-rebound-reversal.html",
+      "html_sha256": "ae9131df4babbeb1ed6a36916717e0f126d687104369739f99d327a0e5d52753",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-15_0200_us-rebound-reversal.md",
+      "markdown_sha256": "cca990b744a7087b2a392fac49d4ee3d4706a95b7af98a82fb647f05cfcb876f",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261215-0200-us-rebound-reversal",
+      "slug": "us-rebound-reversal",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜美股反彈翻黑，晶片與銀行同步轉弱",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
