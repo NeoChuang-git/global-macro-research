@@ -4640,6 +4640,22 @@
       "title": "Global Macro Early Warning｜美國臨時撥款案簽署，短期停擺風險下降",
       "topic": null
     },
+    "MTW-20261214-1000-taiwan-cash-rebound": {
+      "coverage_end_taipei": "2026-12-14T10:00:00+08:00",
+      "coverage_start_taipei": "2026-12-14T09:00:00+08:00",
+      "generated_at_taipei": "2026-12-14T10:05:11+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-14_1000_taiwan-cash-rebound.html",
+      "html_sha256": "d56c5164e0facc8930f5cd01b458727f22e401d35f9d9598c91ea6b2f00f5d2e",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-14_1000_taiwan-cash-rebound.md",
+      "markdown_sha256": "a818b1ef39daa6bf2749c1d83e33810465c6464f26db1cdea4165f9ffd26efd1",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261214-1000-taiwan-cash-rebound",
+      "slug": "taiwan-cash-rebound",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜台股現貨接棒反彈，台幣與信用尚未確認",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
