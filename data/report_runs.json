@@ -4816,6 +4816,22 @@
       "title": "Global Macro Early Warning｜韓股跌幅擴至4％、外資賣超逾2兆韓元，韓元同步走弱",
       "topic": null
     },
+    "MTW-20261215-1600-taiwan-flow-reversal": {
+      "coverage_end_taipei": "2026-12-15T16:00:00+08:00",
+      "coverage_start_taipei": "2026-12-15T15:00:00+08:00",
+      "generated_at_taipei": "2026-12-15T16:01:57+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-15_1600_taiwan-flow-reversal.html",
+      "html_sha256": "92d47e9f5548a03c3b8477274e48fb240abd95f2efa73ae2b1d78d5ce2f0f1e5",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-15_1600_taiwan-flow-reversal.md",
+      "markdown_sha256": "dd81ffb0bd31559f152d267168368420c204ae34fee2a47ac10708a5bea91872",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261215-1600-taiwan-flow-reversal",
+      "slug": "taiwan-flow-reversal",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜台股外資轉賣、台指淨空回升，投信賣超更大",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
