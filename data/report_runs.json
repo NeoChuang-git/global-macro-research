@@ -4784,6 +4784,22 @@
       "title": "Global Macro Early Warning｜台股現貨確認隔夜賣壓，台積電早盤跌破2,000元",
       "topic": null
     },
+    "MTW-20261215-1100-china-demand-miss": {
+      "coverage_end_taipei": "2026-12-15T11:00:00+08:00",
+      "coverage_start_taipei": "2026-12-15T10:00:00+08:00",
+      "generated_at_taipei": "2026-12-15T11:03:43+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-15_1100_china-demand-miss.html",
+      "html_sha256": "66fe5cb2af4ef5921e34314c1a7e2c0e67ab0759d4895e4ae83005a929552567",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-15_1100_china-demand-miss.md",
+      "markdown_sha256": "0e5b5c0cad3cdba5698132d7653043206547d831d878cbc26b2373b5bc75e79a",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261215-1100-china-demand-miss",
+      "slug": "china-demand-miss",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜中國工業、消費、投資齊低於預期，科技出口仍是反證",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
