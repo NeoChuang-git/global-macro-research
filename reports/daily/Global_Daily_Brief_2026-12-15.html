@@ -1,0 +1,965 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Global Daily Brief｜Oracle 雲端營收超預期，AI 建設現金流仍待驗證 · 2026-12-15 07:31:59</title>
+<style>
+:root {
+  color-scheme: light;
+  --bg-primary: #f8fafc;
+  --bg-surface: #ffffff;
+  --bg-surface-raised: #f1f5f9;
+  --bg-surface-hover: #e2e8f0;
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #64748b;
+  --border: #e2e8f0;
+  --border-subtle: #cbd5e1;
+  --accent: #0284c7;
+  --accent-light: #e0f2fe;
+  --accent-glow: rgba(2, 132, 199, 0.08);
+
+  /* Callout Colors */
+  --callout-bg: #f8fafc;
+  --callout-thesis-border: #0284c7;
+  --callout-thesis-bg: #f0f9ff;
+  --callout-risk-border: #f97316;
+  --callout-risk-bg: #fff7ed;
+  --callout-strategy-border: #8b5cf6;
+  --callout-strategy-bg: #f5f3ff;
+  --callout-catalyst-border: #10b981;
+  --callout-catalyst-bg: #ecfdf5;
+
+  /* Card & Chips */
+  --card-bg: #ffffff;
+  --card-border: #e2e8f0;
+  --chip-bg: #f1f5f9;
+  --chip-text: #334155;
+  --chip-border: #cbd5e1;
+
+  /* Risk Lights */
+  --risk-green-bg: #ecfdf5; --risk-green-text: #059669; --risk-green-border: #a7f3d0;
+  --risk-yellow-bg: #fefce8; --risk-yellow-text: #d97706; --risk-yellow-border: #fef08a;
+  --risk-orange-bg: #fff7ed; --risk-orange-text: #ea580c; --risk-orange-border: #fed7aa;
+  --risk-red-bg: #fef2f2; --risk-red-text: #dc2626; --risk-red-border: #fecaca;
+
+  /* Table */
+  --table-zebra: #f8fafc;
+  --table-hover: #f1f5f9;
+  --table-header-bg: #f1f5f9;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg-primary: #0f172a;
+    --bg-surface: #1e293b;
+    --bg-surface-raised: #334155;
+    --bg-surface-hover: #475569;
+    --text-primary: #f8fafc;
+    --text-secondary: #94a3b8;
+    --text-muted: #64748b;
+    --border: #334155;
+    --border-subtle: #475569;
+    --accent: #38bdf8;
+    --accent-light: rgba(56, 189, 248, 0.15);
+    --accent-glow: rgba(56, 189, 248, 0.12);
+
+    --callout-bg: #1e293b;
+    --callout-thesis-border: #38bdf8;
+    --callout-thesis-bg: rgba(56, 189, 248, 0.08);
+    --callout-risk-border: #fb923c;
+    --callout-risk-bg: rgba(249, 115, 22, 0.08);
+    --callout-strategy-border: #a78bfa;
+    --callout-strategy-bg: rgba(167, 139, 250, 0.08);
+    --callout-catalyst-border: #34d399;
+    --callout-catalyst-bg: rgba(52, 211, 153, 0.08);
+
+    --card-bg: #1e293b;
+    --card-border: #334155;
+    --chip-bg: #334155;
+    --chip-text: #cbd5e1;
+    --chip-border: #475569;
+
+    --risk-green-bg: rgba(16, 185, 129, 0.15); --risk-green-text: #34d399; --risk-green-border: rgba(16, 185, 129, 0.3);
+    --risk-yellow-bg: rgba(245, 158, 11, 0.15); --risk-yellow-text: #fbbf24; --risk-yellow-border: rgba(245, 158, 11, 0.3);
+    --risk-orange-bg: rgba(249, 115, 22, 0.15); --risk-orange-text: #fb923c; --risk-orange-border: rgba(249, 115, 22, 0.3);
+    --risk-red-bg: rgba(239, 68, 68, 0.15); --risk-red-text: #f87171; --risk-red-border: rgba(239, 68, 68, 0.3);
+
+    --table-zebra: rgba(255, 255, 255, 0.02);
+    --table-hover: rgba(56, 189, 248, 0.06);
+    --table-header-bg: #334155;
+  }
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.8;
+  font-size: 17px;
+  font-feature-settings: "tnum" 1, "cv02" 1, "cv03" 1, "cv04" 1;
+  -webkit-font-smoothing: antialiased;
+  padding: 24px 16px;
+  overflow-x: hidden;
+}
+
+/* Layout Containers: Narrative & Content Presentation */
+.report-container {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 24px 20px 48px;
+  position: relative;
+}
+
+.report-narrative {
+  width: 100%;
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Wide Content Presentation */
+.wide-content {
+  width: 100%;
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Hero Header */
+.hero-header {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 24px 28px;
+  margin-bottom: 32px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.hero-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.hero-type-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.hero-run-id {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.hero-run-id code {
+  background: var(--bg-surface-raised);
+  padding: 2px 6px;
+  border-radius: 4px;
+  color: var(--accent);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+.hero-title {
+  font-size: 1.75rem;
+  font-weight: 750;
+  letter-spacing: -0.025em;
+  color: var(--text-primary);
+  line-height: 1.32;
+  margin-bottom: 12px;
+}
+
+.hero-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.hero-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 8px;
+  background: var(--bg-surface-raised);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+/* Typography & Headings */
+.report-narrative p {
+  margin: 0 0 1.25rem;
+  line-height: 1.8;
+  color: var(--text-primary);
+}
+
+strong {
+  font-weight: 650;
+  color: var(--text-primary);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-primary);
+  line-height: 1.35;
+  letter-spacing: -0.015em;
+}
+
+h2 {
+  font-size: 1.45rem;
+  font-weight: 700;
+  margin: 3.5rem 0 1.2rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 2px solid var(--accent);
+}
+
+h3 {
+  font-size: 1.22rem;
+  font-weight: 700;
+  margin: 2.5rem 0 1rem;
+}
+
+h4 {
+  font-size: 1.05rem;
+  font-weight: 650;
+  margin: 1.8rem 0 0.6rem;
+  color: var(--accent);
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--border);
+  margin: 3rem auto;
+  width: 100%;
+}
+
+ul, ol {
+  margin: 1rem 0 1.5rem 1.5rem;
+  padding: 0;
+}
+
+li {
+  margin-bottom: 0.65rem;
+  line-height: 1.7;
+}
+
+/* Callouts */
+.callout {
+  margin: 1.8rem 0;
+  padding: 1.1rem 1.35rem;
+  border-left: 4px solid var(--accent);
+  border-radius: 0 10px 10px 0;
+  background: var(--callout-bg);
+  border-top: 1px solid var(--border);
+  border-right: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.callout p {
+  margin: 0;
+  line-height: 1.75;
+}
+
+.callout-thesis {
+  border-left-color: var(--callout-thesis-border);
+  background: var(--callout-thesis-bg);
+}
+
+.callout-risk {
+  border-left-color: var(--callout-risk-border);
+  background: var(--callout-risk-bg);
+}
+
+.callout-strategy {
+  border-left-color: var(--callout-strategy-border);
+  background: var(--callout-strategy-bg);
+}
+
+.callout-catalyst {
+  border-left-color: var(--callout-catalyst-border);
+  background: var(--callout-catalyst-bg);
+}
+
+/* Analysis Cards */
+.analysis-card {
+  margin: 2.4rem 0;
+  padding: 1.8rem 2rem;
+  border: 1px solid var(--card-border);
+  border-radius: 14px;
+  background: var(--card-bg);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.analysis-card:hover {
+  border-color: var(--border-subtle);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.07);
+}
+
+.analysis-card > h3:first-child {
+  margin-top: 0;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid var(--border);
+  font-size: 1.25rem;
+  font-weight: 750;
+  line-height: 1.4;
+  color: var(--text-primary);
+}
+
+/* Analysis Card Subsections */
+.analysis-card h4.subheading-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 6px;
+  background: var(--bg-surface-raised);
+  border: 1px solid var(--border);
+  margin: 1.6rem 0 0.65rem;
+  color: var(--text-primary);
+  letter-spacing: 0.02em;
+}
+
+.analysis-card h4.sub-market {
+  color: var(--callout-thesis-border);
+  border-left: 3px solid var(--callout-thesis-border);
+  background: var(--callout-thesis-bg);
+}
+
+.analysis-card h4.sub-pricing {
+  color: var(--callout-strategy-border);
+  border-left: 3px solid var(--callout-strategy-border);
+  background: var(--callout-strategy-bg);
+}
+
+.analysis-card h4.sub-counter {
+  color: var(--callout-risk-border);
+  border-left: 3px solid var(--callout-risk-border);
+  background: var(--callout-risk-bg);
+}
+
+.analysis-card h4.sub-catalyst {
+  color: var(--callout-catalyst-border);
+  border-left: 3px solid var(--callout-catalyst-border);
+  background: var(--callout-catalyst-bg);
+}
+
+/* Meta Chips */
+.meta-chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 1rem 0 1.25rem;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 10px;
+  border-radius: 6px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  background: var(--chip-bg);
+  color: var(--chip-text);
+  border: 1px solid var(--chip-border);
+  line-height: 1.35;
+}
+
+.chip-score {
+  font-weight: 700;
+  color: var(--accent);
+  background: var(--accent-light);
+  border-color: var(--accent);
+}
+
+.chip-evidence, .chip-confidence, .chip-severity, .chip-persistence {
+  color: var(--text-secondary);
+}
+
+/* Direction Indicators */
+.direction {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.direction-up { color: #0284c7; }
+.direction-down { color: #7c3aed; }
+.direction-improving { color: #059669; }
+.direction-worsening { color: #dc2626; }
+.direction-flat { color: var(--text-secondary); }
+
+/* Risk Lights */
+.risk-chip, .risk {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-size: 0.82rem;
+  line-height: 1.3;
+}
+
+.risk-green { background: var(--risk-green-bg); color: var(--risk-green-text); border: 1px solid var(--risk-green-border); }
+.risk-yellow { background: var(--risk-yellow-bg); color: var(--risk-yellow-text); border: 1px solid var(--risk-yellow-border); }
+.risk-orange { background: var(--risk-orange-bg); color: var(--risk-orange-text); border: 1px solid var(--risk-orange-border); }
+.risk-red { background: var(--risk-red-bg); color: var(--risk-red-text); border: 1px solid var(--risk-red-border); }
+
+/* State Transitions */
+.state-transition {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: var(--bg-surface-raised);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  border: 1px solid var(--border);
+}
+
+.state-prior { color: var(--text-secondary); }
+.transition-arrow { color: var(--accent); font-weight: bold; }
+.state-current { color: var(--text-primary); font-weight: 600; }
+
+/* Tables */
+.table-scroll {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin-top: 1.5rem;
+  margin-bottom: 2rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg-surface);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.02);
+}
+
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.92rem;
+  text-align: left;
+  min-width: 680px;
+}
+
+th {
+  background: var(--table-header-bg);
+  color: var(--text-primary);
+  font-weight: 650;
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  padding: 11px 15px;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+  letter-spacing: 0.01em;
+}
+
+td {
+  padding: 11px 15px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+  line-height: 1.55;
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
+tr:nth-child(even) td {
+  background: var(--table-zebra);
+}
+
+tr:hover td {
+  background: var(--table-hover);
+}
+
+.numeric {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* Only the three approved two-column Weekly tables fit the narrow viewport. */
+.weekly-local-table {
+  min-width: 0;
+}
+
+.weekly-local-table th,
+.weekly-local-table td {
+  overflow-wrap: anywhere;
+}
+
+.weekly-local-table th {
+  white-space: normal;
+}
+
+.weekly-local-table th:first-child {
+  width: 40%;
+}
+
+/* Executive Summary Grid */
+.executive-points {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  list-style: none;
+  margin: 1.25rem 0 1.75rem 0;
+  padding: 0;
+}
+
+.executive-points > li {
+  margin: 0;
+  padding: 12px 14px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  line-height: 1.6;
+  font-size: 0.92rem;
+}
+
+@media (max-width: 768px) {
+  .executive-points {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Badges */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1;
+}
+
+.badge-type {
+  background: var(--accent-light);
+  color: var(--accent);
+  border: 1px solid var(--accent);
+}
+
+.badge-topic {
+  background: var(--bg-surface-raised);
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
+}
+
+.badge-grade-A { background: var(--risk-green-bg); color: var(--risk-green-text); border: 1px solid var(--risk-green-border); }
+.badge-grade-B { background: var(--accent-light); color: var(--accent); border: 1px solid var(--accent); }
+.badge-grade-C { background: var(--risk-yellow-bg); color: var(--risk-yellow-text); border: 1px solid var(--risk-yellow-border); }
+.badge-grade-D { background: var(--risk-red-bg); color: var(--risk-red-text); border: 1px solid var(--risk-red-border); }
+
+/* Links */
+a {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px dotted rgba(2, 132, 199, 0.4);
+}
+
+a:hover {
+  border-bottom-style: solid;
+}
+
+/* Code */
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  background: var(--bg-surface-raised);
+  padding: 2px 5px;
+  border-radius: 4px;
+  font-size: 0.88em;
+}
+
+pre {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 14px;
+  overflow-x: auto;
+  margin: 16px 0;
+}
+
+pre code {
+  background: transparent;
+  padding: 0;
+}
+
+/* Footer */
+footer {
+  margin-top: 48px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+/* Responsive Overrides */
+@media (max-width: 768px) {
+  body {
+    padding: 16px 12px;
+    font-size: 16px;
+  }
+  .report-narrative p {
+    font-size: 16px;
+  }
+  h1.hero-title { font-size: 1.45rem; }
+  h2 { font-size: 1.25rem; margin-top: 2.2rem; }
+  h3 { font-size: 1.1rem; margin-top: 1.8rem; }
+  h4 { font-size: 1rem; }
+  .analysis-card {
+    padding: 1.1rem 1rem;
+    border-radius: 10px;
+  }
+}
+
+</style>
+</head>
+<body>
+<div class="report-container">
+  <div class="report-narrative">
+    
+<header class="hero-header">
+  <div class="hero-top">
+    <div class="hero-type-row">
+      <span class="badge badge-type">GLOBAL_DAILY_BRIEF</span>
+      <span class="risk-chip risk-yellow">🟡 Risk: YELLOW</span>
+      
+    </div>
+    <div class="hero-run-id">RUN_ID: <code>GDB-20261215-0730</code></div>
+  </div>
+  <h1 class="hero-title">Global Daily Brief｜Oracle 雲端營收超預期，AI 建設現金流仍待驗證</h1>
+  <div class="hero-meta-row">
+    <span class="hero-chip">發布時間：2026-12-15 07:31:59</span>
+    <span class="hero-chip hero-chip-cov">涵蓋：2026-12-14 07:30:00 ~ 2026-12-15 07:30:00</span>
+  </div>
+</header>
+
+    <main class="report-content">
+      
+<h2 id="section-執行摘要-executive-summary">執行摘要（EXECUTIVE SUMMARY）</h2>
+<blockquote class="callout">
+<p>Oracle 的雲端需求有營收（Revenue）與合約支持，但大額資本支出（CapEx）仍先於現金回收。美股半導體收盤下跌早於財報，不能把盤後的單股反彈當成整個 AI 板塊轉強。</p>
+</blockquote>
+<ul class="executive-points">
+<li>Oracle 財報與下一季指引高於市場預期，盤後漲幅卻較初始反應收斂。未來要驗證的是設備交付和現金回收，不只是新增合約金額。</li>
+<li>美國跨黨派參議員要求處理先進晶片出口許可。這使部分訂單（Order）的合規風險升高，但行政部門尚未撤銷許可。</li>
+<li>Anthropic 首波券商覆蓋偏正面，收盤上漲但明顯低於盤中高點。大批股份即將具備出售資格，與指數納入是兩股不同的資金流。</li>
+<li>Google 推出消費版 Gemini 代理；免費推出更適合觀察功能使用率，而非立刻上調 Google Cloud 營收或台灣硬體訂單。</li>
+</ul>
+<h2 id="section-今日三大市場訊號-today-top-3-market-signals">今日三大市場訊號（TODAY TOP 3 MARKET SIGNALS）</h2>
+<div class="table-scroll wide-content"><table>
+<thead>
+<tr>
+<th>訊號</th>
+<th>原始觀察</th>
+<th>邊際市場影響</th>
+<th>關鍵反證</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>雲端營收與現金流分岔</td>
+<td>Oracle 雲端營收 <span class="direction direction-up">↑ 上升</span> 80%；本季自由現金流為負</td>
+<td><span class="direction direction-improving">↗ 改善</span> 需求可信度；整體風險資產 <span class="direction direction-flat">→ 持平</span>，融資疑慮未解</td>
+<td>積壓合約總額較前季減少；盤後漲幅收斂</td>
+</tr>
+<tr>
+<td>美股晶片比大盤弱</td>
+<td>SOX <span class="direction direction-down">↓ 下降</span> 約3.1%，Nasdaq <span class="direction direction-down">↓ 下降</span> 1.18%，S&amp;P 500 <span class="direction direction-down">↓ 下降</span> 1.15%；VIX <span class="direction direction-up">↑ 上升</span> 至約25.10</td>
+<td><span class="direction direction-worsening">↘ 惡化</span> 半導體風險偏好，尚非新的美元融資壓力</td>
+<td>美國2年及10年殖利率同降2基點，並非當日下午利率上行所致</td>
+</tr>
+<tr>
+<td>台灣現貨強、夜盤回吐</td>
+<td>TAIEX <span class="direction direction-up">↑ 上升</span> 0.58%，台指夜盤相對日盤結算 <span class="direction direction-down">↓ 下降</span> 1.28%；台幣日盤升至33.040</td>
+<td><span class="direction direction-worsening">↘ 惡化</span> 即時估值與部位（Positioning）承壓；不等於外需下修</td>
+<td>台灣12/14現貨外資買超約249.1億元，但上漲358家、下跌663家</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>跨資產辨識。</strong> 美債2年／10年／30年收4.72%／4.86%／5.24%，2s10s維持14基點；美元指數約105.6，MOVE約87.6，黃金當日指示約3,688美元。Brent／WTI日結附近約84.78／77.52美元。信用利差（Credit Spread）最新可核對為12/11：美國高收益380基點、投資級99基點；12/14現貨股票的同窗信用數據與 Oracle 單名 CDS 未得，不能把這一輪股票跌幅當作信用危機。台指夜盤在 Oracle 公布前收盤，下一個台股現貨交易時段才是可用驗證窗。</p>
+<h2 id="section-市場影響力前三大事件-top-3-market-impact-events">市場影響力前三大事件（TOP 3 MARKET IMPACT EVENTS）</h2>
+<div class="table-scroll wide-content"><table>
+<thead>
+<tr>
+<th class="numeric">排名</th>
+<th>事件</th>
+<th class="numeric" style="text-align:right">影響分數</th>
+<th>已觀察價格／時窗</th>
+<th>證據</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="numeric">1</td>
+<td>Oracle 雲端營收超預期，但建設仍耗現金</td>
+<td class="numeric" style="text-align:right">92</td>
+<td>常規盤 <span class="direction direction-up">↑ 上升</span> 1.46%；財報後早段約 <span class="direction direction-up">↑ 上升</span> 4%–6%，其後一度收斂至約 <span class="direction direction-up">↑ 上升</span> 1%</td>
+<td>高：SEC、公司、Reuters、WSJ</td>
+</tr>
+<tr>
+<td class="numeric">2</td>
+<td>美參議員要求採取晶片出口執法行動</td>
+<td class="numeric" style="text-align:right">85</td>
+<td>NVDA 常規盤 <span class="direction direction-down">↓ 下降</span> 3.07%，SOX <span class="direction direction-down">↓ 下降</span> 約3.1%；個別事件貢獻不可分離</td>
+<td>高：參院函文、Reuters及華郵</td>
+</tr>
+<tr>
+<td class="numeric">3</td>
+<td>Anthropic 首波券商覆蓋遇上解禁窗口</td>
+<td class="numeric" style="text-align:right">76</td>
+<td>ANT 盤中一度 <span class="direction direction-up">↑ 上升</span> 約7.5%，常規盤收 <span class="direction direction-up">↑ 上升</span> 逾1%</td>
+<td>中高：公開說明書、Nasdaq、Reuters</td>
+</tr>
+</tbody>
+</table></div>
+<section class="analysis-card"><h3 id="section-1-oracle-雲端需求確認-不能等同已解決資本成本">1｜Oracle：雲端需求確認，不能等同已解決資本成本</h3>
+<p><strong>事實。</strong> 美東12/14約16:05–16:15公布並申報。Q2 FY27 營收220.89億美元、年增38%，高於 LSEG 213.2億美元；調整後每股盈餘（EPS）2.04美元，高於共識1.89美元及公司原指引1.85–1.93美元。雲端143.28億美元，基礎設施約100億美元、年增146%。</p>
+<p><strong>市場預期。</strong> 下一季營收指引233.8–240.7億美元，高於約233.5億美元共識。全年營收超過900億美元的指引未上調；公司預計下半財年自由現金流（Free Cash Flow）仍約負50億美元，是管理層預估而非已實現。</p>
+<h4 class="subheading-pill sub-market">市場解讀</h4>
+<p>季度營業現金流約64億美元，但自由現金流負244億美元。約420億美元新雲端合約支持需求；履約義務（RPO）仍由上季6,640億降至6,380億美元，年比則增1,150億。未有完整變動明細，不能把季減直接解讀為取消。</p>
+<h4 class="subheading-pill sub-pricing">市場定價</h4>
+<p>常規時段的漲幅先於結果；盤後先跳升、後收斂，支持「需求驚喜部分被現金消耗折抵」的推論，而非精確拆解。前一日以來的族群虛弱另有融資、出口許可與廣泛風險溢價背景。未取得截止時點一致的逐筆報價，不把早段漲幅當盤後終值。</p>
+<h4 class="subheading-pill sub-counter">反向證據</h4>
+<p>Abilene 的交付進度與營業現金流改善有助緩解疑慮；公司完成約200億美元股債融資，不意味所有未來融資風險消失。預付款、客戶自備硬體與供應商融資的安排也不是當季已收到的現金。</p>
+<h4 class="subheading-pill sub-catalyst">台灣外溢與下一催化劑</h4>
+<p>1–3季看 AI 機櫃、電源／散熱、PCB／CCL、光網通及先進封裝（Advanced Packaging）的交付與驗收。近期需核對 ODM 營收、庫存（Inventory）與應收帳款變化；若合約成長但上架延後、現金回收不及指引，則台灣需求的正向推論失效。<strong>92分</strong>：涵蓋廣、財報可量化且股價有事件窗；保留融資與個別供應商尚未驗證的折扣。</p>
+</section><section class="analysis-card"><h3 id="section-2-nvidia-跨黨派要求撤照與加強審查-尚未改變規則">2｜NVIDIA：跨黨派要求撤照與加強審查，尚未改變規則</h3>
+<p><strong>事實。</strong> 12/14參院銀行委員會公開跨黨派函件，要求商務部對被指涉及轉運的企業採取許可與名單措施。另有參議員提出限制對中國輸出 AI 技術的法案；屬同一政策風險，合在一件。查無截至本輪已正式撤照或生效的新禁令。</p>
+<p><strong>市場預期。</strong> Lutnick 預定12/17出席聽證。未取得可量化的撤照機率；市場既有疑慮不等於已把規則風險全部反映。</p>
+<h4 class="subheading-pill sub-market">市場解讀</h4>
+<p>真正改變營收的是適用對象、訂單能否認列、出貨日期及客戶是否轉用合格配置。若僅強化審查，影響較可能先反映在交期與營運資金；若既有許可被撤，才可能衝擊已安排的通路出貨與下一季前瞻指引（Guidance）。</p>
+<h4 class="subheading-pill sub-pricing">市場定價</h4>
+<p>NVDA 由盤中上漲轉為收低，跌幅與 SOX 接近；同時大盤回落、長債殖利率反而小降。政策風險是合理解釋之一，不宜把整天跌幅全部歸給函件，或用它印證指控。</p>
+<h4 class="subheading-pill sub-counter">反向證據</h4>
+<p>函件不是商務部決定，提案也不是法律。非受影響地區的雲端需求仍有 Oracle 數據支持，但訂單能否替代不能先入帳。</p>
+<h4 class="subheading-pill sub-catalyst">台灣外溢與下一催化劑</h4>
+<p>即時影響是晶圓代工、先進封裝和伺服器 ODM 的估值（Valuation）；數週後才看客戶／出貨地變更、文件要求及認列。應以 BIS 正式公告和公司揭露驗證。若無執法變更且確認交付按原計畫，短期撤照情境降權。<strong>85分</strong>：供應鏈廣、尾端損失大，但當日只確認監督壓力，不是新禁令。</p>
+</section><section class="analysis-card"><h3 id="section-3-anthropic-分析師看多-流通籌碼將接受第一次大考">3｜Anthropic：分析師看多，流通籌碼將接受第一次大考</h3>
+<p><strong>事實。</strong> 美東12/14 Reuters 報導 Morgan Stanley、Jefferies 等開始覆蓋。公開說明書列出的12/15窗口最多約3.03億股具出售資格，約占總股數2.2%；包括不同股類，不能視為必定售出等量。Nasdaq 已公告12/21開盤前生效的調整；CoreWeave 移出屬同一基準調整，但不能拿來一比一推算成交。</p>
+<p><strong>市場預期。</strong> 券商看好企業採用與算力需求；這些是估值假設，既非公司新指引，也不代表已有對應硬體訂單。解禁日期與指數納入早已公開，新資訊是首波研究覆蓋下市場如何消化兩個催化劑。</p>
+<h4 class="subheading-pill sub-market">市場解讀</h4>
+<p>這次首先改變流通供給與價格發現，並不直接改變 Claude 的營收、算力用量或折舊。若股價在新增流通量下仍走穩，只能初步支持持股需求，不能推導企業用戶變多。</p>
+<h4 class="subheading-pill sub-pricing">市場定價</h4>
+<p>ANT 盤中大幅領先 Nasdaq，收盤只保住較小漲幅。相對價格支持個股因素；低流通性、媒體觀察時點與解禁前調倉皆可能放大漲跌。</p>
+<h4 class="subheading-pill sub-counter">反向證據</h4>
+<p>可售股份不等於賣壓；指數納入也不等於主動資金買進。ETF估算需有實際權重、流通調整與再平衡成交佐證。</p>
+<h4 class="subheading-pill sub-catalyst">台灣外溢與下一催化劑</h4>
+<p>短期偏估值與同類股資金流；1–3季才看模型用量轉為雲端預購、先進製程、HBM與機櫃需求。若僅出現換手而無採購或用量新證據，維持間接影響。<strong>76分</strong>：資金流催化劑清楚，但基本面與台灣直接影響弱於前兩件。</p>
+</section><h2 id="section-重要個股事件掃描">重要個股事件掃描</h2>
+<div class="table-scroll wide-content"><table>
+<thead>
+<tr>
+<th>標的</th>
+<th>本輪可用訊號</th>
+<th>下一驗證</th>
+<th>判讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>NVDA、AMD、AVGO</td>
+<td>美國政策與雲端採購高關聯，產品與客戶曝險不同</td>
+<td>BIS 文件、各公司可交付客戶與產品範圍</td>
+<td>不以 SOX 跌幅推算個股訂單</td>
+</tr>
+<tr>
+<td>TSM、ASML</td>
+<td>TSM ADR 常規盤約 <span class="direction direction-down">↓ 下降</span> 2.35%，早前台股台積電 <span class="direction direction-up">↑ 上升</span> 1.99%；ASML 約 <span class="direction direction-down">↓ 下降</span> 3.16%</td>
+<td>12/15台股現貨廣度與外資</td>
+<td>ADR 與台股不同窗，非無風險套利</td>
+</tr>
+<tr>
+<td>GOOGL</td>
+<td>消費版 Gemini 代理推出，詳下節</td>
+<td>使用頻率、地區擴大、付費轉化</td>
+<td>方向為產品競爭，非當期營收證據</td>
+</tr>
+<tr>
+<td>MU</td>
+<td>本輪沒有新財報，SOX 下行時約 <span class="direction direction-down">↓ 下降</span> 2.26%</td>
+<td>台北12/18清晨財報、HBM與DRAM前瞻指引</td>
+<td>不把盤前上漲當全日表現</td>
+</tr>
+<tr>
+<td>TSLA</td>
+<td>常規盤約 <span class="direction direction-up">↑ 上升</span> 3.84%，與科技指數脫鉤；軟體與中國相關說法並存</td>
+<td>官方功能／核准、交付及付費數據</td>
+<td>未核實監管許可與新增收入，未入榜</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-其他重要市場事件">其他重要市場事件</h2>
+<p><strong>Google 消費版 Gemini 代理上線，72分。</strong> 台北12/15 01:00附近，Google 發布新功能；首批限美、加、澳、韓符合資格用戶，免費起步。官方與 Reuters／TechCrunch 相符。可搶占郵件與日程入口、增加推論服務負載；但這是消費版發布，不是12/9企業版擴展的重複計分，也未揭露收入或硬體訂單。GOOGL 盤中高位不能直接歸給單一發布；驗證採用、任務完成率與推論成本，才有理由上調雲端與台灣供應鏈推論。</p>
+<p><strong>Black Box 美國資料中心基建訂單，65分。</strong> 台北12/14下午前後，印度供應商公告逾5億美元案：約2億美元是原先已列入的暫定授權轉正式，逾3億美元才是新增。印度早盤一度漲約7%，盤中一度收斂，未採早段作收盤。案主未具名，交付期跨24–36個月；光纖與機房安裝的需求是正向證據，但不可映射某家台灣網通的訂單或假定與 Oracle 同案。<a href="https://cdn.blackbox.com/cms/docs/investors/outcome-announcements/black-box-500-million-hyperscaler-data-center-order.pdf" rel="noopener noreferrer" target="_blank">公司公告</a>／<a href="https://www.moneycontrol.com/news/business/companies/black-box-wins-largest-ever-order-of-over-500-million-from-global-hyperscaler-14103004.html" rel="noopener noreferrer" target="_blank">Moneycontrol</a>／<a href="https://m.economictimes.com/markets/stocks/news/essar-groups-black-box-shares-in-focus-as-it-bags-rs-5000-cr-data-centre-deal-from-us-hyperscaler/articleshow/136715047.cms" rel="noopener noreferrer" target="_blank">Economic Times 盤中</a></p>
+<h2 id="section-美國科技股策略-us-tech-strategy">美國科技股策略（US TECH STRATEGY）</h2>
+<div class="table-scroll wide-content"><table>
+<thead>
+<tr>
+<th>研究問題</th>
+<th>優先觀察</th>
+<th>何時改變看法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>雲端需求與財務能否同時改善？</td>
+<td>實際機房啟用、預收款、營業現金流相對資本支出</td>
+<td>交付後持續回款，且信用利差不再擴張</td>
+</tr>
+<tr>
+<td>晶片弱勢是否從估值傳至訂單？</td>
+<td>SOX相對Nasdaq、BIS文件、客戶延期或取消</td>
+<td>可核驗的訂單或指引下修出現才確認</td>
+</tr>
+<tr>
+<td>AI 軟體資金流是否轉為營收？</td>
+<td>Anthropic解禁換手、Gemini採用與付費轉化</td>
+<td>換手走穩且企業付費、推論經濟性同時改善</td>
+</tr>
+</tbody>
+</table></div>
+<p>偏好先比較已交付且能回款的業者，避免把高資本支出直接當成高品質成長。日內或盤後方向不代表下一交易日，也不假設使用者持倉。</p>
+<h2 id="section-台灣-ai-半導體-記憶體-伺服器影響">台灣 AI／半導體／記憶體／伺服器影響</h2>
+<div class="table-scroll wide-content"><table>
+<thead>
+<tr>
+<th>環節</th>
+<th>可能傳導</th>
+<th>時間／驗證</th>
+<th>反證</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>晶圓代工與 CoWoS</td>
+<td>雲端加速器交付提高高階製程與封裝使用；出口許可可能改變組合</td>
+<td>數週至1–3季，查客戶指引與產能利用</td>
+<td>終端合約不等於投片，且客戶可調整架構</td>
+</tr>
+<tr>
+<td>HBM／DRAM／NAND</td>
+<td>若新增機櫃如期通電，HBM與伺服器DRAM受容量需求牽動；NAND需另看儲存配置</td>
+<td>1–3季，查合約價、庫存、市占</td>
+<td>不由單一訓練合約推算全體記憶體量價</td>
+</tr>
+<tr>
+<td>ODM、PCB／CCL、散熱、電源</td>
+<td>工程驗收與可用電力決定交付節奏，融資影響備貨與回款</td>
+<td>數週，追出貨／收款與存貨、毛利率（Gross Margin）</td>
+<td>有合約但場址或電力延後，營收與現金流可分岔</td>
+</tr>
+<tr>
+<td>網通、光通訊與資料中心（Data Center）</td>
+<td>網路升級與機櫃部署帶動端口；GenAI消費代理先傳至推論量</td>
+<td>1–3季，追實際設備規格及採購</td>
+<td>沒有公開供應商分配，不能指定個股受益</td>
+</tr>
+<tr>
+<td>匯率與估值</td>
+<td>台幣變動影響換算；美元融資與風險偏好影響估值</td>
+<td>即時至數週，查台股現貨、外資與信用</td>
+<td>夜盤先於財報；隔日應用現貨驗證、勿倒置時間</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-下一階段催化劑-next-catalysts">下一階段催化劑（NEXT CATALYSTS）</h2>
+<ol>
+<li><strong>12/15 台股現貨：</strong> 看台積電、半導體廣度、ODM、台幣與外資是否同步，避免只讀單一權值股。</li>
+<li><strong>12/15 美股：</strong> Anthropic 分批解禁；追實際成交與相對強弱。等信用與實質殖利率（Real Yield）同一觀察窗資料，以辨別資金面與事件影響。</li>
+<li><strong>12/17 美國：</strong> Lutnick 聽證，分辨新措施、政策意向與既有質詢；台灣央行另有利率會議。</li>
+<li><strong>台北12/18清晨：</strong> Micron 財報；看 HBM 訂單、DRAM／NAND 價格、供給與資本支出。<strong>12/21美股開盤前</strong>查 Nasdaq 調整是否按更新公告落地。</li>
+</ol>
+<h2 id="section-source-audit">SOURCE AUDIT</h2>
+<div class="table-scroll wide-content"><table>
+<thead>
+<tr>
+<th>來源</th>
+<th>觀察口徑</th>
+<th>核對用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm" rel="noopener noreferrer" target="_blank">Oracle SEC 8-K exhibit</a> / <a href="https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx" rel="noopener noreferrer" target="_blank">Oracle IR</a></td>
+<td>12/14 美東盤後</td>
+<td>原始財報、指引、RPO與資本需求</td>
+</tr>
+<tr>
+<td><a href="https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/" rel="noopener noreferrer" target="_blank">Reuters Oracle</a> / <a href="https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981" rel="noopener noreferrer" target="_blank">MarketWatch Oracle</a> / <a href="https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-14-2026/card/oracle-s-closely-watched-rpo-figure-drops-d8RbvU1zTsvJN1J3qpaK" rel="noopener noreferrer" target="_blank">WSJ price window</a></td>
+<td>12/14 盤後分時</td>
+<td>共識及盤後漲幅變化，不作終值</td>
+</tr>
+<tr>
+<td><a href="https://www.banking.senate.gov/newsroom/minority/ahead-of-public-testimony-bipartisan-banking-committee-members-call-on-lutnick-to-take-action-to-prevent-diversion-of-advanced-ai-chips/" rel="noopener noreferrer" target="_blank">Senate Banking</a> / <a href="https://www.washingtonpost.com/technology/2026/12/14/senators-will-demand-lutnick-launch-crackdown-nvidia-chip-exports/" rel="noopener noreferrer" target="_blank">Washington Post</a> / <a href="https://www.banking.senate.gov/hearings/oversight-of-us-export-controls" rel="noopener noreferrer" target="_blank">Senate hearing</a></td>
+<td>12/14 公開函文及聽證安排</td>
+<td>參院請求不等於行政執法</td>
+</tr>
+<tr>
+<td><a href="https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm" rel="noopener noreferrer" target="_blank">Anthropic final prospectus</a> / <a href="https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12" rel="noopener noreferrer" target="_blank">Nasdaq reconstitution</a> / <a href="https://www.reuters.com/business/wall-street-bullish-anthropic-analysts-initiate-coverage-after-ipo-2026-12-14/" rel="noopener noreferrer" target="_blank">Reuters Anthropic</a> / <a href="https://www.investing.com/news/stock-market-news/anthropic-shares-fall-in-extended-trade-as-big-lockup-expiry-looms-5084250" rel="noopener noreferrer" target="_blank">Investing close</a></td>
+<td>既有公開說明書；12/14價格觀察</td>
+<td>股類、解禁日、次級市場反應</td>
+</tr>
+<tr>
+<td><a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/" rel="noopener noreferrer" target="_blank">Google official</a> / <a href="https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/" rel="noopener noreferrer" target="_blank">TechCrunch</a></td>
+<td>12/14 09:00美西</td>
+<td>初期地區與應用，無營收估計</td>
+</tr>
+<tr>
+<td><a href="https://apnews.com/article/12f8d875dd55c856d37575647ac9437c" rel="noopener noreferrer" target="_blank">AP US close</a> / <a href="https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/" rel="noopener noreferrer" target="_blank">Reuters US stocks</a> / <a href="https://thewattstreet.com/news/tech-stocks-today-2026-12-14/" rel="noopener noreferrer" target="_blank">Watt Street quotes</a></td>
+<td>美股12/14收盤</td>
+<td>指數及個股價格，未用來確認事件因果</td>
+</tr>
+<tr>
+<td><a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&amp;field_tdr_date_value_month=202612" rel="noopener noreferrer" target="_blank">US Treasury</a> / <a href="https://fred.stlouisfed.org/series/BAMLH0A0HYM2" rel="noopener noreferrer" target="_blank">FRED HY</a> / <a href="https://fred.stlouisfed.org/series/BAMLC0A0CM" rel="noopener noreferrer" target="_blank">FRED IG</a> / <a href="https://www.reuters.com/world/china/global-markets-global-markets-2026-12-14/" rel="noopener noreferrer" target="_blank">Reuters global markets</a></td>
+<td>12/14利率；12/11信用</td>
+<td>確認折現率與信用觀察窗不同</td>
+</tr>
+<tr>
+<td><a href="https://www.twse.com.tw/zh/trading/historical/mi-index.html" rel="noopener noreferrer" target="_blank">TWSE</a> / <a href="https://money.udn.com/money/amp/story/11112/9940257" rel="noopener noreferrer" target="_blank">UDN Taiwan night</a></td>
+<td>台股12/14日盤；12/15清晨夜盤</td>
+<td>夜盤在 Oracle 盤後財報前已收</td>
+</tr>
+</tbody>
+</table></div>
+<p>限制：只納入截至台北07:30已公開的事件。盤後為觀察點非結算；未取得一致的當日實質殖利率與個別公司信用價、實際被動資金交易及台灣供應商拆單。沒有證據的個股催化劑不補榜。</p>
+<h2 id="section-免責聲明-disclaimer">免責聲明（DISCLAIMER）</h2>
+<p>本報告為公開資料市場研究。分數表示本輪事件的相對影響，不是報酬預測，也不構成個人化交易建議。</p>
+
+    </main>
+    <footer>
+      Global Macro Signal Report · 2026-12-15 07:31:59 · Generated Deterministically
+    </footer>
+  </div>
+</div>
+</body>
+</html>

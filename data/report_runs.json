@@ -1104,6 +1104,22 @@
       "title": "Global Daily Brief｜AI 晶片抵押融資逾 2,000 億美元，交付與回款成為估值關鍵",
       "topic": null
     },
+    "GDB-20261215-0730": {
+      "coverage_end_taipei": "2026-12-15T07:30:00+08:00",
+      "coverage_start_taipei": "2026-12-14T07:30:00+08:00",
+      "generated_at_taipei": "2026-12-15T07:31:59.639000+08:00",
+      "html_path": "reports/daily/Global_Daily_Brief_2026-12-15.html",
+      "html_sha256": "69a43e4ba94e60ab77ec7af878331b6177008a897b5f178ada5346371281c676",
+      "markdown_path": "reports/daily/Global_Daily_Brief_2026-12-15.md",
+      "markdown_sha256": "db5a0e6e53ed3bb9d7f48f3ad8c0a521f56cdc21042ef66a1cba234322c857f4",
+      "report_type": "GLOBAL_DAILY_BRIEF",
+      "risk_light": "YELLOW",
+      "run_id": "GDB-20261215-0730",
+      "slug": "oracle-cloud-cashflow",
+      "source_document_id": null,
+      "title": "Global Daily Brief｜Oracle 雲端營收超預期，AI 建設現金流仍待驗證",
+      "topic": null
+    },
     "MEW-20260903-0003-LRD": {
       "coverage_end_taipei": "2026-09-03 00:03:00+08:00",
       "coverage_start_taipei": "2026-09-02 00:00:00+08:00",
