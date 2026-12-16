@@ -4960,6 +4960,22 @@
       "title": "Global Macro Early Warning｜台股反彈但外資期貨加空，歐英景氣降溫",
       "topic": null
     },
+    "MTW-20261216-2200-ai-infrastructure-guidance": {
+      "coverage_end_taipei": "2026-12-16T22:00:00+08:00",
+      "coverage_start_taipei": "2026-12-16T21:00:00+08:00",
+      "generated_at_taipei": "2026-12-16T22:02:17+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-16_2200_ai-infrastructure-guidance.html",
+      "html_sha256": "23353d15e6a2fa900d465aeeba49f01e2e476abbebb79804d4609d6f2f6efc37",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-16_2200_ai-infrastructure-guidance.md",
+      "markdown_sha256": "f17c86ac86ae4620f0ed63b5144296f0f2c0640f0e8d743b8e79094ef1713381",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261216-2200-ai-infrastructure-guidance",
+      "slug": "ai-infrastructure-guidance",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜Jabil 大幅上修，AI 設備需求強於總體消費",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
