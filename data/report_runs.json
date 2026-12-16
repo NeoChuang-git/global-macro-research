@@ -4928,6 +4928,22 @@
       "title": "Global Macro Early Warning｜台股自低點反彈逾千點，金融與市場廣度未跟上",
       "topic": null
     },
+    "MTW-20261216-1200-taiwan-breadth-reversal": {
+      "coverage_end_taipei": "2026-12-16T12:00:00+08:00",
+      "coverage_start_taipei": "2026-12-16T11:00:00+08:00",
+      "generated_at_taipei": "2026-12-16T12:00:04+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-16_1200_taiwan-breadth-reversal.html",
+      "html_sha256": "6ae0267a1c032419c99985236cc5647ee5b7db650cdf4c076b9a1baeec2e7df9",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-16_1200_taiwan-breadth-reversal.md",
+      "markdown_sha256": "f1a28d68e7090a2ba687ca2b46b00fb0ce678d81576fe247eb5e726e4812999c",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261216-1200-taiwan-breadth-reversal",
+      "slug": "taiwan-breadth-reversal",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜台股午前翻紅、櫃買轉強，金融仍落後",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
