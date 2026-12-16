@@ -378,6 +378,71 @@ def render_markdown_file_to_html(md_path: Path, category: str, runs_path: Path, 
 
 
 
+def _unchanged_markdown_source(
+    repo_root, category, relative, previous, record, file_id, remote_md5, indexed_html_sha
+):
+    """Return the verified raw SHA-256 without downloading a known Markdown source."""
+    raw_sha256 = previous.get("sha256")
+    if (
+        not remote_md5
+        or not raw_sha256
+        or previous.get("drive_file_id") != file_id
+        or previous.get("md5_checksum") != remote_md5
+    ):
+        return None
+
+    markdown = repo_root.joinpath(*relative.parts)
+    html_path = markdown.with_suffix(".html")
+    if (
+        not markdown.is_file()
+        or markdown.is_symlink()
+        or not _is_safe_parent_and_path(repo_root, category, html_path)
+        or not html_path.is_file()
+        or html_path.is_symlink()
+    ):
+        return None
+
+    archived = markdown.read_bytes()
+    archived_sha256 = _hash_bytes(archived, "sha256")
+    html_sha256 = _hash_file(html_path, "sha256")
+    recorded_pair_matches = (
+        record
+        and record.get("html_path") == relative.with_suffix(".html").as_posix()
+        and record.get("markdown_sha256") == archived_sha256
+        and record.get("html_sha256") == html_sha256
+    )
+
+    def matches_raw(candidate):
+        return (
+            _hash_bytes(candidate, "sha256") == raw_sha256
+            and _hash_bytes(candidate, "md5") == remote_md5
+        )
+
+    # Some older reports have no canonical run record. Retain their established
+    # direct byte comparison only when the previously indexed HTML also matches.
+    if matches_raw(archived) and (
+        recorded_pair_matches or indexed_html_sha == html_sha256
+    ):
+        return raw_sha256
+
+    if not recorded_pair_matches:
+        return None
+    # The canonical archive adds a terminal newline and normalizes line endings.
+    # Accept only reconstructible source bytes with both original checksums.
+    # An ambiguous or edited source stays on the existing download path.
+    if not archived.startswith(b"<<<REPORT_BEGIN>>>\n") or not archived.endswith(
+        b"\n<<<REPORT_END>>>\n"
+    ):
+        return None
+    for text in (archived, archived[:-1]):
+        lf = text.replace(b"\r\n", b"\n")
+        for body in (text, lf, lf.replace(b"\n", b"\r\n")):
+            for candidate in (body, b"\xef\xbb\xbf" + body):
+                if matches_raw(candidate):
+                    return raw_sha256
+    return None
+
+
 def sync_reports(
     service,
     repo_root,
@@ -398,6 +463,23 @@ def sync_reports(
         raise SyncError(f"unsupported sync state schema: {state_file}")
 
     next_files = dict(state["files"])
+    runs_file = repo_root / RUNS_STATE_PATH
+    archive_by_path = {}
+    indexed_html_by_path = {}
+    if folder_ids:
+        prior_index = _load_json(repo_root / INDEX_PATH, {"reports": []})
+        for report in prior_index.get("reports", []):
+            path, checksum = report.get("file"), report.get("sha256")
+            if isinstance(path, str) and isinstance(checksum, str):
+                indexed_html_by_path[path] = (
+                    None if path in indexed_html_by_path else checksum
+                )
+        for record in load_report_runs(runs_file)["runs"].values():
+            relative_path = record.get("markdown_path") if isinstance(record, dict) else None
+            if isinstance(relative_path, str):
+                archive_by_path[relative_path] = (
+                    None if relative_path in archive_by_path else record
+                )
     staged = {}
     total_transfer_files = 0
     total_transfer_bytes = 0
@@ -438,6 +520,7 @@ def sync_reports(
                     category_remotes[folded] = remote
 
             for remote in category_remotes.values():
+                f_id = remote.id if hasattr(remote, "id") else remote["id"]
                 name = remote.name if hasattr(remote, "name") else remote.get("name")
                 size = remote.size if hasattr(remote, "size") else remote.get("size", 0)
                 md5_chk = remote.md5_checksum if hasattr(remote, "md5_checksum") else remote.get("md5Checksum")
@@ -449,16 +532,22 @@ def sync_reports(
                     raise SyncError(f"unsafe report path or symlink ancestor: {relative_text}")
 
                 previous = next_files.get(relative_text, {})
-                remote_md5 = md5_chk
-                local_matches = False
-                if local_path.is_file() and not local_path.is_symlink():
-                    if remote_md5:
-                        local_matches = _hash_file(local_path, "md5") == remote_md5
-                    elif previous.get("sha256"):
-                        local_matches = _hash_file(local_path, "sha256") == previous["sha256"]
+                is_markdown = relative.suffix.lower() == ".md"
+                content_sha256 = None
+                if is_markdown:
+                    content_sha256 = _unchanged_markdown_source(
+                        repo_root, category, relative, previous,
+                        archive_by_path.get(relative_text), f_id, md5_chk,
+                        indexed_html_by_path.get(relative.with_suffix(".html").as_posix()),
+                    )
+                elif local_path.is_file() and not local_path.is_symlink():
+                    if md5_chk and _hash_file(local_path, "md5") == md5_chk:
+                        content_sha256 = _hash_file(local_path, "sha256")
+                    elif not md5_chk and previous.get("sha256"):
+                        if _hash_file(local_path, "sha256") == previous["sha256"]:
+                            content_sha256 = previous["sha256"]
 
-                if local_matches:
-                    content_sha256 = _hash_file(local_path, "sha256")
+                if content_sha256 is not None:
                     unchanged += 1
                 else:
                     # Bound downloads, not the complete historical listing. Verified
@@ -484,7 +573,11 @@ def sync_reports(
                             f"Drive report transfer size exceeds batch limit of {max_batch_bytes} bytes"
                         )
                     content_sha256 = _hash_bytes(content, "sha256")
-                    if local_path.is_file() and _hash_file(local_path, "sha256") == content_sha256:
+                    if (
+                        not is_markdown
+                        and local_path.is_file()
+                        and _hash_file(local_path, "sha256") == content_sha256
+                    ):
                         unchanged += 1
                     else:
                         total_staged_bytes += len(content)
@@ -500,7 +593,6 @@ def sync_reports(
         for relative_text in sorted(staged):
             written_path = repo_root / relative_text
             if relative_text.lower().endswith((".md", ".txt")):
-                runs_file = repo_root / RUNS_STATE_PATH
                 render_markdown_file_to_html(written_path, written_path.parent.name, runs_file, staged[relative_text])
                 if written_path.suffix.lower() == ".txt":
                     _atomic_write_if_changed(written_path, staged[relative_text])
@@ -519,7 +611,6 @@ def sync_reports(
         unchanged += doc_skipped
 
     # 3. Build & update reports.json index
-    runs_file = repo_root / RUNS_STATE_PATH
     runs_data = load_report_runs(runs_file)
     catalog = ReportCatalog.build_from_scan(repo_root, next_files, runs_data=runs_data)
     catalog.save(repo_root)

@@ -4,6 +4,7 @@ import io
 import json
 import tempfile
 import unittest
+from datetime import date, timedelta
 from unittest.mock import patch
 from pathlib import Path
 
@@ -382,6 +383,69 @@ class SyncDriveTests(unittest.TestCase):
         self.assertEqual(first.updated, 1)
         self.assertEqual(second.updated, 0)
         self.assertEqual(service.files_api.downloads, ["one"])
+
+    def test_unchanged_canonical_markdown_does_not_exhaust_transfer_budget(self):
+        folder = self.folder_ids["daily"]
+        contents = {}
+        remotes = []
+        for i in range(202):
+            day = (date(2026, 1, 1) + timedelta(days=i)).isoformat()
+            run_id = f"GDB-{day.replace('-', '')}-0730"
+            name = f"Global_Daily_Brief_{day}.md"
+            raw = make_sample_doc(run_id=run_id).strip().encode("utf-8")
+            if i == 0:
+                raw = b"\xef\xbb\xbf" + raw.replace(b"\n", b"\r\n")
+            file_id = str(i)
+            contents[file_id] = raw
+            remotes.append(drive_file(file_id, name, raw))
+        self.folders[folder] = remotes[:200]
+        service = self._service(contents)
+        sync_reports(service, self.root, self.folder_ids, enable_native_docs=False)
+        self.folders[folder] = remotes
+        service.files_api.downloads.clear()
+
+        result = sync_reports(service, self.root, self.folder_ids, enable_native_docs=False)
+        self.assertEqual(service.files_api.downloads, ["200", "201"])
+        self.assertEqual((result.updated, result.unchanged), (2, 200))
+        state = json.loads((self.root / "data" / "drive-sync-state.json").read_text())
+        first = state["files"][f"reports/daily/{remotes[0]['name']}"]
+        self.assertEqual(first["sha256"], sha256_bytes(contents["0"]))
+
+    def test_changed_markdown_fingerprint_requires_download(self):
+        folder = self.folder_ids["daily"]
+        name = "Global_Daily_Brief_2026-09-03.md"
+        raw = make_sample_doc().strip().encode("utf-8")
+        self.folders[folder] = [drive_file("one", name, raw)]
+        service = self._service({"one": raw})
+        sync_reports(service, self.root, self.folder_ids, enable_native_docs=False)
+        changed = raw + b"\n"
+        self.folders[folder] = [drive_file("one", name, changed)]
+        service.files_api.contents["one"] = changed
+        sync_reports(service, self.root, self.folder_ids, enable_native_docs=False)
+        self.assertEqual(service.files_api.downloads, ["one", "one"])
+
+    def test_corrupt_html_is_not_treated_as_an_unchanged_markdown_pair(self):
+        folder = self.folder_ids["daily"]
+        name = "Global_Daily_Brief_2026-09-03.md"
+        raw = make_sample_doc().strip().encode("utf-8") + b"\n"
+        self.folders[folder] = [drive_file("one", name, raw)]
+        service = self._service({"one": raw})
+        sync_reports(service, self.root, self.folder_ids, enable_native_docs=False)
+        (self.root / "reports/daily/Global_Daily_Brief_2026-09-03.html").write_bytes(b"corrupt")
+        with self.assertRaisesRegex(SyncError, "checksum mismatch.*html artifact"):
+            sync_reports(service, self.root, self.folder_ids, enable_native_docs=False)
+        self.assertEqual(service.files_api.downloads, ["one", "one"])
+
+    def test_limit_still_rejects_a_second_new_transfer(self):
+        folder = self.folder_ids["daily"]
+        raw = b"<html><title>Test</title></html>"
+        self.folders[folder] = [drive_file(str(i), f"Test-{i}.html", raw) for i in range(2)]
+        service = self._service({"0": raw, "1": raw})
+        with self.assertRaisesRegex(SyncError, "batch limit of 1 files"):
+            sync_reports(service, self.root, self.folder_ids, max_batch_files=1,
+                         enable_native_docs=False)
+        self.assertEqual(service.files_api.downloads, ["0"])
+        self.assertFalse((self.root / "data/reports.json").exists())
 
     def test_updates_existing_file_when_drive_checksum_changes(self):
         old = b"<html>old</html>"
