@@ -4912,6 +4912,22 @@
       "title": "Global Macro Early Warning｜日韓股市同步下挫，台積電跌破兩千元",
       "topic": null
     },
+    "MTW-20261216-1100-taiwan-intraday-rebound": {
+      "coverage_end_taipei": "2026-12-16T11:00:00+08:00",
+      "coverage_start_taipei": "2026-12-16T10:00:00+08:00",
+      "generated_at_taipei": "2026-12-16T11:04:09+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-16_1100_taiwan-intraday-rebound.html",
+      "html_sha256": "fea4ccdbbf248b1d079b37bfe5d19ef61678b9867ba346766aa5a58fe38718c0",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-16_1100_taiwan-intraday-rebound.md",
+      "markdown_sha256": "88cc31fe3388acdb10eab1553d894d00bce0d3f3f0bf040cac4348d5a29dc6c1",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261216-1100-taiwan-intraday-rebound",
+      "slug": "taiwan-intraday-rebound",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜台股自低點反彈逾千點，金融與市場廣度未跟上",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
