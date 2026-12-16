@@ -4944,6 +4944,22 @@
       "title": "Global Macro Early Warning｜台股午前翻紅、櫃買轉強，金融仍落後",
       "topic": null
     },
+    "MTW-20261216-1800-taiwan-hedges-europe-growth": {
+      "coverage_end_taipei": "2026-12-16T18:00:00+08:00",
+      "coverage_start_taipei": "2026-12-16T17:00:00+08:00",
+      "generated_at_taipei": "2026-12-16T18:03:49+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-16_1800_taiwan-hedges-europe-growth.html",
+      "html_sha256": "28fdd18c4ad58a2cde26101deb6e9dd08f55634b603c3df16b8f73a10590a27c",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-16_1800_taiwan-hedges-europe-growth.md",
+      "markdown_sha256": "c38b4030156df597866d52f50b90b04f3d226e3a0849e3ab7555dabe87d9fb6f",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261216-1800-taiwan-hedges-europe-growth",
+      "slug": "taiwan-hedges-europe-growth",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜台股反彈但外資期貨加空，歐英景氣降溫",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
