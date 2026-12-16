@@ -4992,6 +4992,22 @@
       "title": "Global Macro Early Warning｜美國工廠產出轉縮，服務成本未降",
       "topic": null
     },
+    "MTW-20261217-0000-us-credit-spread": {
+      "coverage_end_taipei": "2026-12-17T00:00:00+08:00",
+      "coverage_start_taipei": "2026-12-16T23:00:00+08:00",
+      "generated_at_taipei": "2026-12-17T00:07:36+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-17_0000_us-credit-spread.html",
+      "html_sha256": "d21e78839aac65dc8edbf79dda0536cdf4cb38f76b50e90d323c37be36295d44",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-17_0000_us-credit-spread.md",
+      "markdown_sha256": "296edda030e6db93ec60917e932345d48051c51f3b579d0fa144a6959d8e9e94",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261217-0000-us-credit-spread",
+      "slug": "us-credit-spread",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜美國信用利差續擴，晶片反彈未能帶動廣度",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
