@@ -657,6 +657,15 @@
       "sha256": "820a01618e617b576408d6ba03901368eee2868be7cc833de1d9d4cd18c48225",
       "size": 17839
     },
+    "reports/daily/Global_Daily_Brief_2026-12-16.md": {
+      "category": "daily",
+      "drive_file_id": "1czl4yUETd7G-gLk055Vc8pg5WDT70vFz",
+      "md5_checksum": "f2bf413265bf7d0a7a9b414038dd0f52",
+      "modified_time": "2026-12-15T23:30:21.909Z",
+      "name": "Global_Daily_Brief_2026-12-16.md",
+      "sha256": "e14e2f0f85dedc68481592fa1ff109659585fa660a5a8855800452bd99260e8c",
+      "size": 21689
+    },
     "reports/daily/Global_Macro_Morning_2026-08-25.html": {
       "category": "daily",
       "drive_file_id": "10dgWjdJhW-HwSZRp8tFbQ_wSDiQLIiWu",
@@ -3086,6 +3095,33 @@
       "name": "Global_Macro_Early_Warning_2026-12-15_1600_taiwan-flow-reversal.md",
       "sha256": "6ed9ad39b4ec29767a955dbb12e69e1d2873d021910909e5ad9f22bd7e578691",
       "size": 17869
+    },
+    "reports/early-warning/Global_Macro_Early_Warning_2026-12-16_0300_williams-inflation-horizon.md": {
+      "category": "early-warning",
+      "drive_file_id": "10ePUnmm3w69H0XZ4zwMfZ3RyE_6VZF2H",
+      "md5_checksum": "95ecd96edf4917874be263e51c30d031",
+      "modified_time": "2026-12-15T19:00:03.113Z",
+      "name": "Global_Macro_Early_Warning_2026-12-16_0300_williams-inflation-horizon.md",
+      "sha256": "775e485b7ac4db0fff2397ac3030106b024cf120ff0d30742d534086c03568bd",
+      "size": 14225
+    },
+    "reports/early-warning/Global_Macro_Early_Warning_2026-12-16_0600_us-close-breadth-break.md": {
+      "category": "early-warning",
+      "drive_file_id": "12FaUyzZO-6X_aEomcoBs-X1SMR56DhGr",
+      "md5_checksum": "e6e5625c4ccf46aec71e36841da970f1",
+      "modified_time": "2026-12-15T22:04:28.491Z",
+      "name": "Global_Macro_Early_Warning_2026-12-16_0600_us-close-breadth-break.md",
+      "sha256": "1eab476124a2f5ba7ed9f744a1c9c3de4efadc7b2c43e46851343fb296f6d70e",
+      "size": 19285
+    },
+    "reports/early-warning/Global_Macro_Early_Warning_2026-12-16_0700_tic-duration-demand.md": {
+      "category": "early-warning",
+      "drive_file_id": "18WuSrBAW8bzRzt-lit6n0Cq6IDfJcDIx",
+      "md5_checksum": "ada1b6a34696f5199729eed3f2b6ebfa",
+      "modified_time": "2026-12-15T23:04:23.218Z",
+      "name": "Global_Macro_Early_Warning_2026-12-16_0700_tic-duration-demand.md",
+      "sha256": "0c8e9ca22097684c081a22b16ff3480dc7a229c65741aeb40f7850d07258a6b2",
+      "size": 18178
     },
     "reports/early-warning/Global_Macro_Taiwan_Early_Warning_2026-08-27_NVIDIA_Post_Earnings.html": {
       "category": "early-warning",
