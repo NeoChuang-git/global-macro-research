@@ -5040,6 +5040,22 @@
       "title": "Global Macro Early Warning｜台股現貨跟上期貨，站回三萬八但外資尚未確認",
       "topic": null
     },
+    "MTW-20261218-0600-memory-repricing": {
+      "coverage_end_taipei": "2026-12-18T06:00:00+08:00",
+      "coverage_start_taipei": "2026-12-18T05:00:00+08:00",
+      "generated_at_taipei": "2026-12-18T06:00:00+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-18_0600_memory-repricing.html",
+      "html_sha256": "8c88486698d8eb21dc9f1cbab9a8c6270581114b30c73fc5673faa8a3ec59aea",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-18_0600_memory-repricing.md",
+      "markdown_sha256": "be42c04dd504f615d6c590a79d5d53e1b98c81c1e075ff3ddc126ebe78efeba4",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261218-0600-memory-repricing",
+      "slug": "memory-repricing",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜美光財測優於預期，記憶體股盤後轉弱",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
