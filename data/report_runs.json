@@ -5024,6 +5024,22 @@
       "title": "Global Macro Early Warning｜美國信用利差續擴，晶片反彈未能帶動廣度",
       "topic": null
     },
+    "MTW-20261217-1000-taiwan-cash-followthrough": {
+      "coverage_end_taipei": "2026-12-17T10:00:00+08:00",
+      "coverage_start_taipei": "2026-12-17T09:00:00+08:00",
+      "generated_at_taipei": "2026-12-17T10:07:24.031000+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-17_1000_taiwan-cash-followthrough.html",
+      "html_sha256": "5bf13f79abcb5c16d8dd3a120a32a05d36eaa354cbaeaa1a717f81a733f63a86",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-17_1000_taiwan-cash-followthrough.md",
+      "markdown_sha256": "38ad5c4bbfb607d262d2bf9dc416d63b2a5374a3a4a3d0f1762a00dd85a2f1cc",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261217-1000-taiwan-cash-followthrough",
+      "slug": "taiwan-cash-followthrough",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜台股現貨跟上期貨，站回三萬八但外資尚未確認",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
