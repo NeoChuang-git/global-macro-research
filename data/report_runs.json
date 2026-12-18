@@ -5072,6 +5072,22 @@
       "title": "Global Macro Early Warning｜美光財測優於預期，記憶體股盤後轉弱",
       "topic": null
     },
+    "MTW-20261218-1300-taiwan-memory": {
+      "coverage_end_taipei": "2026-12-18T13:00:00+08:00",
+      "coverage_start_taipei": "2026-12-18T12:00:00+08:00",
+      "generated_at_taipei": "2026-12-18T12:58:52+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-18_1300_taiwan-memory.html",
+      "html_sha256": "5d6d7af03879137da5d800b53a551ac26c00ddb019fa882f111754d4f7237a03",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-18_1300_taiwan-memory.md",
+      "markdown_sha256": "549170b9603c1de7a2e3f82bd9f8f64c6954ba615eba8b7d26368b3451626ff5",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261218-1300-taiwan-memory",
+      "slug": "taiwan-memory",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜台灣記憶體盤中急跌，台積電仍紅",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
