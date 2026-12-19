@@ -1168,6 +1168,22 @@
       "title": "Global Daily Brief｜美光財測超預期卻盤後下跌，AI 與消費記憶體需求分化",
       "topic": null
     },
+    "GDB-20261219-0730": {
+      "coverage_end_taipei": "2026-12-19T07:30:00+08:00",
+      "coverage_start_taipei": "2026-12-18T07:30:00+08:00",
+      "generated_at_taipei": "2026-12-19T07:35:56+08:00",
+      "html_path": "reports/daily/Global_Daily_Brief_2026-12-19.html",
+      "html_sha256": "ba9e602eb90768f8755fd44c0c4b7ced9f1326c735275c110ed1810ed92819ca",
+      "markdown_path": "reports/daily/Global_Daily_Brief_2026-12-19.md",
+      "markdown_sha256": "14f5a91d217f9b4fb12604db869db67355714d83e92f86e1091c105b86eb6a4e",
+      "report_type": "GLOBAL_DAILY_BRIEF",
+      "risk_light": "YELLOW",
+      "run_id": "GDB-20261219-0730",
+      "slug": "micron-memory-selloff",
+      "source_document_id": null,
+      "title": "Global Daily Brief｜美光下跌6.2%，記憶體股逆勢走弱",
+      "topic": null
+    },
     "MEW-20260903-0003-LRD": {
       "coverage_end_taipei": "2026-09-03 00:03:00+08:00",
       "coverage_start_taipei": "2026-09-02 00:00:00+08:00",
