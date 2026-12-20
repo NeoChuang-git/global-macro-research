@@ -1200,6 +1200,22 @@
       "title": "Global Daily Brief｜美國晶片列管延燒，台灣啟動查核、智邦改用物流商",
       "topic": null
     },
+    "GDB-20261221-0730": {
+      "coverage_end_taipei": "2026-12-21T07:30:00+08:00",
+      "coverage_start_taipei": "2026-12-20T07:30:00+08:00",
+      "generated_at_taipei": "2026-12-21T07:34:43+08:00",
+      "html_path": "reports/daily/Global_Daily_Brief_2026-12-21.html",
+      "html_sha256": "226490666d45a916d18a3d22499683831b89fc5dd8a59170d02a812fe3911bd8",
+      "markdown_path": "reports/daily/Global_Daily_Brief_2026-12-21.md",
+      "markdown_sha256": "3fefe6ca11bbeedc568f1654d5795ea42fb798444449edfca89ab1e98cb7b225",
+      "report_type": "GLOBAL_DAILY_BRIEF",
+      "risk_light": "YELLOW",
+      "run_id": "GDB-20261221-0730",
+      "slug": "us-senate-chip-export-controls",
+      "source_document_id": null,
+      "title": "Global Daily Brief｜美參院通過 AI 晶片出口管制方案，眾院審議前風險升溫",
+      "topic": null
+    },
     "MEW-20260903-0003-LRD": {
       "coverage_end_taipei": "2026-09-03 00:03:00+08:00",
       "coverage_start_taipei": "2026-09-02 00:00:00+08:00",
