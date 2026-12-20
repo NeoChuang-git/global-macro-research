@@ -5231,6 +5231,22 @@
       "source_document_id": null,
       "title": "Weekly Global Macro & Investment Strategy｜台股週跌一成，AI 出貨未轉弱，先等信用與廣度確認",
       "topic": null
+    },
+    "WKS-20261220-2000": {
+      "coverage_end_taipei": "2026-12-20T20:00:00+08:00",
+      "coverage_start_taipei": "2026-12-13T20:00:00+08:00",
+      "generated_at_taipei": "2026-12-20T20:00:50+08:00",
+      "html_path": "reports/weekly/Weekly_Strategy_2026-12-20.html",
+      "html_sha256": "3b14af7ffecea879f289ab6498546d03d6d370767e325a2f120677ed36fa4d8f",
+      "markdown_path": "reports/weekly/Weekly_Strategy_2026-12-20.md",
+      "markdown_sha256": "879c57cdbe3a39bf758933fe727dc60b4d72647834f4d3d0813cf574491d395a",
+      "report_type": "WEEKLY_STRATEGY",
+      "risk_light": "YELLOW",
+      "run_id": "WKS-20261220-2000",
+      "slug": "weekly_strategy",
+      "source_document_id": null,
+      "title": "Weekly Global Macro & Investment Strategy｜科技股反彈未解除高實質利率，台股聚焦交付、不追記憶體",
+      "topic": null
     }
   },
   "schema_version": 1
