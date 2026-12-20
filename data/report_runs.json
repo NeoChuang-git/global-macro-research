@@ -1184,6 +1184,22 @@
       "title": "Global Daily Brief｜美光下跌6.2%，記憶體股逆勢走弱",
       "topic": null
     },
+    "GDB-20261220-0730": {
+      "coverage_end_taipei": "2026-12-20T07:30:00+08:00",
+      "coverage_start_taipei": "2026-12-19T07:30:00+08:00",
+      "generated_at_taipei": "2026-12-20T07:33:13+08:00",
+      "html_path": "reports/daily/Global_Daily_Brief_2026-12-20.html",
+      "html_sha256": "dc69ab8c911de3dccc4d0be1de4774c07e652b27dc088dc434057147c49f25d9",
+      "markdown_path": "reports/daily/Global_Daily_Brief_2026-12-20.md",
+      "markdown_sha256": "04a18a9db20cbd96f7620726ce83ef89c780063d2bdad61e01a7e21fa9c9d037",
+      "report_type": "GLOBAL_DAILY_BRIEF",
+      "risk_light": "YELLOW",
+      "run_id": "GDB-20261220-0730",
+      "slug": "taiwan-chip-compliance",
+      "source_document_id": null,
+      "title": "Global Daily Brief｜美國晶片列管延燒，台灣啟動查核、智邦改用物流商",
+      "topic": null
+    },
     "MEW-20260903-0003-LRD": {
       "coverage_end_taipei": "2026-09-03 00:03:00+08:00",
       "coverage_start_taipei": "2026-09-02 00:00:00+08:00",
