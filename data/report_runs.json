@@ -5216,6 +5216,22 @@
       "title": "Global Macro Early Warning｜美國消費信心急挫，勞動預期轉弱與能源再通膨形成雙向壓力",
       "topic": null
     },
+    "MTW-20261223-0500-nvidia-credit-rating": {
+      "coverage_end_taipei": "2026-12-23T04:57:43+08:00",
+      "coverage_start_taipei": "2026-12-23T04:00:00+08:00",
+      "generated_at_taipei": "2026-12-23T04:57:43+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-23_0500_nvidia-credit-rating.html",
+      "html_sha256": "bde2121fe9be9b030480ecec9c4370f01464ebf0c238f7cf8f2c8253a722a864",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-23_0500_nvidia-credit-rating.md",
+      "markdown_sha256": "1199a033a0a63f18eb422574cb4b8ad7491257dca3100ef85d3856d6715c4e32",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261223-0500-nvidia-credit-rating",
+      "slug": "nvidia-credit-rating",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜輝達信評降至 AA-，AI 融資信用風險進入實際評等下修",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
