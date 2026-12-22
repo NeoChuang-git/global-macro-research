@@ -5200,6 +5200,22 @@
       "title": "Global Macro Early Warning｜雙油同步跨越週漲幅門檻，能源再通膨風險升溫",
       "topic": null
     },
+    "MTW-20261223-0000-us-confidence": {
+      "coverage_end_taipei": "2026-12-23T00:00:00+08:00",
+      "coverage_start_taipei": "2026-12-22T23:00:00+08:00",
+      "generated_at_taipei": "2026-12-23T00:01:14+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-23_0000_us-confidence.html",
+      "html_sha256": "98d455ba3e35efa8ee399778ae06b7fc50d8788c853715d45c3cdd6f93363a28",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-23_0000_us-confidence.md",
+      "markdown_sha256": "2c96eb7f93e4e968126017476ba974a8b245fdf0cf0ab09030a866b9dde92b59",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261223-0000-us-confidence",
+      "slug": "us-confidence",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜美國消費信心急挫，勞動預期轉弱與能源再通膨形成雙向壓力",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
