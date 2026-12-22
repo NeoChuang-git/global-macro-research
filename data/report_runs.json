@@ -5184,6 +5184,22 @@
       "title": "Global Macro Early Warning｜台灣外銷訂單再創高，AI 基本面強於經濟部預估",
       "topic": null
     },
+    "MTW-20261222-2200-oil-breadth": {
+      "coverage_end_taipei": "2026-12-22T22:00:00+08:00",
+      "coverage_start_taipei": "2026-12-22T21:00:00+08:00",
+      "generated_at_taipei": "2026-12-22T22:08:13+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-22_2200_oil-breadth.html",
+      "html_sha256": "3d05936ae2db7afbf1ed65cca0f6ed85c2e3441d94a60f49878823ae1eac850e",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-22_2200_oil-breadth.md",
+      "markdown_sha256": "2411e66323b66848a9392c32bff30a117a874211d83a2f63e635da3841021a6a",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261222-2200-oil-breadth",
+      "slug": "oil-breadth",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜雙油同步跨越週漲幅門檻，能源再通膨風險升溫",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
