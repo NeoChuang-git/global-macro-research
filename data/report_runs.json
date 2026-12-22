@@ -5168,6 +5168,22 @@
       "title": "Global Macro Early Warning｜美眾院 331 比 0 通過先進晶片出口管制法案",
       "topic": null
     },
+    "MTW-20261222-1700-taiwan-orders": {
+      "coverage_end_taipei": "2026-12-22T17:00:00+08:00",
+      "coverage_start_taipei": "2026-12-22T16:00:00+08:00",
+      "generated_at_taipei": "2026-12-22T17:05:21+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-22_1700_taiwan-orders.html",
+      "html_sha256": "743c04c387d7c8aedf8f9c2cca31a65ad067a648247b620f8554f5066df0f2d9",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-22_1700_taiwan-orders.md",
+      "markdown_sha256": "82195fb82509aeeb12a0214df97858803ec3491357904fb85a58212ae24301e6",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261222-1700-taiwan-orders",
+      "slug": "taiwan-orders",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜台灣外銷訂單再創高，AI 基本面強於經濟部預估",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
