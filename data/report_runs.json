@@ -1216,6 +1216,22 @@
       "title": "Global Daily Brief｜美參院通過 AI 晶片出口管制方案，眾院審議前風險升溫",
       "topic": null
     },
+    "GDB-20261222-0730": {
+      "coverage_end_taipei": "2026-12-22T07:30:00+08:00",
+      "coverage_start_taipei": "2026-12-21T07:30:00+08:00",
+      "generated_at_taipei": "2026-12-22T07:30:03+08:00",
+      "html_path": "reports/daily/Global_Daily_Brief_2026-12-22.html",
+      "html_sha256": "c307dbde835e9bad5387a74b05fc8fff0280d389e1980124fdec55437eb5178c",
+      "markdown_path": "reports/daily/Global_Daily_Brief_2026-12-22.md",
+      "markdown_sha256": "ff0153b1f916450ef7cd099c9d27c491c2bec0aab526b23e36ce3550e2e68ff6",
+      "report_type": "GLOBAL_DAILY_BRIEF",
+      "risk_light": "YELLOW",
+      "run_id": "GDB-20261222-0730",
+      "slug": "house-chip-controls",
+      "source_document_id": null,
+      "title": "Global Daily Brief｜美眾院通過 AI 晶片出口管制法案，盤後待驗證",
+      "topic": null
+    },
     "MEW-20260903-0003-LRD": {
       "coverage_end_taipei": "2026-09-03 00:03:00+08:00",
       "coverage_start_taipei": "2026-09-02 00:00:00+08:00",
