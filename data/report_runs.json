@@ -5280,6 +5280,22 @@
       "title": "Global Macro Early Warning｜台股賣壓擴散，外資逆勢回補與工業生產強勢形成反證",
       "topic": null
     },
+    "MTW-20261223-2200-us-pce-capex-divergence": {
+      "coverage_end_taipei": "2026-12-23T22:00:00+08:00",
+      "coverage_start_taipei": "2026-12-23T21:00:00+08:00",
+      "generated_at_taipei": "2026-12-23T22:09:47+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-23_2200_us-pce-capex-divergence.html",
+      "html_sha256": "7a438c04c1399113d44db288f076c0e809b815b49ec129b58e81593b5b021ed9",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-23_2200_us-pce-capex-divergence.md",
+      "markdown_sha256": "99bb674413500765e89813fe5ba99908a0a78fbbe720183bc8ce86dc0ec00ed7",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261223-2200-us-pce-capex-divergence",
+      "slug": "us-pce-capex-divergence",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜美國核心PCE年增再升，核心資本財訂單轉負",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
