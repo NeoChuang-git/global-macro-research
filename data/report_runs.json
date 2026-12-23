@@ -1232,6 +1232,22 @@
       "title": "Global Daily Brief｜美眾院通過 AI 晶片出口管制法案，盤後待驗證",
       "topic": null
     },
+    "GDB-20261223-0730": {
+      "coverage_end_taipei": "2026-12-23T07:30:00+08:00",
+      "coverage_start_taipei": "2026-12-22T07:30:00+08:00",
+      "generated_at_taipei": "2026-12-23T07:34:46+08:00",
+      "html_path": "reports/daily/Global_Daily_Brief_2026-12-23.html",
+      "html_sha256": "c877a8de7ff7ee3ab141c48f059b07f26b1fabbb523082e8824a983975e3b789",
+      "markdown_path": "reports/daily/Global_Daily_Brief_2026-12-23.md",
+      "markdown_sha256": "f5ded9b89a2943baa52ee7ecf8753966c53b571e6363ecc62a585a8014297ec4",
+      "report_type": "GLOBAL_DAILY_BRIEF",
+      "risk_light": "YELLOW",
+      "run_id": "GDB-20261223-0730",
+      "slug": "nvidia-rating-taiwan-orders",
+      "source_document_id": null,
+      "title": "Global Daily Brief｜輝達信評遭降至 AA-，晶片股重挫但台灣 AI 訂單創高",
+      "topic": null
+    },
     "MEW-20260903-0003-LRD": {
       "coverage_end_taipei": "2026-09-03 00:03:00+08:00",
       "coverage_start_taipei": "2026-09-02 00:00:00+08:00",
