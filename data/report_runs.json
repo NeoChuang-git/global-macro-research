@@ -5312,6 +5312,22 @@
       "title": "Global Macro Early Warning｜美國新屋銷售跌至四年低點，油氣回落與庫存增加緩解能源壓力",
       "topic": null
     },
+    "MTW-20261224-0600-busan-truce-extension": {
+      "coverage_end_taipei": "2026-12-24T06:00:00+08:00",
+      "coverage_start_taipei": "2026-12-24T05:00:00+08:00",
+      "generated_at_taipei": "2026-12-24T06:07:26+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-24_0600_busan-truce-extension.html",
+      "html_sha256": "792fe4eaad7d961f8745ffc6fd95b842252e163c5c2130e1f6209deda259f416",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-24_0600_busan-truce-extension.md",
+      "markdown_sha256": "2a0eb1024ef7fe551e61da9e16dacb6bac564be323871b80b03ddf68e69fa147",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261224-0600-busan-truce-extension",
+      "slug": "busan-truce-extension",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜美中貿易休戰延長至2027年7月，晶片管制風險仍未解除",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
