@@ -5248,6 +5248,22 @@
       "title": "Global Macro Early Warning｜輝達信評降至 AA-，AI 融資信用風險進入實際評等下修",
       "topic": null
     },
+    "MTW-20261223-1200-taiwan-chip-drawdown": {
+      "coverage_end_taipei": "2026-12-23T11:57:00+08:00",
+      "coverage_start_taipei": "2026-12-23T11:00:00+08:00",
+      "generated_at_taipei": "2026-12-23T11:57:00+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-23_1200_taiwan-chip-drawdown.html",
+      "html_sha256": "062e9c2a37c26411ef6b851f491b92fb9405aa3f0fd24560a3c2abfa6e6c7241",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-23_1200_taiwan-chip-drawdown.md",
+      "markdown_sha256": "7e6f33eb205428b45e103171d64c0b974f93b955c571a5d72e82e4d3f4875ce9",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261223-1200-taiwan-chip-drawdown",
+      "slug": "taiwan-chip-drawdown",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜台股連兩日急跌，半導體估值壓力擴大但亞洲股市分歧",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
