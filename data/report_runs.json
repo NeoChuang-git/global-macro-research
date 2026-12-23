@@ -5264,6 +5264,22 @@
       "title": "Global Macro Early Warning｜台股連兩日急跌，半導體估值壓力擴大但亞洲股市分歧",
       "topic": null
     },
+    "MTW-20261223-1600-taiwan-breadth-flow-divergence": {
+      "coverage_end_taipei": "2026-12-23T16:00:00+08:00",
+      "coverage_start_taipei": "2026-12-23T15:00:00+08:00",
+      "generated_at_taipei": "2026-12-23T16:04:18+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-23_1600_taiwan-breadth-flow-divergence.html",
+      "html_sha256": "251e9eb64a7bf31233d50808085d1c5f289c0c3df407a22904bc42a1d9b7e70e",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-23_1600_taiwan-breadth-flow-divergence.md",
+      "markdown_sha256": "dd664c8a9ad28c809f281a6811afa07f808262495ce7a095d25ec576ce6a7cee",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261223-1600-taiwan-breadth-flow-divergence",
+      "slug": "taiwan-breadth-flow-divergence",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜台股賣壓擴散，外資逆勢回補與工業生產強勢形成反證",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
