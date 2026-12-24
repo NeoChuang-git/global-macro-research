@@ -5344,6 +5344,22 @@
       "title": "Global Macro Early Warning｜美中貿易休戰延長至2027年7月，晶片管制風險仍未解除",
       "topic": null
     },
+    "MTW-20261225-0300-trump-chip-signing-intent": {
+      "coverage_end_taipei": "2026-12-25T03:00:00+08:00",
+      "coverage_start_taipei": "2026-12-25T02:00:00+08:00",
+      "generated_at_taipei": "2026-12-25T03:06:30.499000+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-25_0300_trump-chip-signing-intent.html",
+      "html_sha256": "c2ab5ede4814c727598417b1f5f735d82ac1fe832e1597675d57ce986f530eed",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-25_0300_trump-chip-signing-intent.md",
+      "markdown_sha256": "c9339376586ac5a2db88b540b4c6469bc65fa6737e6231f09d01ff4bbb27e2c6",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261225-0300-trump-chip-signing-intent",
+      "slug": "trump-chip-signing-intent",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜川普表態將簽署晶片管制法案，半導體收盤相對轉弱",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
