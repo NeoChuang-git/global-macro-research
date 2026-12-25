@@ -5376,6 +5376,22 @@
       "title": "Global Macro Early Warning｜川普表態將簽署晶片管制法案，半導體收盤相對轉弱",
       "topic": null
     },
+    "MTW-20261225-1200-asia-chip-breadth": {
+      "coverage_end_taipei": "2026-12-25T12:00:00+08:00",
+      "coverage_start_taipei": "2026-12-25T11:00:00+08:00",
+      "generated_at_taipei": "2026-12-25T12:10:08+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-25_1200_asia-chip-breadth.html",
+      "html_sha256": "1cef0f35caef0bc42461bfedc84922f07e39ab547d1efe7d43daf4e1218d6648",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-25_1200_asia-chip-breadth.md",
+      "markdown_sha256": "4c010b75e971c5a13f66a448db2e281134655d6bdf5ebc0d3cbe18a1b8676f84",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261225-1200-asia-chip-breadth",
+      "slug": "asia-chip-breadth",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜A股科創午盤跌幅擴大，中日半導體設備股共振走弱",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
