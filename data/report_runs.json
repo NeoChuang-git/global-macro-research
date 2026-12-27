@@ -5567,6 +5567,22 @@
       "source_document_id": null,
       "title": "Weekly Global Macro & Investment Strategy｜科技股反彈未解除高實質利率，台股聚焦交付、不追記憶體",
       "topic": null
+    },
+    "WKS-20261227-2000": {
+      "coverage_end_taipei": "2026-12-27T20:00:00+08:00",
+      "coverage_start_taipei": "2026-12-20T20:00:00+08:00",
+      "generated_at_taipei": "2026-12-27T20:06:29+08:00",
+      "html_path": "reports/weekly/Weekly_Strategy_2026-12-27.html",
+      "html_sha256": "4be3159447e6f8feba269542aad347dea63c6a2ace7b6af10a173a59cf71ca75",
+      "markdown_path": "reports/weekly/Weekly_Strategy_2026-12-27.md",
+      "markdown_sha256": "a96b817b0eb9257f13d3a49a19eda36e55a58f8e673155527b8e245b0cadefc8",
+      "report_type": "WEEKLY_STRATEGY",
+      "risk_light": "YELLOW",
+      "run_id": "WKS-20261227-2000",
+      "slug": "weekly_strategy",
+      "source_document_id": null,
+      "title": "Weekly Global Macro & Investment Strategy｜台灣AI訂單創高但費半脫隊，高實質利率下重交付、不追估值",
+      "topic": null
     }
   },
   "schema_version": 1
