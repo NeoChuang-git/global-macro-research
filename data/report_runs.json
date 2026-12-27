@@ -5424,6 +5424,22 @@
       "title": "Global Macro Early Warning｜A股科創午盤跌幅擴大，中日半導體設備股共振走弱",
       "topic": null
     },
+    "MTW-20261227-1000-china-profit-divergence": {
+      "coverage_end_taipei": "2026-12-27T10:00:00+08:00",
+      "coverage_start_taipei": "2026-12-27T09:00:00+08:00",
+      "generated_at_taipei": "2026-12-27T10:10:43+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-27_1000_china-profit-divergence.html",
+      "html_sha256": "2303a7ef1bc14c3eeb5e099cb625b81b30a1ebf29e4d3e5a169c79207ad6d445",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-27_1000_china-profit-divergence.md",
+      "markdown_sha256": "89fcbdc314aa3d6f58f50f2fe5677f90d99f58c056b26d7f2f895b413e453737",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261227-1000-china-profit-divergence",
+      "slug": "china-profit-divergence",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜中國工業利潤增速驟降，AI獲利集中與傳產庫存壓力擴大",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
