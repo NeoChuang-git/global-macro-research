@@ -5472,6 +5472,22 @@
       "title": "Global Macro Early Warning｜川普改稱不簽晶片管制法案但允許成法，台灣政策風險待復市確認",
       "topic": null
     },
+    "MTW-20261228-1000-taiwan-breadth-chip-pressure": {
+      "coverage_end_taipei": "2026-12-28T10:00:00+08:00",
+      "coverage_start_taipei": "2026-12-28T09:00:00+08:00",
+      "generated_at_taipei": "2026-12-28T10:05:53+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-28_1000_taiwan-breadth-chip-pressure.html",
+      "html_sha256": "ac5e96050dcfd52c1295c894cbe4d489dcaa2aae31e0f323b0860b03bcbb2d3d",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-28_1000_taiwan-breadth-chip-pressure.md",
+      "markdown_sha256": "365f99c3b7e2c3021dba948f6fa0fff4efb0c4bf3a6ba28b1ad1a02028501a0d",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261228-1000-taiwan-breadth-chip-pressure",
+      "slug": "taiwan-breadth-chip-pressure",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜台股復市廣度惡化，亞洲科技估值承壓但信用未確認",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,

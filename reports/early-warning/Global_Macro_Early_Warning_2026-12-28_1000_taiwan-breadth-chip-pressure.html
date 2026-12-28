@@ -1,0 +1,1395 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Global Macro Early Warning｜台股復市廣度惡化，亞洲科技估值承壓但信用未確認 · 2026-12-28 10:05:53</title>
+<style>
+:root {
+  color-scheme: light;
+  --bg-primary: #f8fafc;
+  --bg-surface: #ffffff;
+  --bg-surface-raised: #f1f5f9;
+  --bg-surface-hover: #e2e8f0;
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #64748b;
+  --border: #e2e8f0;
+  --border-subtle: #cbd5e1;
+  --accent: #0284c7;
+  --accent-light: #e0f2fe;
+  --accent-glow: rgba(2, 132, 199, 0.08);
+
+  /* Callout Colors */
+  --callout-bg: #f8fafc;
+  --callout-thesis-border: #0284c7;
+  --callout-thesis-bg: #f0f9ff;
+  --callout-risk-border: #f97316;
+  --callout-risk-bg: #fff7ed;
+  --callout-strategy-border: #8b5cf6;
+  --callout-strategy-bg: #f5f3ff;
+  --callout-catalyst-border: #10b981;
+  --callout-catalyst-bg: #ecfdf5;
+
+  /* Card & Chips */
+  --card-bg: #ffffff;
+  --card-border: #e2e8f0;
+  --chip-bg: #f1f5f9;
+  --chip-text: #334155;
+  --chip-border: #cbd5e1;
+
+  /* Risk Lights */
+  --risk-green-bg: #ecfdf5; --risk-green-text: #059669; --risk-green-border: #a7f3d0;
+  --risk-yellow-bg: #fefce8; --risk-yellow-text: #d97706; --risk-yellow-border: #fef08a;
+  --risk-orange-bg: #fff7ed; --risk-orange-text: #ea580c; --risk-orange-border: #fed7aa;
+  --risk-red-bg: #fef2f2; --risk-red-text: #dc2626; --risk-red-border: #fecaca;
+
+  /* Table */
+  --table-zebra: #f8fafc;
+  --table-hover: #f1f5f9;
+  --table-header-bg: #f1f5f9;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg-primary: #0f172a;
+    --bg-surface: #1e293b;
+    --bg-surface-raised: #334155;
+    --bg-surface-hover: #475569;
+    --text-primary: #f8fafc;
+    --text-secondary: #94a3b8;
+    --text-muted: #64748b;
+    --border: #334155;
+    --border-subtle: #475569;
+    --accent: #38bdf8;
+    --accent-light: rgba(56, 189, 248, 0.15);
+    --accent-glow: rgba(56, 189, 248, 0.12);
+
+    --callout-bg: #1e293b;
+    --callout-thesis-border: #38bdf8;
+    --callout-thesis-bg: rgba(56, 189, 248, 0.08);
+    --callout-risk-border: #fb923c;
+    --callout-risk-bg: rgba(249, 115, 22, 0.08);
+    --callout-strategy-border: #a78bfa;
+    --callout-strategy-bg: rgba(167, 139, 250, 0.08);
+    --callout-catalyst-border: #34d399;
+    --callout-catalyst-bg: rgba(52, 211, 153, 0.08);
+
+    --card-bg: #1e293b;
+    --card-border: #334155;
+    --chip-bg: #334155;
+    --chip-text: #cbd5e1;
+    --chip-border: #475569;
+
+    --risk-green-bg: rgba(16, 185, 129, 0.15); --risk-green-text: #34d399; --risk-green-border: rgba(16, 185, 129, 0.3);
+    --risk-yellow-bg: rgba(245, 158, 11, 0.15); --risk-yellow-text: #fbbf24; --risk-yellow-border: rgba(245, 158, 11, 0.3);
+    --risk-orange-bg: rgba(249, 115, 22, 0.15); --risk-orange-text: #fb923c; --risk-orange-border: rgba(249, 115, 22, 0.3);
+    --risk-red-bg: rgba(239, 68, 68, 0.15); --risk-red-text: #f87171; --risk-red-border: rgba(239, 68, 68, 0.3);
+
+    --table-zebra: rgba(255, 255, 255, 0.02);
+    --table-hover: rgba(56, 189, 248, 0.06);
+    --table-header-bg: #334155;
+  }
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.8;
+  font-size: 17px;
+  font-feature-settings: "tnum" 1, "cv02" 1, "cv03" 1, "cv04" 1;
+  -webkit-font-smoothing: antialiased;
+  padding: 24px 16px;
+  overflow-x: hidden;
+}
+
+/* Layout Containers: Narrative & Content Presentation */
+.report-container {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 24px 20px 48px;
+  position: relative;
+}
+
+.report-narrative {
+  width: 100%;
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Wide Content Presentation */
+.wide-content {
+  width: 100%;
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Hero Header */
+.hero-header {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 24px 28px;
+  margin-bottom: 32px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.hero-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.hero-type-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.hero-run-id {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.hero-run-id code {
+  background: var(--bg-surface-raised);
+  padding: 2px 6px;
+  border-radius: 4px;
+  color: var(--accent);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+.hero-title {
+  font-size: 1.75rem;
+  font-weight: 750;
+  letter-spacing: -0.025em;
+  color: var(--text-primary);
+  line-height: 1.32;
+  margin-bottom: 12px;
+}
+
+.hero-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.hero-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 8px;
+  background: var(--bg-surface-raised);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+/* Typography & Headings */
+.report-narrative p {
+  margin: 0 0 1.25rem;
+  line-height: 1.8;
+  color: var(--text-primary);
+}
+
+strong {
+  font-weight: 650;
+  color: var(--text-primary);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-primary);
+  line-height: 1.35;
+  letter-spacing: -0.015em;
+}
+
+h2 {
+  font-size: 1.45rem;
+  font-weight: 700;
+  margin: 3.5rem 0 1.2rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 2px solid var(--accent);
+}
+
+h3 {
+  font-size: 1.22rem;
+  font-weight: 700;
+  margin: 2.5rem 0 1rem;
+}
+
+h4 {
+  font-size: 1.05rem;
+  font-weight: 650;
+  margin: 1.8rem 0 0.6rem;
+  color: var(--accent);
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--border);
+  margin: 3rem auto;
+  width: 100%;
+}
+
+ul, ol {
+  margin: 1rem 0 1.5rem 1.5rem;
+  padding: 0;
+}
+
+li {
+  margin-bottom: 0.65rem;
+  line-height: 1.7;
+}
+
+/* Callouts */
+.callout {
+  margin: 1.8rem 0;
+  padding: 1.1rem 1.35rem;
+  border-left: 4px solid var(--accent);
+  border-radius: 0 10px 10px 0;
+  background: var(--callout-bg);
+  border-top: 1px solid var(--border);
+  border-right: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.callout p {
+  margin: 0;
+  line-height: 1.75;
+}
+
+.callout-thesis {
+  border-left-color: var(--callout-thesis-border);
+  background: var(--callout-thesis-bg);
+}
+
+.callout-risk {
+  border-left-color: var(--callout-risk-border);
+  background: var(--callout-risk-bg);
+}
+
+.callout-strategy {
+  border-left-color: var(--callout-strategy-border);
+  background: var(--callout-strategy-bg);
+}
+
+.callout-catalyst {
+  border-left-color: var(--callout-catalyst-border);
+  background: var(--callout-catalyst-bg);
+}
+
+/* Analysis Cards */
+.analysis-card {
+  margin: 2.4rem 0;
+  padding: 1.8rem 2rem;
+  border: 1px solid var(--card-border);
+  border-radius: 14px;
+  background: var(--card-bg);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.analysis-card:hover {
+  border-color: var(--border-subtle);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.07);
+}
+
+.analysis-card > h3:first-child {
+  margin-top: 0;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid var(--border);
+  font-size: 1.25rem;
+  font-weight: 750;
+  line-height: 1.4;
+  color: var(--text-primary);
+}
+
+/* Analysis Card Subsections */
+.analysis-card h4.subheading-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 6px;
+  background: var(--bg-surface-raised);
+  border: 1px solid var(--border);
+  margin: 1.6rem 0 0.65rem;
+  color: var(--text-primary);
+  letter-spacing: 0.02em;
+}
+
+.analysis-card h4.sub-market {
+  color: var(--callout-thesis-border);
+  border-left: 3px solid var(--callout-thesis-border);
+  background: var(--callout-thesis-bg);
+}
+
+.analysis-card h4.sub-pricing {
+  color: var(--callout-strategy-border);
+  border-left: 3px solid var(--callout-strategy-border);
+  background: var(--callout-strategy-bg);
+}
+
+.analysis-card h4.sub-counter {
+  color: var(--callout-risk-border);
+  border-left: 3px solid var(--callout-risk-border);
+  background: var(--callout-risk-bg);
+}
+
+.analysis-card h4.sub-catalyst {
+  color: var(--callout-catalyst-border);
+  border-left: 3px solid var(--callout-catalyst-border);
+  background: var(--callout-catalyst-bg);
+}
+
+/* Meta Chips */
+.meta-chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 1rem 0 1.25rem;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 10px;
+  border-radius: 6px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  background: var(--chip-bg);
+  color: var(--chip-text);
+  border: 1px solid var(--chip-border);
+  line-height: 1.35;
+}
+
+.chip-score {
+  font-weight: 700;
+  color: var(--accent);
+  background: var(--accent-light);
+  border-color: var(--accent);
+}
+
+.chip-evidence, .chip-confidence, .chip-severity, .chip-persistence {
+  color: var(--text-secondary);
+}
+
+/* Direction Indicators */
+.direction {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.direction-up { color: #0284c7; }
+.direction-down { color: #7c3aed; }
+.direction-improving { color: #059669; }
+.direction-worsening { color: #dc2626; }
+.direction-flat { color: var(--text-secondary); }
+
+/* Risk Lights */
+.risk-chip, .risk {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-size: 0.82rem;
+  line-height: 1.3;
+}
+
+.risk-green { background: var(--risk-green-bg); color: var(--risk-green-text); border: 1px solid var(--risk-green-border); }
+.risk-yellow { background: var(--risk-yellow-bg); color: var(--risk-yellow-text); border: 1px solid var(--risk-yellow-border); }
+.risk-orange { background: var(--risk-orange-bg); color: var(--risk-orange-text); border: 1px solid var(--risk-orange-border); }
+.risk-red { background: var(--risk-red-bg); color: var(--risk-red-text); border: 1px solid var(--risk-red-border); }
+
+/* State Transitions */
+.state-transition {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: var(--bg-surface-raised);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  border: 1px solid var(--border);
+}
+
+.state-prior { color: var(--text-secondary); }
+.transition-arrow { color: var(--accent); font-weight: bold; }
+.state-current { color: var(--text-primary); font-weight: 600; }
+
+/* Tables */
+.table-scroll {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin-top: 1.5rem;
+  margin-bottom: 2rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg-surface);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.02);
+}
+
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.92rem;
+  text-align: left;
+  min-width: 680px;
+}
+
+th {
+  background: var(--table-header-bg);
+  color: var(--text-primary);
+  font-weight: 650;
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  padding: 11px 15px;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+  letter-spacing: 0.01em;
+}
+
+td {
+  padding: 11px 15px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+  line-height: 1.55;
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
+tr:nth-child(even) td {
+  background: var(--table-zebra);
+}
+
+tr:hover td {
+  background: var(--table-hover);
+}
+
+.numeric {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* Only the three approved two-column Weekly tables fit the narrow viewport. */
+.weekly-local-table {
+  min-width: 0;
+}
+
+.weekly-local-table th,
+.weekly-local-table td {
+  overflow-wrap: anywhere;
+}
+
+.weekly-local-table th {
+  white-space: normal;
+}
+
+.weekly-local-table th:first-child {
+  width: 40%;
+}
+
+/* Executive Summary Grid */
+.executive-points {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  list-style: none;
+  margin: 1.25rem 0 1.75rem 0;
+  padding: 0;
+}
+
+.executive-points > li {
+  margin: 0;
+  padding: 12px 14px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  line-height: 1.6;
+  font-size: 0.92rem;
+}
+
+@media (max-width: 768px) {
+  .executive-points {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Badges */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1;
+}
+
+.badge-type {
+  background: var(--accent-light);
+  color: var(--accent);
+  border: 1px solid var(--accent);
+}
+
+.badge-topic {
+  background: var(--bg-surface-raised);
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
+}
+
+.badge-grade-A { background: var(--risk-green-bg); color: var(--risk-green-text); border: 1px solid var(--risk-green-border); }
+.badge-grade-B { background: var(--accent-light); color: var(--accent); border: 1px solid var(--accent); }
+.badge-grade-C { background: var(--risk-yellow-bg); color: var(--risk-yellow-text); border: 1px solid var(--risk-yellow-border); }
+.badge-grade-D { background: var(--risk-red-bg); color: var(--risk-red-text); border: 1px solid var(--risk-red-border); }
+
+/* Links */
+a {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px dotted rgba(2, 132, 199, 0.4);
+}
+
+a:hover {
+  border-bottom-style: solid;
+}
+
+/* Code */
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  background: var(--bg-surface-raised);
+  padding: 2px 5px;
+  border-radius: 4px;
+  font-size: 0.88em;
+}
+
+pre {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 14px;
+  overflow-x: auto;
+  margin: 16px 0;
+}
+
+pre code {
+  background: transparent;
+  padding: 0;
+}
+
+/* Footer */
+footer {
+  margin-top: 48px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+/* Responsive Overrides */
+@media (max-width: 768px) {
+  body {
+    padding: 16px 12px;
+    font-size: 16px;
+  }
+  .report-narrative p {
+    font-size: 16px;
+  }
+  h1.hero-title { font-size: 1.45rem; }
+  h2 { font-size: 1.25rem; margin-top: 2.2rem; }
+  h3 { font-size: 1.1rem; margin-top: 1.8rem; }
+  h4 { font-size: 1rem; }
+  .analysis-card {
+    padding: 1.1rem 1rem;
+    border-radius: 10px;
+  }
+}
+
+</style>
+</head>
+<body>
+<div class="report-container">
+  <div class="report-narrative">
+    
+<header class="hero-header">
+  <div class="hero-top">
+    <div class="hero-type-row">
+      <span class="badge badge-type">MACRO_TAIWAN_EARLY_WARNING</span>
+      <span class="risk-chip risk-yellow">🟡 Risk: YELLOW</span>
+      
+    </div>
+    <div class="hero-run-id">RUN_ID: <code>MTW-20261228-1000-taiwan-breadth-chip-pressure</code></div>
+  </div>
+  <h1 class="hero-title">Global Macro Early Warning｜台股復市廣度惡化，亞洲科技估值承壓但信用未確認</h1>
+  <div class="hero-meta-row">
+    <span class="hero-chip">發布時間：2026-12-28 10:05:53</span>
+    <span class="hero-chip hero-chip-cov">涵蓋：2026-12-28 09:00:00 ~ 2026-12-28 10:00:00</span>
+  </div>
+</header>
+
+    <main class="report-content">
+      
+<h2 id="section-核心警報摘要-executive-take">核心警報摘要（EXECUTIVE TAKE）</h2>
+<blockquote class="callout">
+<p>連假後台股由開盤跌 0.20% 擴大至 09:35 跌 2.15%，09:54 已收斂至跌 1.13%，但上市約七成、上櫃約三分之二個股仍下跌。韓國科技股與美國科技期貨同步偏弱，證實政策風險正進入亞洲市場定價（Market Pricing），尚未證實演變成全面信用或基本面衝擊。維持 YELLOW。</p>
+</blockquote>
+<ul>
+<li><strong>新增證據：</strong> 09:35 的跌勢與廣度，較 09:02 的低度下跌明顯擴散；09:54 指數反彈，個股仍弱，非單一權值股造成全部跌幅。</li>
+<li><strong>跨市場：</strong> 韓系記憶體、科技期貨和台股同步承壓；美債殖利率（Yield）下滑，美元僅小升，不符合新增折現率急升或美元融資危機。</li>
+<li><strong>基本面分歧：</strong> 台灣 11 月外銷訂單（Export Orders）與韓國半導體出口仍強，SK 海力士宣布 HBM4E 量產，未有可核驗客戶撤單。</li>
+<li><strong>辨識界線：</strong> 法案允許成法的政策訊息早前已知，此輪觸發的是復市市場廣度確認；正式生效時點、執行規則與今日外資資金流（Flow）仍待確認。</li>
+</ul>
+<h2 id="section-訊號變化總覽-signal-delta">訊號變化總覽（SIGNAL DELTA）</h2>
+<div class="table-scroll wide-content"><table>
+<thead>
+<tr>
+<th>訊號</th>
+<th>前值→目前</th>
+<th>方向／Delta</th>
+<th class="numeric">嚴重度</th>
+<th>信心</th>
+<th>跨資產確認</th>
+<th>台灣關聯</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>亞洲半導體相對弱勢</td>
+<td>SOX上次-0.90%；NQ期貨由早段-0.56%至-0.89%</td>
+<td><span class="direction direction-worsening">↘ 惡化</span></td>
+<td class="numeric">4/5</td>
+<td>中高</td>
+<td>韓股、科技期貨、台灣廣度</td>
+<td>高</td>
+</tr>
+<tr>
+<td>台灣廣度／資金流觀察</td>
+<td>上市09:35跌75.9%→09:54跌73.2%；上櫃67.5%→66.7%</td>
+<td><span class="direction direction-worsening">↘ 惡化</span>（廣度壓力）；實際流向UNKNOWN</td>
+<td class="numeric">3/5</td>
+<td>中</td>
+<td>台幣變動較小</td>
+<td>高</td>
+</tr>
+<tr>
+<td>利率／信用</td>
+<td>10Y 5.032→5.005%；HY前值3.58→3.55%（12/23）</td>
+<td><span class="direction direction-flat">→ 持平</span> 非新增融資惡化</td>
+<td class="numeric">2/5</td>
+<td>中</td>
+<td>債息下跌，信用落後</td>
+<td>高</td>
+</tr>
+<tr>
+<td>能源通膨</td>
+<td>TTF +0.47%，油回落，EU儲氣低位小增</td>
+<td><span class="direction direction-flat">→ 持平</span> 中性</td>
+<td class="numeric">3/5</td>
+<td>中</td>
+<td>盈虧平衡通膨未增</td>
+<td>中</td>
+</tr>
+<tr>
+<td>AI基本面</td>
+<td>台11月訂單高、HBM4E量產</td>
+<td><span class="direction direction-flat">→ 持平</span> 本輪無新增減單證據</td>
+<td class="numeric">3/5</td>
+<td>中</td>
+<td>股票下跌與訂單有落差</td>
+<td>高</td>
+</tr>
+</tbody>
+</table></div>
+<section class="analysis-card"><h3 id="section-signal-1-復市科技風險外溢-台股廣度惡化-韓國科技股與美股期貨弱勢">Signal #1｜復市科技風險外溢：台股廣度惡化、韓國科技股與美股期貨弱勢</h3>
+<div class="meta-chips"><span class="chip chip-score">Severity 4/5</span><span class="chip chip-confidence">Confidence 中高</span><span class="chip">TACTICAL</span><span class="chip direction direction-flat">Risk Light：<span class="state-transition"><span class="risk risk-yellow"><span class="risk risk-yellow">🟡 Yellow</span> YELLOW</span> <span class="transition-arrow"><span class="direction direction-flat">→ 持平</span></span> <span class="risk risk-yellow"><span class="risk risk-yellow">🟡 Yellow</span> YELLOW</span></span></span></div>
+<ul>
+<li>FACT：台股前收 38,040.02，今日開 37,965.71；09:02 回到約 37,985；09:35 為 37,222.68，09:54 為 37,609.23。09:35 低點 37,208.29，較前收低約 2.19%，日內高點 38,220.84。</li>
+<li>FACT：HiStock 09:35 上市下跌占 75.9%，上櫃 67.5%；09:54 分別 73.2%、66.7%。同一來源的跌停家數（5、15）亦為盤中非收盤。板塊平均口徑不等同市值加權正式產業指數。</li>
+<li>FACT：鉅亨台積電報 2,095 元，相對前收 2,120 跌 1.18%（頁面顯示12/28 01:42，時區未明示；與09:54大盤不可精確對齊）。韓國三星及 SK 海力士跌 1.63%及1.87%；韓國大型股、KOSDAQ設備與零組件亦下跌。</li>
+<li>MARKET EXPECTATION：交易員擔心晶片出口與海外運算服務管制、可能反制；這是政策執行的市場推斷，不是實際訂單取消或已核准生效。</li>
+<li>INFERENCE：短端與長端美債殖利率同降，科技相對弱勢更接近政策風險溢價加上年底部位（Positioning）調整，而非新增緊縮衝擊。</li>
+<li>共識／修訂：市場價格無經濟公布共識；法案實際施行及台灣外資當日資料尚未可得。台股波動持續約一小時，不能外推為多日趨勢。</li>
+</ul>
+<h4 class="subheading-pill">機制</h4>
+<p>晶片政策限制可能提高合規成本、客戶供貨的不確定性與評價折價。當高權重科技及中小型成長股一起回落，指數反彈不必然等於風險承擔恢復。</p>
+<h4 class="subheading-pill sub-pricing">市場定價</h4>
+<p>Nasdaq 期貨較 S&amp;P 期貨弱約 0.51 個百分點，韓國晶片股亦偏弱；12/24 SOX 與 S&amp;P 現貨分歧仍在。台股跌幅由低點收斂，但上市下跌比例仍逾七成。此為多市場、非同步的方向確認，不是精確同步相關係數。</p>
+<h4 class="subheading-pill sub-counter">反向證據</h4>
+<p>台積電與大盤均有反彈，日中匯率未大幅貶值，最新可得美國信用利差（Credit Spread）沒有擴張。台灣正式全半導體指數與同步廣度分群未完整取得，不能聲稱已證實台灣晶片類全面比其他板塊弱。</p>
+<h4 class="subheading-pill">台灣傳導</h4>
+<p>估值（Valuation）先受風險溢價影響，法人持續賣超與台幣急貶才會加強金融條件傳導。其後須觀察美中法規及供應鏈（Supply Chain）訂單是否改變，避免把盤中減碼直接當作三季獲利下修。</p>
+<h4 class="subheading-pill">下一確認條件</h4>
+<p>今日台股收盤後查證 TWSE 產業、騰落、外資現貨與 TAIFEX 期貨淨部位；美國復市後看 SOX/科技相對 S&amp;P、VIX、信用價。若台韓廣度回復、科技相對強度恢復且資金未撤出，則此輪戰術警報失效。</p>
+</section><h2 id="section-為何重要-why-it-matters">為何重要（WHY IT MATTERS）</h2>
+<ol>
+<li><strong>Data / Policy：</strong> 已知晶片管制法案政策不確定性與復市實際股價下跌放在不同證據層。未把報導中的反制可能當作政策已實施。</li>
+<li><strong>Rates / FX / Credit / Liquidity：</strong> 名目債息下降但科技股仍弱，顯示估值壓力不完全由無風險利率推動；美元小升，融資壓力未證。</li>
+<li><strong>Sector / Flows：</strong> 台灣廣度比早盤惡化，韓國科技設備與記憶體同步承壓；年底股息、稅務與ETF換股資金流可能放大。</li>
+<li><strong>Earnings / Valuation：</strong> 估值倍數先受壓，真正的每股盈餘（EPS）轉折需訂單、出貨、庫存（Inventory）、毛利率（Gross Margin）及指引共振。</li>
+<li><strong>Taiwan：</strong> 外需政策與日本／中國供應鏈放大器可能改變營運風險，金融市場可提前反應；當日流向仍以官方收盤為準。</li>
+</ol>
+<h2 id="section-總經與政策細節-macro-policy-detail">總經與政策細節（MACRO / POLICY DETAIL）</h2>
+<div class="table-scroll wide-content"><table>
+<thead>
+<tr>
+<th>家族</th>
+<th>最新已知訊號（FACT）</th>
+<th>判讀（INFERENCE）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Growth</td>
+<td>Q3實質GDP年化4.3%；11月實質PCE+0.3%，前-0.1%</td>
+<td>強消費與部分投資轉弱並存，尚非衰退</td>
+</tr>
+<tr>
+<td>Inflation</td>
+<td>PCE月增0.1%、核心0.2%，皆低於前月0.3%；核心年增3.4%</td>
+<td>核心短期降速不代表通膨目標已達</td>
+</tr>
+<tr>
+<td>Labor</td>
+<td>初領181k持平、四週均184.5k；續領1652k</td>
+<td>暫無急劇就業惡化</td>
+</tr>
+<tr>
+<td>Fed / Rates</td>
+<td>12/9升息25bp至4–4.25%；今日名目息略降</td>
+<td>市場等待紀要，未確認新增鷹派衝擊</td>
+</tr>
+<tr>
+<td>Liquidity / Credit</td>
+<td>12/23 SOFR4.19%；HY/IG利差3.55/0.96%</td>
+<td>缺新交易日資料，不支持或排除當下信用壓力</td>
+</tr>
+<tr>
+<td>Fiscal</td>
+<td>2/5/7年期183bn預告</td>
+<td>尚未標售，不能先認定尾差不佳</td>
+</tr>
+<tr>
+<td>China / Japan</td>
+<td>中國11月工業利潤增速放緩；日本工業生產弱反彈</td>
+<td>地域分化，非同步衰退</td>
+</tr>
+<tr>
+<td>Trade / Tech</td>
+<td>休兵延長與晶片管制方向並存；HBM4E量產</td>
+<td>一般關稅與高階晶片合規分開評估</td>
+</tr>
+</tbody>
+</table></div>
+<p>12/28 日銀公布 12/17–18 會議意見摘要：匯率對通膨的重要性上升，各委員對後續調整節奏有所不同。日本工業生產回升幅度低於預期，零售同比降速；但訂單積壓與AI需求仍為緩衝。不將日圓小幅貶值判定為套利平倉。</p>
+<p>萬科 22MTN005 到期本金約人民幣22.1802億元，寬限延期已知；實際付款狀態 UNKNOWN，未確認違約或信用傳染。與股市科技溢價分開識別。</p>
+<h2 id="section-跨資產確認-cross-asset-confirmation">跨資產確認（CROSS-ASSET CONFIRMATION）</h2>
+<p>表中 Investing 顯示 20:xx，未提供明確時區；僅以本輪讀取的亞洲盤指示價對比相同來源前值，非同步收盤。日內現貨、期貨與CFD標清，官方12/24與12/23結算並非當前成交。</p>
+<div class="table-scroll wide-content"><table>
+<thead>
+<tr>
+<th>資產</th>
+<th>前值／最新</th>
+<th>原始變化</th>
+<th>解讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>UST 2Y</td>
+<td><span class="state-transition"><span class="state-prior">4.858</span><span class="transition-arrow">→</span><span class="state-current">4.838%</span></span></td>
+<td><span class="direction direction-down">↓ 下降</span>2.0bp</td>
+<td>名目短端回落</td>
+</tr>
+<tr>
+<td>UST 10Y</td>
+<td><span class="state-transition"><span class="state-prior">5.032</span><span class="transition-arrow">→</span><span class="state-current">5.005%</span></span></td>
+<td><span class="direction direction-down">↓ 下降</span>2.7bp</td>
+<td>非利率急升</td>
+</tr>
+<tr>
+<td>UST 30Y</td>
+<td><span class="state-transition"><span class="state-prior">5.436</span><span class="transition-arrow">→</span><span class="state-current">5.406%</span></span></td>
+<td><span class="direction direction-down">↓ 下降</span>3.0bp</td>
+<td>長端亦低</td>
+</tr>
+<tr>
+<td>2s10s / Real Yield</td>
+<td>約17.4→16.7bp；10Y real 2.86%（12/22）</td>
+<td><span class="direction direction-down">↓ 下降</span>0.7bp；即時實質息未知</td>
+<td>不確定期限溢酬（Term Premium）</td>
+</tr>
+<tr>
+<td>10Y breakeven</td>
+<td>2.17→2.17%（12/24）</td>
+<td><span class="direction direction-flat">→ 持平</span></td>
+<td>無新即時確認</td>
+</tr>
+<tr>
+<td>DXY / EURUSD</td>
+<td>106.18(+0.11%) / 1.0702(+0.02%)</td>
+<td>小幅不一</td>
+<td>非全面美元飆升</td>
+</tr>
+<tr>
+<td>USDJPY / USDTWD</td>
+<td>162.12(+0.12%) / 33.050(+0.16%)</td>
+<td><span class="direction direction-up">↑ 上升</span></td>
+<td>台幣相對正式33.043近乎平</td>
+</tr>
+<tr>
+<td>黃金期貨</td>
+<td>3,634.55美元 -0.33%</td>
+<td><span class="direction direction-down">↓ 下降</span></td>
+<td>無避險金價同步上升</td>
+</tr>
+<tr>
+<td>E-mini S&amp;P / NQ / Dow</td>
+<td>7,465.75 / 28,022 / 50,819</td>
+<td>-0.38/-0.89/-0.12%</td>
+<td>科技相對弱</td>
+</tr>
+<tr>
+<td>現貨 SPX / Nasdaq / SOX</td>
+<td>7430.93 / 25187.15 / 9743.25</td>
+<td>12/24 +0.71/+0.63/-0.90%</td>
+<td>SOX相對弱；尚未復市</td>
+</tr>
+<tr>
+<td>HY / IG OAS</td>
+<td>3.55 / 0.96%（12/23）</td>
+<td>-3/-1bp</td>
+<td>無即時信用惡化證明</td>
+</tr>
+<tr>
+<td>MOVE / VIX</td>
+<td>MOVE最近參考82.73（本輪即時不可得）；VIX14.82（假日標籤）</td>
+<td>UNKNOWN</td>
+<td>未做為新風險確認</td>
+</tr>
+<tr>
+<td>日經 / KOSPI</td>
+<td>59,898.50 / 5,167.20</td>
+<td>-0.58/-1.51%</td>
+<td>韓國更弱</td>
+</tr>
+<tr>
+<td>上證 / 恆生</td>
+<td>3,551.06 / 22,590.00</td>
+<td>-0.19/-0.47%</td>
+<td>香港指示價、復市時點異步</td>
+</tr>
+<tr>
+<td>TAIEX / TPEx</td>
+<td>37,609.23 / 284.9（09:54）</td>
+<td>-1.13%／約-1.83%（前290.22）</td>
+<td>台灣廣度仍弱</td>
+</tr>
+<tr>
+<td>台積電 / 韓記憶體</td>
+<td>2095元／Samsung180700、SK1156000韓元</td>
+<td>-1.18/-1.63/-1.87%</td>
+<td>個股不同時點；非純半導體全類</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="section-能源通膨-energy5-強制更新">能源通膨（ENERGY5）強制更新</h3>
+<div class="table-scroll wide-content"><table>
+<thead>
+<tr>
+<th>Core input</th>
+<th>最新可核／前值</th>
+<th>1D／5D／7D</th>
+<th>20D／區間</th>
+<th>時點及可得性</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>lng_jkm USD/MMBtu</td>
+<td>最新新評價 UNAVAILABLE；12/24可核20.740，前20.935</td>
+<td>-0.93%／-0.91%（12/17）／-0.91%（最近可比）</td>
+<td>20D不可比換月；近換月20.255–21.330；分位不可得</td>
+<td>2月期貨日評價代理；12/25零變動為節日重複，非每小時成交</td>
+</tr>
+<tr>
+<td>gas_ttf EUR/MWh</td>
+<td>64.140／63.840</td>
+<td>+0.47%／-10.54%（12/18）／-6.26%（12/21）</td>
+<td>約-22.7% vs 11/27 83.005；近20交易日代理63.115–88.420</td>
+<td>provider 20:23:13，延遲；前月/連續序列需核換月</td>
+</tr>
+<tr>
+<td>oil_brent USD/bbl</td>
+<td>89.94／90.80</td>
+<td>-0.95%／-0.09%（12/18）／-0.74%（12/21）</td>
+<td>約-5.8%，區間82.61–98.06代理</td>
+<td>20:25:33延遲；cid1184864的合約標籤疑異，明列proxy</td>
+</tr>
+<tr>
+<td>oil_wti USD/bbl</td>
+<td>80.57／80.93</td>
+<td>-0.44%／-0.84%（12/18）／-1.35%（12/21）</td>
+<td>約-3.0%，區間75.62–88.08代理</td>
+<td>20:45:43延遲，cid1186966，非嚴格同步</td>
+</tr>
+<tr>
+<td>eu_gas_storage %</td>
+<td>54.88／54.83，621.46TWh</td>
+<td>+0.05pp／約-0.03pp／-0.82pp</td>
+<td>約-5.22pp，5年平均差-17.5pp；範圍不可得</td>
+<td>GIE gas day 12/27 6AM CEST（原文）；GasAlpha 12/27 23:31 UTC</td>
+</tr>
+</tbody>
+</table></div>
+<p>5D以最近完成可比交易日12/18起算（假日／週日重複欄不做完整交易日）；20D用可檢視的最近歷史序列代理，未核全同合約長歷史，5年價格區間、百分位與z-score皆 UNAVAILABLE。本輪無達價格 MATERIAL 單日或五日門檻，油雙降但未達中度幅度；TTF小升與JKM缺新值，不成立 breadth-confirmed。庫存季節缺口符合既有 MATERIAL 候選，但日增與價格下行對沖，非本小時新惡化。</p>
+<p>挪威12/26實際出口約317mcm/d，前年比-0.8%、五年-3.4%（ENTSO-G/Gassco轉載）。Njord先前5.2mcm/d受影響約為此流量1.64%，預估修復時點待確認，不代替額定產能分母；中東/LNG通道沒有新可核規模。EU七日LNG送出4,250GWh/d vs去年4,054，市場來源相同不算兩個完全獨立庫存證據。</p>
+<p><strong>反證檢查：</strong> 冬季去庫屬季節性；庫存仍低，但短期小幅淨注入、歐洲進口LNG供應增加，需求破壞或替代仍可緩衝。運費偏高、供應復原仍需追蹤；同時點完整期貨曲線（Backwardation/Contango）不可得。10Y通膨預期上個交易日持平，債息回落，小幅油價下降不構成核心通膨已消失。</p>
+<h2 id="section-證據與反向證據-evidence-vs-counter-evidence">證據與反向證據（EVIDENCE VS COUNTER-EVIDENCE）</h2>
+<div class="table-scroll wide-content"><table>
+<thead>
+<tr>
+<th>判斷</th>
+<th>支持</th>
+<th>反證或資料限制</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>復市風險傳導</td>
+<td>台股09:35/09:54廣度弱、韓股及NQ較弱；Reuters與韓媒</td>
+<td>指數收斂跌幅；台官方即時板塊 unavailable</td>
+</tr>
+<tr>
+<td>估值而非資金危機</td>
+<td>殖利率下、美元小幅漲、台幣接近前正式收盤</td>
+<td>即時信用、MOVE、basis、外資流未得</td>
+</tr>
+<tr>
+<td>基本面未轉向</td>
+<td>MOEA訂單、韓出口、SK HBM4E公告</td>
+<td>法案落地可能影響客戶、AI融資壓力</td>
+</tr>
+<tr>
+<td>能源非新衝擊</td>
+<td>TTF微升、油下、庫存日增</td>
+<td>EU季節性缺口大，JKM無新評價</td>
+</tr>
+<tr>
+<td>中國信用壓力局部</td>
+<td>萬科已知寬限與到期，內需放緩</td>
+<td>尚無付款/交叉違約與金融市場傳染確認</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-台灣傳導-taiwan-transmission">台灣傳導（TAIWAN TRANSMISSION）</h2>
+<div class="table-scroll wide-content"><table>
+<thead>
+<tr>
+<th>途徑</th>
+<th>層次與時間</th>
+<th>關鍵驗證</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>估值</td>
+<td>即時；科技風險溢價與大盤廣度</td>
+<td>成交價、SOX vs Taiwan semi、產業相對強度</td>
+</tr>
+<tr>
+<td>外需</td>
+<td>數週至數月；AI訂單、雲商資本支出（CapEx）</td>
+<td>出口/外銷訂單、客戶修訂、產能利用率</td>
+</tr>
+<tr>
+<td>金融條件</td>
+<td>即時／數週；外資流、期貨保護部位</td>
+<td>TWSE三大法人、TAIFEX OI、信用利差</td>
+</tr>
+<tr>
+<td>匯率</td>
+<td>即時；TWD美元換算、進口成本</td>
+<td>官方台幣現貨，區別報價口徑</td>
+</tr>
+<tr>
+<td>日本／中國放大器</td>
+<td>數週至1–3季；日銀、設備合規、內需及替代</td>
+<td>JPY funding與JGB、政策文本、業績指引</td>
+</tr>
+<tr>
+<td>能源</td>
+<td>數週至1–3季；LNG電力、輸入性通膨、科技製造毛利</td>
+<td>LNG合約、台灣電價、進口成本與TWD</td>
+</tr>
+</tbody>
+</table></div>
+<p>台灣 12/24 正式前收佐證：TAIEX +2.06%，外資買超252.99億元，TAIFEX外資淨空99,484口，不同口徑前值不混算。今日尚未收盤，不將股價或期貨盤中動作推斷為外資買賣超。</p>
+<p>12/24 台積電ADR 348.11美元跌0.50%、現股2,120元，按33.043估非同步溢價約8.51%（ADR 1:5）；今日現股更新而ADR尚未開，新的溢價不能當作即時套利信號。現股全類與SOX同步價格仍不可用。</p>
+<p>WSTS/SIA Q3總銷售先前發布517.7bn、季增24.1%；SEMI季設備48.84bn、年增45%（已公布前期指標，無新更新）；MOEA 11月訂單+79.4%、工業生產+29.38%，零售年增0.4%。韓國出口、記憶體現貨與公司產品規格已檢；當期公司訂單與庫存細節、CapEx新增及毛利修訂未確認。</p>
+<h2 id="section-產業-股票敏感度-industry-equity-sensitivity">產業／股票敏感度（INDUSTRY / EQUITY SENSITIVITY）</h2>
+<div class="table-scroll wide-content"><table>
+<thead>
+<tr>
+<th>產業</th>
+<th>短線</th>
+<th>中期確認</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>晶圓代工／先進封裝</td>
+<td>風險溢價與高權值</td>
+<td>合規、實際訂單、產能及前瞻指引（Guidance）</td>
+</tr>
+<tr>
+<td>AI伺服器／網通</td>
+<td>市場估值與中小型股流動性</td>
+<td>雲商CapEx與出貨、毛利率</td>
+</tr>
+<tr>
+<td>記憶體</td>
+<td>韓系股價壓力；HBM規格與現貨不同市場</td>
+<td>產品組合、認證、合約價與庫存</td>
+</tr>
+<tr>
+<td>電力密集／石化</td>
+<td>輸入性能源成本敏感、匯率效應</td>
+<td>原料與售價價差、LNG、台幣及電價</td>
+</tr>
+<tr>
+<td>航運</td>
+<td>運價支撐但燃油、供給與需求有雙向影響</td>
+<td>航線運價與成本，勿直接判定單一股受益</td>
+</tr>
+<tr>
+<td>金融</td>
+<td>風險資產波動、外資部位</td>
+<td>信用利差、存放款及外匯流動性</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-市場週期-vs-基本面週期">市場週期 vs 基本面週期</h2>
+<p><strong>市場週期（Market Cycle）：</strong> 復市價格走弱跨越台灣上市與上櫃，韓國及美科技期貨共同表現，符合政策風險與年底流動性放大。</p>
+<p><strong>基本面週期（Fundamental Cycle）：</strong> 台灣訂單、韓出口、SK量產仍支持AI需求，但不代表2027所有獲利不變。公開證據尚未支持訂單與獲利一致下修，故不得把戰術下跌升格為趨勢反轉。</p>
+<h2 id="section-分類與風險燈號變化-classification-risk-light-delta">分類與風險燈號變化（CLASSIFICATION &amp; RISK LIGHT DELTA）</h2>
+<ul>
+<li>Risk Light：<span class="state-transition"><span class="risk risk-yellow">🟡 YELLOW</span> <span class="transition-arrow">→</span> <span class="risk risk-yellow">🟡 YELLOW</span></span>。</li>
+<li>Classification：既有政策警戒 <span class="direction direction-flat">→ 持平</span> TACTICAL（復市廣度確認）。</li>
+<li>兩項獨立市場指標（台灣廣度、韓國科技與美國科技期貨）支持新增戰術發展，但持續時間短，美元、債息、信用尚未共同指向系統性收縮；不升 ORANGE。</li>
+<li>Regime Shift：NOT CONFIRMED。未達兩家族持續同步與核心基本面反證失效，實際跨幣融資及信用當日數據缺失。</li>
+</ul>
+<h2 id="section-情境矩陣-scenario-matrix">情境矩陣（SCENARIO MATRIX）</h2>
+<div class="table-scroll wide-content"><table>
+<thead>
+<tr>
+<th>情境</th>
+<th>驗證</th>
+<th>台灣含意</th>
+<th>推論</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>基準／戰術重估</td>
+<td>台韓廣度徘徊弱位、信用穩、指數部分修復</td>
+<td>估值高波動、基本面待查</td>
+<td><span class="risk risk-yellow">🟡</span></td>
+</tr>
+<tr>
+<td>壓力擴大</td>
+<td>台灣外資現貨賣超、期貨淨空增加、SOX相對弱且信用走闊</td>
+<td>金融條件與外需同壓</td>
+<td>再評ORANGE，非預告</td>
+</tr>
+<tr>
+<td>修復</td>
+<td>廣度回復、科技相對轉強、台幣穩與信用不擴</td>
+<td>風險溢價收斂</td>
+<td>警報失效，另評燈號</td>
+</tr>
+<tr>
+<td>基本面轉折</td>
+<td>連續訂單下修、雲端CapEx減、庫存上升且跨資產確認</td>
+<td>EPS與估值雙壓</td>
+<td>重新評估TREND_FORMATION／REGIME_SHIFT</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-下一確認條件-next-confirmation">下一確認條件（NEXT CONFIRMATION）</h2>
+<ul>
+<li>即時：11:00 更新台股及TPEx廣度、韓國半導體、日圓及科技期貨；若指數回升但小股不修復，保留市場警報。</li>
+<li>收盤：官方 TWSE 外資現貨、TAIFEX OI、半導體相對與TWD；用同日同口徑，未公布維持 UNKNOWN。</li>
+<li>16:00：國發會11月景氣指標；核對領先信號、修訂及製造/內需分化。</li>
+<li>今夜：美國復市SOX、VIX、MOVE、信用利差、2/5年期標售尾差；再檢驗是估值還是融資衝擊。</li>
+<li>下一份可用能源評價：JKM與TTF同基準、EU庫存及挪威停產實際復原。不能將舊值作新成交。</li>
+</ul>
+<blockquote class="callout">
+<p>若台股與韓股相對弱勢消失、下跌家數大幅收斂，且官方資金流沒有顯示撤出，降低本警報；只有政策落地與經濟／金融證據持續共振才提高燈號。</p>
+</blockquote>
+<h3 id="section-12-家族-21-訊號完整研究留存">12 家族／21 訊號完整研究留存</h3>
+<p>以下為本輪逐一檢查，無新發表的統計按最新正式觀測日期標示，不代表即時資料。價格共識通常不適用，未知數值不冒填。方向為對美股風險資產及整體總體金融環境的邊際影響，台灣另作傳導。</p>
+<ul>
+<li><strong>us_growth_momentum｜Growth｜2/5 中高 <span class="direction direction-flat">→ 持平</span></strong>
+<ul>
+<li>事實／前值、共識、修訂：11月實質PCE <span class="state-transition"><span class="state-prior">-0.1</span><span class="transition-arrow"><span class="direction direction-flat">→ 持平</span></span><span class="state-current">+0.3%</span></span> MoM；Q3 GDP第三估4.3%年化，Q2 2.2%；共識未核、修訂依BEA。 未列共識／修訂項記 UNKNOWN（市場報價不適用）。</li>
+<li>變化率、持續性、廣度與市場反應：月增回升0.4pp；GDP強、住宅與資本財偏弱，非全面放緩；美期跌但債息下。</li>
+<li>機制、跨資產及台灣傳導：消費支撐營收，折現率仍高；台灣出口即時估值與1–3季外需。</li>
+<li>證據／反證：BEA PCE/GDP；住宅新屋562k vs632k、核心資本財訂單-1.5%為反證（前次公布）。</li>
+<li>下一確認／失效：本週Dallas Fed、下輪消費/訂單；若消費轉負且信用擴張轉弱，否決韌性。</li>
+</ul>
+</li>
+<li><strong>us_inflation_momentum｜Inflation｜2/5 高 <span class="direction direction-improving">↗ 改善</span>（月度）</strong>
+<ul>
+<li>事實／前值、共識、修訂：PCE <span class="state-transition"><span class="state-prior">headline 0.3</span><span class="transition-arrow"><span class="direction direction-flat">→ 持平</span></span><span class="state-current">0.1%</span></span> MoM；core 0.3→0.2%，同比3.4%；CPI 11月3.7% YoY，前值/共識未完整核。 未列共識／修訂項記 UNKNOWN（市場報價不適用）。</li>
+<li>變化率、持續性、廣度與市場反應：核心月增-0.1pp；11月一個月，年率仍偏高，breakeven 2.17→2.17。</li>
+<li>機制、跨資產及台灣傳導：緩和再升息壓力但水平仍高；台科技估值/電力成本數週。</li>
+<li>證據／反證：BEA/BLS；Fed升息、核心同比仍高為反證。</li>
+<li>下一確認／失效：下次核心PCE與breakeven；核心再加速且政策定價上行即否決。</li>
+</ul>
+</li>
+<li><strong>labor_market_cooling｜Labor｜2/5 高 <span class="direction direction-flat">→ 持平</span></strong>
+<ul>
+<li>事實／前值、共識、修訂：12/19初領181k→181k（DOL原表未修）；4週187→184.5k，續領1671→1652k（前值1683修訂）。共識未核。 未列共識／修訂項記 UNKNOWN（市場報價不適用）。</li>
+<li>變化率、持續性、廣度與市場反應：初領持平；續領-19k，僅週度；未見失業索賠擴散。</li>
+<li>機制、跨資產及台灣傳導：工資壓力可能持續但就業支撐需求；台外需數週至數月。</li>
+<li>證據／反證：DOL 12/23；月度就業與薪資尚未更新，不能由單週推全面趨勢。</li>
+<li>下一確認／失效：下週初領、失業率/薪資；若四週連升與續領同步上行，否決。</li>
+</ul>
+</li>
+<li><strong>fed_policy_tightening｜Fed / Monetary Policy｜3/5 高 <span class="direction direction-flat">→ 持平</span></strong>
+<ul>
+<li>事實／前值、共識、修訂：12/9政策3.75–4.00→4.00–4.25%；+25bp，12/28無新決議；下次會議概率未取得可靠即時值。 未列共識／修訂項記 UNKNOWN（市場報價不適用）。</li>
+<li>變化率、持續性、廣度與市場反應：升息已知、今晨2Y下2bp；週內紀要預期非事實。</li>
+<li>機制、跨資產及台灣傳導：高政策利率壓長久期股；台估值即時；利差資金流數週。</li>
+<li>證據／反證：FOMC、BEA；核心月度降速與2Y回落反證再升息定價尚未擴張。</li>
+<li>下一確認／失效：12/29–30紀要、Fed funds futures；若政策轉鴿且核心通膨續降，否決新增鷹派。</li>
+</ul>
+</li>
+<li><strong>rates_shock｜Rates / Term Premium｜2/5 中 <span class="direction direction-improving">↗ 改善</span>（名目息）</strong>
+<ul>
+<li>事實／前值、共識、修訂：2Y 4.858→4.838，10Y5.032→5.005，30Y5.436→5.406%；2s10s 17.4→16.7bp（不同時間）；即時實質息不可得。 未列共識／修訂項記 UNKNOWN（市場報價不適用）。</li>
+<li>變化率、持續性、廣度與市場反應：-2/-2.7/-3bp；非升息衝擊，短時段避險買債。</li>
+<li>機制、跨資產及台灣傳導：估值折現率邊際舒緩但股票仍弱；台股即時。</li>
+<li>證據／反證：Investing/FRED；實質息仍2.86%（12/22），期限溢酬當期未核。</li>
+<li>下一確認／失效：美國復市實質息、ACM期限溢酬；若長端與實質息同步大升否決。</li>
+</ul>
+</li>
+<li><strong>gold_treasury_divergence｜Rates / Term Premium｜1/5 中 <span class="direction direction-flat">→ 持平</span></strong>
+<ul>
+<li>事實／前值、共識、修訂：黃金期貨3646.70→3634.55美元，-0.33%，10Y約-2.7bp；共識不適用。 未列共識／修訂項記 UNKNOWN（市場報價不適用）。</li>
+<li>變化率、持續性、廣度與市場反應：黃金與殖利率雙降，美元略漲；無避險黃金買盤廣度證明。</li>
+<li>機制、跨資產及台灣傳導：美元或年底調倉可壓金價；不能推貨幣信任崩潰；台風險溢酬即時。</li>
+<li>證據／反證：Investing；美國現貨未開、美元小升，異步報價。</li>
+<li>下一確認／失效：同步金價、美元、實質息；若黃金與殖利率長時間同步升且美元走弱，重新評估。</li>
+</ul>
+</li>
+<li><strong>usd_liquidity｜Liquidity / Market Plumbing｜2/5 中 <span class="direction direction-flat">→ 持平</span></strong>
+<ul>
+<li>事實／前值、共識、修訂：SOFR4.17→4.19%（12/23），準備金2992.295→2995.713bn（12/16）；EFFR4.14%上次觀測，當期未核。 未列共識／修訂項記 UNKNOWN（市場報價不適用）。</li>
+<li>變化率、持續性、廣度與市場反應：SOFR+2bp；準備金+3.418bn，非同日；未見可確認結構壓力。</li>
+<li>機制、跨資產及台灣傳導：年底資產負債表約束可影響套利與風險資產；台資金面即時。</li>
+<li>證據／反證：NY Fed/FRED H4.1；repo分布、SRF/RRP實時資料尚未取到。</li>
+<li>下一確認／失效：12/28美國貨幣市場與SRF；若SOFR-EFFR、跨幣basis同步走闊否決。</li>
+</ul>
+</li>
+<li><strong>credit_cycle｜Credit / Bank Credit｜3/5 中 <span class="direction direction-flat">→ 持平</span></strong>
+<ul>
+<li>事實／前值、共識、修訂：HY OAS3.58→3.55%（12/23）、IG0.97→0.96%；12/17 HY3.71%，Vanke到期尚無付款證據。 未列共識／修訂項記 UNKNOWN（市場報價不適用）。</li>
+<li>變化率、持續性、廣度與市場反應：利差-3/-1bp且滯後；中國單一地產風險未證跨市場傳染。</li>
+<li>機制、跨資產及台灣傳導：融資成本及資本支出；台AI融資風險數月。</li>
+<li>證據／反證：FRED ICE；風險股下跌與地產續期為反證，暫不當信用危機。</li>
+<li>下一確認／失效：新OAS與企業發債、萬科披露；若HY/IG走闊且金融股弱，否決。</li>
+</ul>
+</li>
+<li><strong>bank_credit_tightening｜Credit / Bank Credit｜2/5 中低 <span class="direction direction-flat">→ 持平</span></strong>
+<ul>
+<li>事實／前值、共識、修訂：總貸款及租賃14319.5→14344.5bn（12/9），C&amp;I月11月3018.556bn；最新SLOOS於本輪未核。 未列共識／修訂項記 UNKNOWN（市場報價不適用）。</li>
+<li>變化率、持續性、廣度與市場反應：總貸款+25bn（約0.17%）；存量非準入標準；更新滯後。</li>
+<li>機制、跨資產及台灣傳導：銀行貸款收縮才會影響企業訂單；台金融條件1–3季。</li>
+<li>證據／反證：Fed H8/FRED；銀行放款標準、拒貸率未知，不能認證放鬆。</li>
+<li>下一確認／失效：新H8/SLOOS；若貸款與放款意願轉弱，否決。</li>
+</ul>
+</li>
+<li><strong>treasury_supply_stress｜Fiscal / Treasury Supply｜2/5 中 <span class="direction direction-flat">→ 持平</span></strong>
+<ul>
+<li>事實／前值、共識、修訂：12/28預告2Y69bn、5Y70bn、12/29 7Y44bn；前零售標售與實際尾差未更新。 未列共識／修訂項記 UNKNOWN（市場報價不適用）。</li>
+<li>變化率、持續性、廣度與市場反應：合計183bn預定供給，未成交；長息今日下降。</li>
+<li>機制、跨資產及台灣傳導：年底券商資產負債表壓力可能放大標售尾差；台估值/匯率即時。</li>
+<li>證據／反證：Treasury季度再融資、標售日程；收益率下降是反證。</li>
+<li>下一確認／失效：今夜標售bid-to-cover/indirect/tail；若兩次尾差大且MOVE升，重新判定。</li>
+</ul>
+</li>
+<li><strong>fx_funding_stress｜FX / Global Dollar｜2/5 中 <span class="direction direction-flat">→ 持平</span></strong>
+<ul>
+<li>事實／前值、共識、修訂：DXY106.06→106.18，USDJPY161.93→162.12，EURUSD1.0700→1.0702，USDTWD32.999→33.050；官方台幣12/24收33.043。 未列共識／修訂項記 UNKNOWN（市場報價不適用）。</li>
+<li>變化率、持續性、廣度與市場反應：美元+0.11%，日圓小貶、台幣指示+0.16%；相對正式收盤約+0.02%。</li>
+<li>機制、跨資產及台灣傳導：小幅美元壓力非美元融資缺口；台進口成本即時，出口換算數月。</li>
+<li>證據／反證：Investing、Reuters；美債息降且basis/換匯點未知。</li>
+<li>下一確認／失效：銀行間台幣收盤、JPY basis及美元資金；若美元與SOFR/basis一起惡化，否決。</li>
+</ul>
+</li>
+<li><strong>energy_inflation｜Commodities / Inflation Chain｜3/5 中 <span class="direction direction-flat">→ 持平</span></strong>
+<ul>
+<li>事實／前值、共識、修訂：JKM新值UNAVAILABLE，12/24 20.740；TTF64.140 vs63.840、Brent89.94 vs90.80、WTI80.57 vs80.93；EU54.88% vs54.83%。 未列共識／修訂項記 UNKNOWN（市場報價不適用）。</li>
+<li>變化率、持續性、廣度與市場反應：TTF+0.47%、油-0.95/-0.44%；EU低五年均值17.5pp但日增0.05pp。價格門檻未達，季節缺口既存。</li>
+<li>機制、跨資產及台灣傳導：供給風險仍高；headline/Breakeven未新增共振；台LNG/電力與TWD數週，成本1–3季。</li>
+<li>證據／反證：GIE、GasAlpha、Investing、ENTSOG/Gassco代理；需求轉弱及LNG流入、油跌為反證。</li>
+<li>下一確認／失效：新JKM同契約assessment、TTF、庫存與航運流量；若價量供給多項共振重新判定。</li>
+</ul>
+</li>
+<li><strong>global_trade_cycle｜Global Trade / Supply Chain｜3/5 中 <span class="direction direction-flat">→ 持平</span></strong>
+<ul>
+<li>事實／前值、共識、修訂：SCFI3812.91→3881.20(+1.79%)，CCFI1889.10→1960.81(+3.8%)，休兵延至2027/7/10，晶片法案待法律程序。 未列共識／修訂項記 UNKNOWN（市場報價不適用）。</li>
+<li>變化率、持續性、廣度與市場反應：運價升第五週，分航線不一致；亞洲科技股弱，美國關稅休兵反向。</li>
+<li>機制、跨資產及台灣傳導：運費成本與合規溢價；台外需/供應鏈數月。</li>
+<li>證據／反證：上海航交所、大陸貿易休兵及法案Reuters；未見新訂單取消。</li>
+<li>下一確認／失效：實際簽署/成法、BIS執行及SCFI航線；若跨產業訂單及物流轉弱確認。</li>
+</ul>
+</li>
+<li><strong>china_cycle｜China / Asia / Taiwan Cycle｜3/5 中 <span class="direction direction-flat">→ 持平</span></strong>
+<ul>
+<li>事實／前值、共識、修訂：11月工業獲利月同比20.1→4.9%，1–11月16.0→14.8%；電子+103.1%，Vanke本金22.1802億元到期、寬限30工作日；付款UNKNOWN。 未列共識／修訂項記 UNKNOWN（市場報價不適用）。</li>
+<li>變化率、持續性、廣度與市場反應：利潤增速-15.2pp，分化；上證早盤-0.19%、恆生-0.47%（不同時點）。</li>
+<li>機制、跨資產及台灣傳導：內需弱與本地替代風險；台舊經濟外需/中國放大器數月。</li>
+<li>證據／反證：NBS/Reuters、Vanke公告摘要；電子獲利強、寬限期限反證即時違約。</li>
+<li>下一確認／失效：Vanke付款/信用利差及中國PMI；若付款失敗且市場傳染，重新評估。</li>
+</ul>
+</li>
+<li><strong>japan_cycle｜China / Asia / Taiwan Cycle｜3/5 中 <span class="direction direction-flat">→ 持平</span></strong>
+<ul>
+<li>事實／前值、共識、修訂：11月IP -1.4%修訂→+0.2% MoM（共識+1.2%，差-1pp；初值-1.6%）；零售3.7→2.2% YoY。 未列共識／修訂項記 UNKNOWN（市場報價不適用）。</li>
+<li>變化率、持續性、廣度與市場反應：IP弱反彈，零售轉慢；日經-0.58%/JPY貶0.12%，不是已確認carry unwind。</li>
+<li>機制、跨資產及台灣傳導：日銀續緊與消費放緩拉扯；台半導體設備/匯率數週至數月。</li>
+<li>證據／反證：BOJ意見摘要、Reuters、日本零售官方日曆；訂單積壓/AI需求緩衝。</li>
+<li>下一確認／失效：JGB、JPY、薪資/消費；若日圓急升且跨市場去槓桿，重評。</li>
+</ul>
+</li>
+<li><strong>asia_export_cycle｜China / Asia / Taiwan Cycle｜2/5 高 <span class="direction direction-improving">↗ 改善</span>（已公布）</strong>
+<ul>
+<li>事實／前值、共識、修訂：韓12月前20天出口78.86bn +83.5% YoY，半導體39.28bn +237.3%；台11月外銷訂單130.98bn vs123.82。 未列共識／修訂項記 UNKNOWN（市場報價不適用）。</li>
+<li>變化率、持續性、廣度與市場反應：韓國日均+95.4%，台月+5.8%；高度集中AI，首20天不是全月。</li>
+<li>機制、跨資產及台灣傳導：AI量價需求支撐EPS，政策風險可滯後；台1–3季。</li>
+<li>證據／反證：韓海關 via Yonhap/AJP、MOEA；中國非科技弱、韓股跌反證價格與基本面同步。</li>
+<li>下一確認／失效：韓12月全月、台12月出口訂單；增速與電子以外同轉弱則否決。</li>
+</ul>
+</li>
+<li><strong>semiconductor_relative_weakness｜China / Asia / Taiwan Cycle｜4/5 中高 <span class="direction direction-worsening">↘ 惡化</span> TACTICAL TRIGGERED</strong>
+<ul>
+<li>事實／前值、共識、修訂：SOX12/24 -0.90%相對SPX +0.71%差-1.61pp；今Samsung -1.63%、SK -1.87%、KOSPI -1.51%；NQ -0.89% vs ES -0.38%。 未列共識／修訂項記 UNKNOWN（市場報價不適用）。</li>
+<li>變化率、持續性、廣度與市場反應：美上次交易、韓台復市多點確認，短1小時；TAIEX 9:35 -2.15%、9:54 -1.13%，台灣半導體全類指數同時點不可得。</li>
+<li>機制、跨資產及台灣傳導：政策溢價/資金減倉而非折現率升高；台科技估值即時，若限制實施則訂單1–3季。</li>
+<li>證據／反證：Reuters/Chosunbiz/Investing/HiStock/鉅亨；台灣外銷、HBM量產、股指反彈反證全面基本面轉折。</li>
+<li>下一確認／失效：台灣收盤breadth/外資/OI、SOX復市；廣度修復、科技相對回升即否決續弱。</li>
+</ul>
+</li>
+<li><strong>ai_fundamental_cycle｜China / Asia / Taiwan Cycle｜3/5 中 <span class="direction direction-flat">→ 持平</span></strong>
+<ul>
+<li>事實／前值、共識、修訂：11月台訂單130.98bn新高；TSMC Q3 Revenue46.72bn/Gross Margin66.4%，Q4 guidance52.3–54.3bn；無新公司減單確認。 未列共識／修訂項記 UNKNOWN（市場報價不適用）。</li>
+<li>變化率、持續性、廣度與市場反應：訂單+5.8% MoM，晶片股跌但不等於EPS下修；CapEx新增/雲商實際訂單未核。</li>
+<li>機制、跨資產及台灣傳導：AI投資支撐先進製程與伺服器；估值收縮可先於獲利；台外需1–3季。</li>
+<li>證據／反證：MOEA、TSMC上季指引、SK官方；SB Energy IPO延後/融資風險為反證，非新實際取消。</li>
+<li>下一確認／失效：大廠財報與2027 CapEx/新增訂單、BIS執行；若營收/指引轉弱同確認。</li>
+</ul>
+</li>
+<li><strong>memory_cycle｜China / Asia / Taiwan Cycle｜3/5 中 <span class="direction direction-flat">→ 持平</span></strong>
+<ul>
+<li>事實／前值、共識、修訂：DDR5 spot49.167(-0.67%)、DDR4 64.875(-0.95%) 12/24 18:10；SK8-high HBM4E 12/27宣布量產；新spot/contract UNAVAILABLE。 未列共識／修訂項記 UNKNOWN（市場報價不適用）。</li>
+<li>變化率、持續性、廣度與市場反應：現貨小跌、HBM規格升級，市場韓記憶體股下跌；現貨不等同HBM合約。</li>
+<li>機制、跨資產及台灣傳導：競爭與產品組合影響毛利，供需轉折未知；台DRAM/封裝數月。</li>
+<li>證據／反證：DRAMeXchange、SK newsroom、Reuters；HBM量產反證直接週期崩落，無出貨量。</li>
+<li>下一確認／失效：本日spot、合約價與客戶認證/庫存；合約和出貨同步轉弱才重評。</li>
+</ul>
+</li>
+<li><strong>taiwan_foreign_flow｜China / Asia / Taiwan Cycle｜3/5 中 <span class="direction direction-worsening">↘ 惡化</span>（廣度代理；實際Flow待核）</strong>
+<ul>
+<li>事實／前值、共識、修訂：12/24外資現貨+252.99億元，期貨淨空-99,484口；12/28未公布。9:54上市跌73.2%、上櫃66.7%，USD/TWD33.050指示。 未列共識／修訂項記 UNKNOWN（市場報價不適用）。</li>
+<li>變化率、持續性、廣度與市場反應：廣度由9:08偏混合至9:35上市75.9%下跌，9:54仍73.2%；現貨/期貨資金流未知。</li>
+<li>機制、跨資產及台灣傳導：股價脆弱不等於外資已賣；台估值與金融條件即時。</li>
+<li>證據／反證：HiStock/鉅亨、12/24 TWSE/TAIFEX舊資料；台幣接近正式前收且先前外資買超。</li>
+<li>下一確認／失效：收盤官方外資、TAIFEX分口徑OI與台幣；若外資買進、廣度回升則弱化。</li>
+</ul>
+</li>
+<li><strong>taiwan_leading_cycle｜China / Asia / Taiwan Cycle｜3/5 中 <span class="direction direction-flat">→ 持平</span></strong>
+<ul>
+<li>事實／前值、共識、修訂：MOEA11月工業生產+29.38% YoY、製造+31.42%，零售+0.4 vs+5.2%；NDC 10月40（前41），領先指標104.64(+0.4%)；11月待16:00。 未列共識／修訂項記 UNKNOWN（市場報價不適用）。</li>
+<li>變化率、持續性、廣度與市場反應：製造與內需分歧；市場下跌未見新景氣數據下修。</li>
+<li>機制、跨資產及台灣傳導：出口強但內需弱；政策風險影響估值先於基本面；台1–3季。</li>
+<li>證據／反證：MOEA、NDC日曆；出口訂單強、零售疲弱；新正式燈號不可得。</li>
+<li>下一確認／失效：今日16:00 NDC景氣指標，台12月營收/訂單；若領先與新訂單連續下降確認。</li>
+</ul>
+</li>
+</ul>
+<h2 id="section-source-audit">SOURCE AUDIT</h2>
+<h3 id="section-原始-官方資料">原始／官方資料</h3>
+<ul>
+<li>TWSE 官方 12/28 盤中首頁未提供文字即時價，MIS介面本輪不可讀（非認定停市）。<a href="https://www.twse.com.tw/en/" rel="noopener noreferrer" target="_blank">TWSE market</a>；<a href="https://wwwc.twse.com.tw/en/indices/taiex/mi-5min-hist.html" rel="noopener noreferrer" target="_blank">TAIEX 12月歷史</a>；<a href="https://www.taifex.com.tw/enl/eng3/largeTraderFutQry?menuid1=03" rel="noopener noreferrer" target="_blank">TAIFEX 12/24 大額交易人</a>。今日正式資金流尚未公布。</li>
+<li><a href="https://www.moea.gov.tw/mns/populace/news/News.aspx?kind=1&amp;menu_id=40&amp;news_id=124900" rel="noopener noreferrer" target="_blank">MOEA 11月外銷訂單 12/22 16:00</a>；<a href="https://www.moea.gov.tw/MNS/english/news/News.aspx?kind=6&amp;menu_id=176&amp;news_id=124902" rel="noopener noreferrer" target="_blank">英文版</a>。<a href="https://www.moea.gov.tw/mns/dos_e/content/Content.aspx?menu_id=6747&amp;sub_menu_id=21035" rel="noopener noreferrer" target="_blank">MOEA發布日程</a>。工業生產/零售採12/23公開數字。</li>
+<li><a href="https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026" rel="noopener noreferrer" target="_blank">BEA PCE 12/23</a>；<a href="https://www.bea.gov/sites/default/files/2026-12/gdp3q26-3rd.pdf#page=3" rel="noopener noreferrer" target="_blank">BEA Q3 GDP第三估PDF</a>，網頁直開不通但搜尋官方摘要；<a href="https://www.dol.gov/ui/data.pdf" rel="noopener noreferrer" target="_blank">DOL 12/23</a> 初領181k對前週181k原表，續領有修訂；<a href="https://www.bls.gov/news.release/cpi.htm" rel="noopener noreferrer" target="_blank">BLS CPI</a>。</li>
+<li><a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm" rel="noopener noreferrer" target="_blank">Fed 12/9</a>；<a href="https://www.federalreserve.gov/newsevents/2026-december.htm" rel="noopener noreferrer" target="_blank">Fed 12月日曆</a>；<a href="https://www.federalreserve.gov/releases/h8/current/" rel="noopener noreferrer" target="_blank">H8 12/18</a>；<a href="https://www.federalreserve.gov/releases/h41/current/" rel="noopener noreferrer" target="_blank">H4.1 12/17</a>；<a href="https://home.treasury.gov/news/press-releases/sb0678" rel="noopener noreferrer" target="_blank">Treasury季度再融資</a>；<a href="https://www.treasurydirect.gov/auctions/auction-announcements/" rel="noopener noreferrer" target="_blank">標售公告</a>。</li>
+<li>FRED <a href="https://fred.stlouisfed.org/series/DFII10" rel="noopener noreferrer" target="_blank">Real Yield</a>、<a href="https://fred.stlouisfed.org/series/T10YIE" rel="noopener noreferrer" target="_blank">breakeven</a>、<a href="https://fred.stlouisfed.org/series/BAMLH0A0HYM2" rel="noopener noreferrer" target="_blank">HY</a>、<a href="https://fred.stlouisfed.org/series/BAMLC0A0CM" rel="noopener noreferrer" target="_blank">IG</a>、<a href="https://fred.stlouisfed.org/series/SOFR" rel="noopener noreferrer" target="_blank">SOFR</a>、<a href="https://fred.stlouisfed.org/series/WRESBAL" rel="noopener noreferrer" target="_blank">reserves</a>、<a href="https://fred.stlouisfed.org/series/TOTLL" rel="noopener noreferrer" target="_blank">bank loans</a>、<a href="https://fred.stlouisfed.org/series/BUSLOANS" rel="noopener noreferrer" target="_blank">C&amp;I monthly</a>。最新觀測12/9–24時點不同，不當作本輪即時。</li>
+<li><a href="https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf#page=1" rel="noopener noreferrer" target="_blank">BOJ 12/28 Summary of Opinions</a>；<a href="https://www.e-stat.go.jp/release-calendar/detail/00550300/202612280850" rel="noopener noreferrer" target="_blank">Japan release calendar</a>；<a href="https://news.skhynix.com/en/mass-production-hbm4e/" rel="noopener noreferrer" target="_blank">SK HBM4E 官方</a>。</li>
+<li><a href="https://www.sse.net.cn/index/singleIndex?indexType=scfi" rel="noopener noreferrer" target="_blank">SCFI</a>，<a href="https://en.sse.net.cn/indices/ccfinew.jsp" rel="noopener noreferrer" target="_blank">CCFI</a> 12/25；<a href="https://www.gie.eu/" rel="noopener noreferrer" target="_blank">GIE AGSI+</a> 12/27；<a href="https://gasalpha.com/eu-storage" rel="noopener noreferrer" target="_blank">GasAlpha EU storage</a> 二次呈現相同庫存源。</li>
+<li><a href="https://www.govinfo.gov/content/pkg/CCAL-119hcal-2026-12-24/html/CCAL-119hcal-2026-12-24-pt13.htm" rel="noopener noreferrer" target="_blank">美國國會12/24 calendar</a>；正式成法、生效及BIS施行規則未核。</li>
+</ul>
+<h3 id="section-盤中與獨立證據">盤中與獨立證據</h3>
+<ul>
+<li><a href="https://histock.tw/tw?_rsc=5MFF2CoyREU1WpZC" rel="noopener noreferrer" target="_blank">HiStock 09:35 報價</a> 37,222.68／上市下跌75.9%；<a href="https://histock.tw/tw" rel="noopener noreferrer" target="_blank">HiStock 09:54 更新</a> 37,609.23／73.2%。兩時點同供應者，不算兩個獨立來源。</li>
+<li><a href="https://uanalyze.com.tw/articles/9779565294" rel="noopener noreferrer" target="_blank">UAnalyze 09:03</a> 09:02約37,985；<a href="https://news.ttv.com.tw/news/11512280000300W" rel="noopener noreferrer" target="_blank">台視早盤</a> 開盤與震盪；<a href="https://www.cnyes.com/twstock/2330" rel="noopener noreferrer" target="_blank">鉅亨台積電</a>；<a href="https://www.investing.com/indices/taiwan-weighted" rel="noopener noreferrer" target="_blank">Investing TAIEX</a> 延遲早段37,806.94；不同時刻，非數字衝突或第二來源精確證實盤中廣度。</li>
+<li><a href="https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/" rel="noopener noreferrer" target="_blank">Reuters亞洲市場 12/28 01:04 UTC</a>；<a href="https://biz.chosun.com/en/en-finance/2026/12/28/UIGHL637XJGMZHJYJATDOMFSYU/" rel="noopener noreferrer" target="_blank">ChosunBiz韓股09:06當地</a>；<a href="https://www.news1.kr/en/economy/1000024251" rel="noopener noreferrer" target="_blank">韓國News1晶片株</a>；<a href="https://www.reuters.com/markets/europe/euro-set-worst-year-since-2015-yen-intervention-watch-2026-12-28/" rel="noopener noreferrer" target="_blank">Reuters匯市01:51 UTC</a>。</li>
+<li><a href="https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/" rel="noopener noreferrer" target="_blank">Reuters法案12/27</a>；<a href="https://www.axios.com/2026/12/27/trump-chip-exports-china-bill" rel="noopener noreferrer" target="_blank">Axios</a>；<a href="https://www.reuters.com/business/boj-debated-inflationary-impact-weak-yen-december-meeting-summary-shows-2026-12-28/" rel="noopener noreferrer" target="_blank">Reuters BOJ</a>；<a href="https://www.reuters.com/markets/asia/japan-november-factory-output-edges-up-02-month-on-month-2026-12-28/" rel="noopener noreferrer" target="_blank">Reuters Japan IP</a>。</li>
+<li><a href="https://www.reuters.com/markets/asia/chinas-industrial-profits-rise-148-january-november-2026-12-27/" rel="noopener noreferrer" target="_blank">Reuters中國工業利潤12/27</a>；<a href="https://www.marketscreener.com/news/china-vanke-co-ltd-approves-grace-period-extension-for-rmb-2-218-02-million-medium-term-notes-wit-ce7959dbd881fe25" rel="noopener noreferrer" target="_blank">萬科寬限本金公告摘要</a>；<a href="https://en.yna.co.kr/view/AEN20261221001851320" rel="noopener noreferrer" target="_blank">韓國海關經Yonhap</a>；<a href="https://www.ajupress.com/view/20261221094302354" rel="noopener noreferrer" target="_blank">AJP韓國晶片出口</a>。</li>
+<li><a href="https://www.dramexchange.com/" rel="noopener noreferrer" target="_blank">DRAMeXchange</a> 12/24; <a href="https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/" rel="noopener noreferrer" target="_blank">Reuters SK HBM4E</a>；WSTS/SEMI仍用已公布季度觀測，未取得新值；最新公司全體訂單、合約記憶體價/AI GPU出貨量不公開。</li>
+<li>市場指示價 Investing：<a href="https://www.investing.com/rates-bonds/u.s.-2-year-bond-yield" rel="noopener noreferrer" target="_blank">US2Y</a> <a href="https://www.investing.com/rates-bonds/u.s.-10-year-bond-yield" rel="noopener noreferrer" target="_blank">US10Y</a> <a href="https://www.investing.com/rates-bonds/u.s.-30-year-bond-yield" rel="noopener noreferrer" target="_blank">US30Y</a> <a href="https://www.investing.com/indices/us-spx-500-futures" rel="noopener noreferrer" target="_blank">ES</a> <a href="https://www.investing.com/indices/nq-100-futures" rel="noopener noreferrer" target="_blank">NQ</a> <a href="https://www.investing.com/indices/us-30-futures" rel="noopener noreferrer" target="_blank">Dow futures</a> <a href="https://www.investing.com/indices/phlx-semiconductor" rel="noopener noreferrer" target="_blank">SOX</a> <a href="https://www.investing.com/indices/volatility-s-p-500" rel="noopener noreferrer" target="_blank">VIX</a> <a href="https://www.investing.com/indices/ice-bofaml-move" rel="noopener noreferrer" target="_blank">MOVE</a> <a href="https://www.investing.com/indices/usdollar" rel="noopener noreferrer" target="_blank">DXY</a> <a href="https://www.investing.com/currencies/usd-jpy" rel="noopener noreferrer" target="_blank">JPY</a> <a href="https://www.investing.com/currencies/eur-usd" rel="noopener noreferrer" target="_blank">EUR</a> <a href="https://www.investing.com/currencies/usd-twd" rel="noopener noreferrer" target="_blank">TWD</a> <a href="https://www.investing.com/commodities/gold" rel="noopener noreferrer" target="_blank">Gold</a>。</li>
+<li>亞洲：<a href="https://www.investing.com/indices/kospi" rel="noopener noreferrer" target="_blank">KOSPI</a> <a href="https://www.investing.com/indices/japan-ni225" rel="noopener noreferrer" target="_blank">Nikkei</a> <a href="https://www.investing.com/indices/shanghai-composite" rel="noopener noreferrer" target="_blank">Shanghai</a> <a href="https://www.investing.com/indices/hang-sen-40" rel="noopener noreferrer" target="_blank">Hang Seng</a> <a href="https://www.investing.com/equities/samsung-electronics-co-ltd" rel="noopener noreferrer" target="_blank">Samsung</a> <a href="https://www.investing.com/equities/sk-hynix-inc" rel="noopener noreferrer" target="_blank">SK</a>。</li>
+<li>能源：<a href="https://www.investing.com/commodities/lng-japan-korea-marker-platts-futures-historical-data" rel="noopener noreferrer" target="_blank">JKM</a> <a href="https://www.investing.com/commodities/ice-dutch-ttf-gas-c1-futures-historical-data" rel="noopener noreferrer" target="_blank">TTF</a> <a href="https://www.investing.com/commodities/brent-oil-historical-data?cid=1184864" rel="noopener noreferrer" target="_blank">Brent proxy</a> <a href="https://www.investing.com/commodities/crude-oil-historical-data?cid=1186966" rel="noopener noreferrer" target="_blank">WTI proxy</a> <a href="https://voltstack.energy/norway-gas-flows" rel="noopener noreferrer" target="_blank">Norway flow</a>（12/26 gas day，12/28 01:44 UTC render）。</li>
+<li>限制：官方即時台股MIS回應不可得，精確盤中廣度僅一個可讀來源；獨立台灣媒體及韓、美元資產另確認方向。VIX、MOVE、實質息、期貨OI、信用利差在美國未復市時滯後；報價時區及個別成交時點不可同步；日資料與小時監測嚴格分離。當前不可得值不填舊值，列最新可核資料日期。未取得市場完整共識與若干景氣指標修訂，保持中等信心。</li>
+</ul>
+<h2 id="section-結論-bottom-line">結論（BOTTOM LINE）</h2>
+<blockquote class="callout">
+<p>新增的充分資訊是台灣復市市場廣度明顯惡化且科技相關市場同步弱，不是晶片限制已造成訂單坍塌。台股盤中由-2.15%收斂至-1.13%，個股仍弱；名目債息下、油價略降、最新已公布信用利差沒有同步擴大。分類 TACTICAL、維持 YELLOW，等待今日收盤與美國復市確認。</p>
+</blockquote>
+
+    </main>
+    <footer>
+      Global Macro Signal Report · 2026-12-28 10:05:53 · Generated Deterministically
+    </footer>
+  </div>
+</div>
+</body>
+</html>
