@@ -5536,6 +5536,22 @@
       "title": "Global Macro Early Warning｜美國商品逆差創高、庫存增速轉弱，AI 資本品進口仍強",
       "topic": null
     },
+    "MTW-20261229-1900-memory-pricing-divergence": {
+      "coverage_end_taipei": "2026-12-29T19:00:00+08:00",
+      "coverage_start_taipei": "2026-12-29T18:00:00+08:00",
+      "generated_at_taipei": "2026-12-29T19:04:35+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-29_1900_memory-pricing-divergence.html",
+      "html_sha256": "22d89fcdc12e8c439cad48cfbd9d26536cb305ae8fdb06a47e2bf6ecf4569091",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-29_1900_memory-pricing-divergence.md",
+      "markdown_sha256": "ff6f875a2ff8227056149607ea9319480a684703183c626e2a6d8167970aca82",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261229-1900-memory-pricing-divergence",
+      "slug": "memory-pricing-divergence",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜NAND 跌價預估加深、DRAM 漲勢收斂，台股記憶體反彈與基本面分化",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
