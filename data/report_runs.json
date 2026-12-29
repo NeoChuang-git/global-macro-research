@@ -5552,6 +5552,22 @@
       "title": "Global Macro Early Warning｜NAND 跌價預估加深、DRAM 漲勢收斂，台股記憶體反彈與基本面分化",
       "topic": null
     },
+    "MTW-20261230-0300-treasury-auction-demand": {
+      "coverage_end_taipei": "2026-12-30T03:00:00+08:00",
+      "coverage_start_taipei": "2026-12-30T02:00:00+08:00",
+      "generated_at_taipei": "2026-12-30T03:04:28+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-30_0300_treasury-auction-demand.html",
+      "html_sha256": "c585c1d34d6def98c81e471d2806ab8a353e27230e32c5bfa8dba94734717d3a",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-30_0300_treasury-auction-demand.md",
+      "markdown_sha256": "2f79f08c140684e5c12872df9a4ed7988c158aad9daaeb3584e1a04bc93fa769",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261230-0300-treasury-auction-demand",
+      "slug": "treasury-auction-demand",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜美債2、5、7年標售連續偏弱，期限供給壓力擴大但尚未演變成流動性危機",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
