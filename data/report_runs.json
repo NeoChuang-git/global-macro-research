@@ -5648,6 +5648,22 @@
       "title": "Global Macro Early Warning｜油價跌幅擴大、庫存供給訊號轉鬆，但 Fed 偏鷹與歐洲低庫存限制改善",
       "topic": null
     },
+    "MTW-20261231-0700-taiwan-night-futures": {
+      "coverage_end_taipei": "2026-12-31T07:00:00+08:00",
+      "coverage_start_taipei": "2026-12-31T06:00:00+08:00",
+      "generated_at_taipei": "2026-12-31T07:00:02+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-31_0700_taiwan-night-futures.html",
+      "html_sha256": "3be693b4adf2679a8e72a0298b475a22bf8485d7e6feaf56e7d47915aace1d35",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-31_0700_taiwan-night-futures.md",
+      "markdown_sha256": "1d627d60fb1601da0915c87df1c5f7e07d3907bdfdde13f093ffadf85c9ed373",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261231-0700-taiwan-night-futures",
+      "slug": "taiwan-night-futures",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜台指期夜盤跌720點、電子與ETF同步回落，外資轉賣後的風險傳導加深",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
