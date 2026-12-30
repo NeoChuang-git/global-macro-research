@@ -5600,6 +5600,22 @@
       "title": "Global Macro Early Warning｜韓國晶片產量連兩月下滑、庫存續增，AI出口強勢下的量價分化警訊",
       "topic": null
     },
+    "MTW-20261230-0900-memory-earnings-derating": {
+      "coverage_end_taipei": "2026-12-30T09:00:00+08:00",
+      "coverage_start_taipei": "2026-12-30T08:00:00+08:00",
+      "generated_at_taipei": "2026-12-30T09:06:29.957000+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-30_0900_memory-earnings-derating.html",
+      "html_sha256": "5174f79d91b3635943ed5e905268df36dc0d9097bf999f3000e6692f452f02ce",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-30_0900_memory-earnings-derating.md",
+      "markdown_sha256": "a510f104b85037743911017fea9b01d0bea697d77f00b13529b7001e678f34d0",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261230-0900-memory-earnings-derating",
+      "slug": "memory-earnings-derating",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜韓國記憶體雙雄出貨與獲利預估下修，估值折價加深但北美長約尚穩",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
