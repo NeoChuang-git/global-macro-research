@@ -5632,6 +5632,22 @@
       "title": "Global Macro Early Warning｜台股收漲卻遭外資現貨轉賣、期貨連增空，權值集中掩蓋資金轉弱",
       "topic": null
     },
+    "MTW-20261231-0400-energy-cost-relief": {
+      "coverage_end_taipei": "2026-12-31T04:00:00+08:00",
+      "coverage_start_taipei": "2026-12-31T03:00:00+08:00",
+      "generated_at_taipei": "2026-12-31T04:01:32+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-31_0400_energy-cost-relief.html",
+      "html_sha256": "5d873cc6004ff5161f63464d1daf326c50a7c83646304c85e177e7d3656eaee1",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-31_0400_energy-cost-relief.md",
+      "markdown_sha256": "cc1c7d736feddeb20eb95c73ace9719116b594fa298b52dc105335effa4c8898",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261231-0400-energy-cost-relief",
+      "slug": "energy-cost-relief",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜油價跌幅擴大、庫存供給訊號轉鬆，但 Fed 偏鷹與歐洲低庫存限制改善",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
