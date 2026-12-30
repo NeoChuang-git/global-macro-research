@@ -783,6 +783,15 @@
       "sha256": "04bb128b08c18e2e00e02df7cb05314ff42c12fe885acdcae334f4a626573987",
       "size": 34697
     },
+    "reports/daily/Global_Daily_Brief_2026-12-30.md": {
+      "category": "daily",
+      "drive_file_id": "1QZ7qSlHchA4ZE7iHBFr5CfIzZrDPvSWe",
+      "md5_checksum": "b4a2fa06b80eca0583fdc9c983d34e55",
+      "modified_time": "2026-12-29T23:34:13.691Z",
+      "name": "Global_Daily_Brief_2026-12-30.md",
+      "sha256": "87643ab1d36613a0e1522f4126eeaa86a592f63472580c88eb72553364da9d25",
+      "size": 35540
+    },
     "reports/daily/Global_Macro_Morning_2026-08-25.html": {
       "category": "daily",
       "drive_file_id": "10dgWjdJhW-HwSZRp8tFbQ_wSDiQLIiWu",
@@ -3500,6 +3509,15 @@
       "name": "Global_Macro_Early_Warning_2026-12-30_0300_treasury-auction-demand.md",
       "sha256": "cba26619aa76de342847b66d8ec71e2c15e25bdc287fc2e2d73506cb63f45f3d",
       "size": 41471
+    },
+    "reports/early-warning/Global_Macro_Early_Warning_2026-12-30_0800_korea-chip-inventory-divergence.md": {
+      "category": "early-warning",
+      "drive_file_id": "1StQQqL9rb5zgiMUEZV6U7A-L8-_7-VqO",
+      "md5_checksum": "50b6ace3593feb347ab7da1b2bb774c1",
+      "modified_time": "2026-12-30T00:06:00.582Z",
+      "name": "Global_Macro_Early_Warning_2026-12-30_0800_korea-chip-inventory-divergence.md",
+      "sha256": "1ac325fc4e0b7bd251382b0e58d716f665acc913c6ba6d48a8213f66e4aa8bb2",
+      "size": 36329
     },
     "reports/early-warning/Global_Macro_Taiwan_Early_Warning_2026-08-27_NVIDIA_Post_Earnings.html": {
       "category": "early-warning",

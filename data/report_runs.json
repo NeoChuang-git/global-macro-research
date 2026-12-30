@@ -1344,6 +1344,22 @@
       "title": "Global Daily Brief｜OpenAI 傳營收未達目標，新加坡起訴晶片通路商與長鑫移出軍事名單",
       "topic": null
     },
+    "GDB-20261230-0730": {
+      "coverage_end_taipei": "2026-12-30T07:30:00+08:00",
+      "coverage_start_taipei": "2026-12-29T07:30:00+08:00",
+      "generated_at_taipei": "2026-12-30T07:30:46+08:00",
+      "html_path": "reports/daily/Global_Daily_Brief_2026-12-30.html",
+      "html_sha256": "0459e8d1b8c298014d4a6a9fc073b7c9f71394e646ccab1f85cace47b59f9954",
+      "markdown_path": "reports/daily/Global_Daily_Brief_2026-12-30.md",
+      "markdown_sha256": "bb095bdd426a21e0aa242fc801a7ff38f17d8765b1dbc80bfca9301b1b463149",
+      "report_type": "GLOBAL_DAILY_BRIEF",
+      "risk_light": "YELLOW",
+      "run_id": "GDB-20261230-0730",
+      "slug": "memory-price-divergence-gemini-security",
+      "source_document_id": null,
+      "title": "Global Daily Brief｜記憶體價格預測分化、美光重挫，Google Gemini 程式碼外洩與 AI 監管升溫",
+      "topic": null
+    },
     "MEW-20260903-0003-LRD": {
       "coverage_end_taipei": "2026-09-03 00:03:00+08:00",
       "coverage_start_taipei": "2026-09-02 00:00:00+08:00",
@@ -5566,6 +5582,22 @@
       "slug": "treasury-auction-demand",
       "source_document_id": null,
       "title": "Global Macro Early Warning｜美債2、5、7年標售連續偏弱，期限供給壓力擴大但尚未演變成流動性危機",
+      "topic": null
+    },
+    "MTW-20261230-0800-korea-chip-inventory-divergence": {
+      "coverage_end_taipei": "2026-12-30T08:00:00+08:00",
+      "coverage_start_taipei": "2026-12-30T07:00:00+08:00",
+      "generated_at_taipei": "2026-12-30T08:05:46+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-30_0800_korea-chip-inventory-divergence.html",
+      "html_sha256": "8009ddd12d4c8d848f75ef0014e0cf0ade2bb14b397f48b3632cc092e149cd19",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-30_0800_korea-chip-inventory-divergence.md",
+      "markdown_sha256": "14913d7a730c6caebb8ef3e22cd9bb9649317603984dc0287eab68aa7c06299a",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261230-0800-korea-chip-inventory-divergence",
+      "slug": "korea-chip-inventory-divergence",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜韓國晶片產量連兩月下滑、庫存續增，AI出口強勢下的量價分化警訊",
       "topic": null
     },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
