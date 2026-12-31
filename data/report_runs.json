@@ -5728,6 +5728,22 @@
       "title": "Global Macro Early Warning｜WTI 盤中觸及5%漲幅，美歐長債殖利率同步升至多週高位",
       "topic": null
     },
+    "MTW-20261231-2100-qatar-lng-delivery-risk": {
+      "coverage_end_taipei": "2026-12-31T21:00:00+08:00",
+      "coverage_start_taipei": "2026-12-31T20:00:00+08:00",
+      "generated_at_taipei": "2026-12-31T21:01:37.485000+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-31_2100_qatar-lng-delivery-risk.html",
+      "html_sha256": "7a2e5517a0dbca35f7aca38c0b01b15f89bcff3a5b94a58b4bf1beea70ef8e94",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-31_2100_qatar-lng-delivery-risk.md",
+      "markdown_sha256": "b933b98f9057dc559570dee1bd2c9c34b9b82a0486746db272c25f26ced49709",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261231-2100-qatar-lng-delivery-risk",
+      "slug": "qatar-lng-delivery-risk",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜印度 LNG 買方再度宣告不可抗力，卡達年初交付不確定與台灣能源成本風險",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
