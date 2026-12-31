@@ -5696,6 +5696,22 @@
       "title": "Global Macro Early Warning｜油價盤中反彈近4%與美債殖利率回升，能源通膨風險重估",
       "topic": null
     },
+    "MTW-20261231-1500-refined-copper-tariff": {
+      "coverage_end_taipei": "2026-12-31T15:00:00+08:00",
+      "coverage_start_taipei": "2026-12-31T14:00:00+08:00",
+      "generated_at_taipei": "2026-12-31T15:02:42+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-31_1500_refined-copper-tariff.html",
+      "html_sha256": "6fa6c8d1a57ecf0a2dc485c327b4255ef311f40eaec42bf6e5c9bf4b2c22cb26",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-31_1500_refined-copper-tariff.md",
+      "markdown_sha256": "5a9ef6f520fb05fbd5b3ff0f5569dee59b1425a6e719458e32f624f8825e2d82",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261231-1500-refined-copper-tariff",
+      "slug": "refined-copper-tariff",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜美國精煉銅關稅落地，全球銅價急升與台灣工業成本風險",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
