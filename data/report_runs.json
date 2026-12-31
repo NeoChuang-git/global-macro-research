@@ -5744,6 +5744,22 @@
       "title": "Global Macro Early Warning｜印度 LNG 買方再度宣告不可抗力，卡達年初交付不確定與台灣能源成本風險",
       "topic": null
     },
+    "MTW-20270101-0100-year-end-repo-equity-breadth": {
+      "coverage_end_taipei": "2027-01-01T01:00:00+08:00",
+      "coverage_start_taipei": "2027-01-01T00:00:00+08:00",
+      "generated_at_taipei": "2027-01-01T01:04:00+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2027-01-01_0100_year-end-repo-equity-breadth.html",
+      "html_sha256": "819e81a0f20880ad233384030c46fbf1793ed5b2e763fc53287c26dc32c8abb9",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2027-01-01_0100_year-end-repo-equity-breadth.md",
+      "markdown_sha256": "8d5da12379c10a22f9399a9485aec21dd081ba3a42c5791a2a9721bfd66b62f0",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20270101-0100-year-end-repo-equity-breadth",
+      "slug": "year-end-repo-equity-breadth",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜跨年回購工具啟用205億美元，美股午盤賣壓擴散至九成成分股",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
