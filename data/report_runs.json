@@ -1360,6 +1360,22 @@
       "title": "Global Daily Brief｜記憶體價格預測分化、美光重挫，Google Gemini 程式碼外洩與 AI 監管升溫",
       "topic": null
     },
+    "GDB-20261231-0730": {
+      "coverage_end_taipei": "2026-12-31T07:30:00+08:00",
+      "coverage_start_taipei": "2026-12-30T07:30:00+08:00",
+      "generated_at_taipei": "2026-12-31T07:36:09+08:00",
+      "html_path": "reports/daily/Global_Daily_Brief_2026-12-31.html",
+      "html_sha256": "3a37dffe6c40563700e4894c67ee6abd0b70dd40eedbc1827df7818fc19d81cb",
+      "markdown_path": "reports/daily/Global_Daily_Brief_2026-12-31.md",
+      "markdown_sha256": "e8299acbceca40b645e143fb5757f00fbade5d7c7566cb67b434ac6d9608bcef",
+      "report_type": "GLOBAL_DAILY_BRIEF",
+      "risk_light": "YELLOW",
+      "run_id": "GDB-20261231-0730",
+      "slug": "oracle-broadcom-ai-financing",
+      "source_document_id": null,
+      "title": "Global Daily Brief｜傳博通提供157億美元融資助Oracle採購OpenAI自研晶片，AI供應商信用風險浮現",
+      "topic": null
+    },
     "MEW-20260903-0003-LRD": {
       "coverage_end_taipei": "2026-09-03 00:03:00+08:00",
       "coverage_start_taipei": "2026-09-02 00:00:00+08:00",
