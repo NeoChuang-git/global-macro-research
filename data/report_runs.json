@@ -5712,6 +5712,22 @@
       "title": "Global Macro Early Warning｜美國精煉銅關稅落地，全球銅價急升與台灣工業成本風險",
       "topic": null
     },
+    "MTW-20261231-1700-oil-long-yield-shock": {
+      "coverage_end_taipei": "2026-12-31T17:00:00+08:00",
+      "coverage_start_taipei": "2026-12-31T16:00:00+08:00",
+      "generated_at_taipei": "2026-12-31T17:01:37+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-31_1700_oil-long-yield-shock.html",
+      "html_sha256": "6ca670b0b4bc45eb0bf1219448bec3efb26946e40484761bc94c4811a54ce21c",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2026-12-31_1700_oil-long-yield-shock.md",
+      "markdown_sha256": "261f1cb338a7f66b0cc49bf27b45191016e04a66b699bd530c8976bef2608fc2",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20261231-1700-oil-long-yield-shock",
+      "slug": "oil-long-yield-shock",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜WTI 盤中觸及5%漲幅，美歐長債殖利率同步升至多週高位",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
