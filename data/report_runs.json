@@ -5792,6 +5792,22 @@
       "title": "Global Macro Early Warning｜韓國12月出口超預期，半導體新高對照美股折現率壓力",
       "topic": null
     },
+    "MTW-20270101-1100-memory-contract-price-reversal": {
+      "coverage_end_taipei": "2027-01-01T11:00:00+08:00",
+      "coverage_start_taipei": "2027-01-01T10:00:00+08:00",
+      "generated_at_taipei": "2027-01-01T11:03:50+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2027-01-01_1100_memory-contract-price-reversal.html",
+      "html_sha256": "6e10da39bd68be88784728ba185b3df88fb0e33943def41fa63fead961a5e814",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2027-01-01_1100_memory-contract-price-reversal.md",
+      "markdown_sha256": "0d840cc95d24fdaa1aa500120cb776ebc9d36de28166a442009217f35cf0a705",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20270101-1100-memory-contract-price-reversal",
+      "slug": "memory-contract-price-reversal",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜韓國官方確認DDR5晶片合約價轉跌，記憶體出口新高掩蓋消費端降溫",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
