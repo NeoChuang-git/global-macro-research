@@ -1376,6 +1376,22 @@
       "title": "Global Daily Brief｜傳博通提供157億美元融資助Oracle採購OpenAI自研晶片，AI供應商信用風險浮現",
       "topic": null
     },
+    "GDB-20270101-0730": {
+      "coverage_end_taipei": "2027-01-01T07:30:00+08:00",
+      "coverage_start_taipei": "2026-12-31T07:30:00+08:00",
+      "generated_at_taipei": "2027-01-01T07:37:00+08:00",
+      "html_path": "reports/daily/Global_Daily_Brief_2027-01-01.html",
+      "html_sha256": "e4188d0cbe9e149106dd17be93128b6707cc43a0672d94f75fa50f95674302fe",
+      "markdown_path": "reports/daily/Global_Daily_Brief_2027-01-01.md",
+      "markdown_sha256": "b91150ba04d56961a5212d2166edb01e7b332ad64db9e5c7057801f66118f993",
+      "report_type": "GLOBAL_DAILY_BRIEF",
+      "risk_light": "YELLOW",
+      "run_id": "GDB-20270101-0730",
+      "slug": "hyperscale-power-and-chip-controls",
+      "source_document_id": null,
+      "title": "Global Daily Brief｜Xcel 簽下20年 AI 資料中心供電合約，80億美元投資對照晶片管制與資安壓力",
+      "topic": null
+    },
     "MEW-20260903-0003-LRD": {
       "coverage_end_taipei": "2026-09-03 00:03:00+08:00",
       "coverage_start_taipei": "2026-09-02 00:00:00+08:00",
