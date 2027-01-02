@@ -1392,6 +1392,22 @@
       "title": "Global Daily Brief｜Xcel 簽下20年 AI 資料中心供電合約，80億美元投資對照晶片管制與資安壓力",
       "topic": null
     },
+    "GDB-20270102-0730": {
+      "coverage_end_taipei": "2027-01-02T07:30:28+08:00",
+      "coverage_start_taipei": "2027-01-01T07:30:28+08:00",
+      "generated_at_taipei": "2027-01-02T07:30:28+08:00",
+      "html_path": "reports/daily/Global_Daily_Brief_2027-01-02.html",
+      "html_sha256": "b7b7eff926017592cad49aeb483ecb31aef1f4c63e91d67128b8c27fabee1e16",
+      "markdown_path": "reports/daily/Global_Daily_Brief_2027-01-02.md",
+      "markdown_sha256": "7994fe1b63d428b213bb68d585c0a3188502ce4cea77822b15179bbd3f72c9e0",
+      "report_type": "GLOBAL_DAILY_BRIEF",
+      "risk_light": "YELLOW",
+      "run_id": "GDB-20270102-0730",
+      "slug": "korea-chip-export-memory-divergence",
+      "source_document_id": null,
+      "title": "Global Daily Brief｜韓國晶片外銷創紀錄、一般記憶體合約價格反轉",
+      "topic": null
+    },
     "MEW-20260903-0003-LRD": {
       "coverage_end_taipei": "2026-09-03 00:03:00+08:00",
       "coverage_start_taipei": "2026-09-02 00:00:00+08:00",
