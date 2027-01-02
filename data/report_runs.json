@@ -5824,6 +5824,22 @@
       "title": "Global Macro Early Warning｜韓國官方確認DDR5晶片合約價轉跌，記憶體出口新高掩蓋消費端降溫",
       "topic": null
     },
+    "MTW-20270102-0900-middle-east-energy-risk": {
+      "coverage_end_taipei": "2027-01-02T09:00:00+08:00",
+      "coverage_start_taipei": "2027-01-02T08:00:00+08:00",
+      "generated_at_taipei": "2027-01-02T09:07:51+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2027-01-02_0900_middle-east-energy-risk.html",
+      "html_sha256": "7af5ba8bec277bf2d87b1cb8a0c4e4e3c6e236350a709e323f206e61be3aa528",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2027-01-02_0900_middle-east-energy-risk.md",
+      "markdown_sha256": "64cb0b2183b37e856b552a74ba012f900b8a1c9228f7f96701d6df65a4e10523",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20270102-0900-middle-east-energy-risk",
+      "slug": "middle-east-energy-risk",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜中東戰事復燃，能源供給風險重新定價待確認",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
