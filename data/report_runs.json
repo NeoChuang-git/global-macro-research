@@ -5872,6 +5872,22 @@
       "title": "Global Macro Early Warning｜商船通行安全支援暫停，波灣能源交付風險再升",
       "topic": null
     },
+    "MTW-20270102-1900-qatar-lng-port-suspension": {
+      "coverage_end_taipei": "2027-01-02T19:00:00+08:00",
+      "coverage_start_taipei": "2027-01-02T18:00:00+08:00",
+      "generated_at_taipei": "2027-01-02T19:09:39+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2027-01-02_1900_qatar-lng-port-suspension.html",
+      "html_sha256": "7701b1475ecb5019f9705c9ed71a20895858e940b695af74170268dd23cb986e",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2027-01-02_1900_qatar-lng-port-suspension.md",
+      "markdown_sha256": "5b70d679e94aa6b9431947a1ba90e31ac23a906b53eaa36c9f2d66438dd9f050",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20270102-1900-qatar-lng-port-suspension",
+      "slug": "qatar-lng-port-suspension",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜卡達能源業者暫停港口營運，LNG交付與輸入性通膨風險升高",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
