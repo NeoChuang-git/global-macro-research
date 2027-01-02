@@ -5840,6 +5840,22 @@
       "title": "Global Macro Early Warning｜中東戰事復燃，能源供給風險重新定價待確認",
       "topic": null
     },
+    "MTW-20270102-1500-gulf-oil-shipping-repricing": {
+      "coverage_end_taipei": "2027-01-02T15:00:00+08:00",
+      "coverage_start_taipei": "2027-01-02T14:00:00+08:00",
+      "generated_at_taipei": "2027-01-02T15:11:00.332000+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2027-01-02_1500_gulf-oil-shipping-repricing.html",
+      "html_sha256": "8d836826886762ec9bb40353cc1f93828409545e911e0cd6b6e0ec395d57677b",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2027-01-02_1500_gulf-oil-shipping-repricing.md",
+      "markdown_sha256": "42868835821383a7784d12c8fd21c45cde569defd4fdabb45e4681f7128884c4",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20270102-1500-gulf-oil-shipping-repricing",
+      "slug": "gulf-oil-shipping-repricing",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜波灣油運限制升溫，週末油價與科技風險溢酬擴大",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
