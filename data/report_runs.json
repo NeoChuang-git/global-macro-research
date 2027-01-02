@@ -5888,6 +5888,22 @@
       "title": "Global Macro Early Warning｜卡達能源業者暫停港口營運，LNG交付與輸入性通膨風險升高",
       "topic": null
     },
+    "MTW-20270102-2300-iraq-oil-export-disruption": {
+      "coverage_end_taipei": "2027-01-02T23:00:00+08:00",
+      "coverage_start_taipei": "2027-01-02T22:00:00+08:00",
+      "generated_at_taipei": "2027-01-02T23:04:00+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2027-01-02_2300_iraq-oil-export-disruption.html",
+      "html_sha256": "a4d7861183686a737efb7df9a0adeb1614666579bff8560b112710b3e1e423bd",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2027-01-02_2300_iraq-oil-export-disruption.md",
+      "markdown_sha256": "4bc3e90d8fa5afbd6e2c0c14602405e7465dcc36738b88c849beed8116f9118e",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20270102-2300-iraq-oil-export-disruption",
+      "slug": "iraq-oil-export-disruption",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜伊拉克南部原油出口作業傳停擺，能源供應風險擴散",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
