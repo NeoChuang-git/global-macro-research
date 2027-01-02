@@ -5856,6 +5856,22 @@
       "title": "Global Macro Early Warning｜波灣油運限制升溫，週末油價與科技風險溢酬擴大",
       "topic": null
     },
+    "MTW-20270102-1700-hormuz-transit-support-suspension": {
+      "coverage_end_taipei": "2027-01-02T17:00:00+08:00",
+      "coverage_start_taipei": "2027-01-02T16:00:00+08:00",
+      "generated_at_taipei": "2027-01-02T17:10:08+08:00",
+      "html_path": "reports/early-warning/Global_Macro_Early_Warning_2027-01-02_1700_hormuz-transit-support-suspension.html",
+      "html_sha256": "b121f35b590d520736ca3365d264ba7752fc0395afccedebfdfc155e2a1a6305",
+      "markdown_path": "reports/early-warning/Global_Macro_Early_Warning_2027-01-02_1700_hormuz-transit-support-suspension.md",
+      "markdown_sha256": "a2591326b92066cd38647df9c93cc8e88529d8c2cab8198cba8c84631cc18728",
+      "report_type": "MACRO_TAIWAN_EARLY_WARNING",
+      "risk_light": "YELLOW",
+      "run_id": "MTW-20270102-1700-hormuz-transit-support-suspension",
+      "slug": "hormuz-transit-support-suspension",
+      "source_document_id": null,
+      "title": "Global Macro Early Warning｜商船通行安全支援暫停，波灣能源交付風險再升",
+      "topic": null
+    },
     "WEEKLY-Weekly_Strategy_2026-10-25": {
       "coverage_end_taipei": null,
       "coverage_start_taipei": null,
